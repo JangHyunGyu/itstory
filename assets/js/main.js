@@ -119,14 +119,7 @@ normalizeLanguage((((__oc0 = option.dataset) === null || __oc0 === void 0 ? void
 		}
 	});
 
-	if (!storedLanguage && browserLanguage && currentDocumentLanguage && browserLanguage !== currentDocumentLanguage) {
-		const redirectSelect = languageSelects[0] || null;
-		const redirectOption = findOptionByLanguage(redirectSelect, browserLanguage);
-		if (redirectOption) {
-			window.location.replace(redirectOption.value);
-			return;
-		}
-	}
+	// 자동 브라우저 언어 리디렉션은 검색 엔진 색인 충돌을 일으키므로 수동 언어 전환만 유지합니다.
 
 	if (currentDocumentLanguage) {
 		setStoredLanguage(currentDocumentLanguage);
