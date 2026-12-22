@@ -203,7 +203,7 @@ normalizeLanguage((((__oc0 = option.dataset) === null || __oc0 === void 0 ? void
 			ko: {
 				title: '이야기 텍스트로 모두 읽기',
 				intro:
-					'각 연도의 이야기를 접거나 펼쳐서 순서대로 읽을 수 있는 텍스트 버전입니다. 검색엔진과 보조공학에서도 전체 내용을 곧바로 확인할 수 있어요.'
+					'각 연도의 이야기를 접거나 펼쳐서 순서대로 읽을 수 있는 텍스트 버전입니다. 검색엔진과 보조기기에서도 전체 내용을 곧바로 확인할 수 있습니다.'
 			},
 			en: {
 				title: 'Read Every Story As Text',

@@ -1949,7 +1949,7 @@
                     <li><span class="question-text">인터넷 선을 끊었는데도 개발 PC의 <code>http://localhost</code>(내 컴퓨터 자신을 가리키는 주소)에서 Vue 3 화면이 열립니다. 브라우저가 어느 장비의 웹 서버에 접속했는지 밝힌 뒤, 외부 인터넷 없이도 HTTP 웹 화면이 열리는 이유를 정리해 보세요.</span></li>
                     <li><span class="question-text">같은 eXBuilder 화면 파일을 한 번은 공유 폴더에서 직접 열고 한 번은 Apache의 URL로 열었습니다. 두 방식의 파일 경로와 프로토콜(통신 규칙)을 비교한 뒤, 왜 Apache를 거친 경우만 웹 요청이라고 부르는지 짚어 보세요.</span></li>
                     <li><span class="question-text">사용자는 Vue 3 주소 하나만 입력했지만 Apache 로그에는 HTML, CSS, JavaScript 요청이 각각 남았습니다. 처음 HTML을 받은 뒤, 브라우저는 추가 파일 주소를 어떻게 알아내며 왜 파일마다 따로 요청을 보낼까요?</span></li>
-                    <li><span class="question-text">JBoss 연결이 끊긴 뒤에도 eXBuilder 화면의 메뉴와 입력 칸은 보이지만 조회 버튼을 누르면 실패합니다. 화면 파일의 출처와 조회할 때, 새로 받아야 하는 데이터의 출처가 각각 어디인지 비교해 보세요.</span></li>
+                    <li><span class="question-text">JBoss 연결이 끊긴 뒤에도 eXBuilder 화면의 메뉴와 입력 칸은 보이지만 조회 버튼을 누르면 실패합니다. 화면 파일의 출처와 조회할 때 새로 받아야 하는 데이터의 출처가 각각 어디인지 비교해 보세요.</span></li>
                     <li><span class="question-text">Vue 3 화면에서 버튼을 눌렀더니 서버 통신 없이 접힌 영역만 펼쳐졌습니다. 개발자 도구에서 어떤 네트워크 기록을 확인해야 하는지 적은 뒤, 서버 요청 없이도 JavaScript가 DOM(브라우저가 화면 요소를 다루는 문서 구조)을 바꿨다고 볼 수 있는 근거를 짚어 보세요.</span></li>
                     <li><span class="question-text">같은 HTML 파일을 <code>file://</code> 주소와 Apache의 <code>https://</code> 주소로 각각 열었습니다. 두 주소에서 상대 경로 기준과 출처(Origin, 프로토콜·도메인·포트 묶음) 판단이 어떻게 달라지는지 비교한 뒤, 그 차이가 보안 정책에 어떤 영향을 미치는지 살펴봅시다.</span></li>
                     <li><span class="question-text">개발자는 eXBuilder 개발 도구에서 화면을 작성했고 사용자는 그 결과물을 브라우저에서 실행합니다. 화면을 만드는 도구와 사용자가 실행하는 파일의 역할을 각각 정리한 뒤, 둘을 같은 프로그램으로 부르면 실행 위치와 장애 원인을 왜 착각하기 쉬운지 설명해 보세요.</span></li>
@@ -1975,7 +1975,7 @@
                     <li><span class="question-text">모바일 앱이 eGovFrame API에 요청을 보내지만 Vue 3나 eXBuilder로 만든 웹 화면은 아닙니다. 이 앱을 클라이언트로 보는 근거는 무엇인지 정리한 뒤, 실행 환경과 화면 기술 면에서 왜 웹 프론트엔드라고 부르기 어려운지 설명해 보세요.</span></li>
                     <li><span class="question-text">Apache는 Vue 3 정적 파일(미리 만들어 둔 고정 파일)을 브라우저에 보내고 API 요청은 JBoss로 전달합니다. Apache가 서버로서 맡는 두 역할과, eGovFrame의 업무 백엔드 역할을 왜 구분해야 하는지 짚어 보세요.</span></li>
                     <li><span class="question-text">JBoss 안에서 eGovFrame 애플리케이션이 실행되고 있습니다. JBoss의 실행 환경 관리와 eGovFrame의 업무 규칙(로직) 처리를 구분한 뒤, 둘 다 ‘백엔드’로만 부르면 장애 원인을 왜 헷갈리기 쉬운지 살펴보세요.</span></li>
-                    <li><span class="question-text">현장에서는 Tibero가 설치된 물리 장비, 실행 중인 Tibero DBMS 프로세스(데이터베이스 관리 프로그램), 그 안에 만든 데이터베이스를 모두 ‘DB 서버’라고 부르기도 합니다. 세 대상을 각각 구분한 뒤, 접속 실패와 SQL 오류를 조사할 때, 왜 이 구분이 중요한지 설명해 보세요.</span></li>
+                    <li><span class="question-text">현장에서는 Tibero가 설치된 물리 장비, 실행 중인 Tibero DBMS 프로세스(데이터베이스 관리 프로그램), 그 안에 만든 데이터베이스를 모두 ‘DB 서버’라고 부르기도 합니다. 세 대상을 각각 구분한 뒤, 접속 실패와 SQL 오류를 조사할 때 왜 이 구분이 중요한지 설명해 보세요.</span></li>
                     <li><span class="question-text">eXBuilder 화면 코드는 사용자 브라우저에서 실행되고 eGovFrame 코드는 JBoss에서 실행됩니다. API 요청을 보내는 프로그램과 요청을 받아 업무를 처리하는 프로그램을 각각 클라이언트와 서버로 나눈 뒤, 실행 위치가 이 분류에 어떤 기준이 되는지 정리해 보세요.</span></li>
                     <li><span class="question-text">Vue 3 화면이 입력값으로 금액을 계산한 뒤, eGovFrame도 같은 금액을 다시 계산하고 검증합니다. 사용자가 브라우저의 값이나 요청 내용을 바꿀 수 있다는 점을 설명한 뒤, 최종 저장 전에 서버 검증이 꼭 필요한 이유를 적어 보세요.</span></li>
                     <li><span class="question-text">조회 요청은 브라우저 → Apache → JBoss의 eGovFrame → Tibero 순서로 전달됩니다. 구간마다 요청을 보내는 쪽과 받는 쪽을 클라이언트·서버로 짝지어 본 뒤, 왜 Apache나 JBoss가 두 역할을 모두 맡는지 살펴봅시다.</span></li>
@@ -2025,7 +2025,7 @@
                     <li><span class="question-text">Apache가 <code>POST</code> 저장 요청을 다른 URL로 이동시키는 응답을 보내야 합니다. <code>302</code>와 <code>307</code>·<code>308</code> 응답 뒤의 요청 메서드·본문 변화를 비교한 뒤, 원래 저장 요청을 유지하려면 왜 <code>307</code>·<code>308</code> 코드를 써야 하는지 살펴보세요.</span></li>
                     <li><span class="question-text">API 호출 결과로 <code>404</code>, <code>405</code>, <code>502</code>가 각각 발생했습니다. 경로·리소스 없음, 허용되지 않은 메서드, Apache–JBoss 연결 실패 상황에 각 상태 코드를 짝지어 본 뒤, 판단 근거를 설명해 보세요.</span></li>
                     <li><span class="question-text">eXBuilder는 요청 헤더에 <code>Content-Type: application/json</code>을 넣고 저장할 값을 JSON 본문으로 보냈습니다. JBoss는 HTTP <code>200</code>, 응답 헤더의 <code>Content-Type: application/json</code>, 업무 실패가 담긴 JSON 본문을 반환했습니다. 요청·응답의 헤더와 본문, 상태 코드가 각각 알려 주는 정보를 구분한 뒤, 전송 성공과 eGovFrame의 업무 실패를 어떻게 판단할지 정리해 보세요.</span></li>
-                    <li><span class="question-text">Apache가 기다리던 시간 안에 JBoss 응답을 받지 못해 <code>504</code>를 보냈지만 JBoss는 이후 Tibero 저장을 완료했습니다. 브라우저의 시간 초과 시점과 서버 내부 작업의 종료 시점을 비교한 뒤, 재시도할 때, 왜 중복 저장 위험이 생기는지 짚어 보세요.</span></li>
+                    <li><span class="question-text">Apache가 기다리던 시간 안에 JBoss 응답을 받지 못해 <code>504</code>를 보냈지만 JBoss는 이후 Tibero 저장을 완료했습니다. 브라우저의 시간 초과 시점과 서버 내부 작업의 종료 시점을 비교한 뒤, 재시도할 때 왜 중복 저장 위험이 생기는지 짚어 보세요.</span></li>
                     <li><span class="question-text">브라우저가 기존 파일의 <code>ETag</code>(파일 버전 식별표)를 Apache에 보냈고 Apache는 파일이 바뀌지 않았다는 뜻으로 <code>304</code>를 응답했습니다. 브라우저는 파일 본문을 어디서 가져오며, 응답 본문 없이도 어떻게 화면을 그릴까요?</span></li>
                     <li><span class="question-text">새 Vue 3 화면을 Apache에 배포했지만 일부 사용자에게만 이전 화면이 보입니다. Apache에 실제 배포된 파일명과 내용, 브라우저가 보낸 <code>ETag</code>와 받은 캐시 응답을 어떤 순서로 확인할지 적은 뒤, 어느 결과일 때, 브라우저 캐시를 원인으로 볼 수 있는지 설명해 보세요.</span></li>
                   </ul>
@@ -2336,7 +2336,7 @@
                     <li><span class="question-text">Git에서 로컬 커밋(변경 이력 저장)만 한 코드는 아직 동료가 볼 수 없지만 SVN에서 커밋한 코드는 중앙 저장소에 바로 등록됩니다. Git의 로컬·원격 저장소와 SVN 중앙 저장소의 이력 반영 시점을 비교한 뒤, 분산형과 중앙집중형 버전 관리의 차이를 정리해 봅시다.</span></li>
                     <li><span class="question-text">개발자가 Git에 푸시하거나 SVN에 커밋했지만 운영 화면과 eGovFrame 코드는 바뀌지 않았습니다. 저장소에 소스 이력을 올리는 일과 Jenkins가 빌드·배포하는 과정을 구분한 뒤, 왜 커밋만으로 운영 서버가 바뀌지 않는지 살펴보세요.</span></li>
                     <li><span class="question-text">두 개발자가 eGovFrame 파일의 같은 줄을 서로 다른 업무 규칙으로 수정해 Git 또는 SVN 충돌이 발생했습니다. 버전 관리 도구가 자동으로 비교해 주는 범위는 어디까지인지 확인한 뒤, 실제 업무 규칙 선택을 왜 담당자가 직접 결정해야 하는지 설명해 보세요.</span></li>
-                    <li><span class="question-text">이미 원격 저장소에 공유한 Git 커밋의 내용을 취소하려 합니다. <code>revert</code>가 반대 내용의 새 커밋을 남기는 방식과 기존 커밋 이력을 덮어쓰는 방식을 비교한 뒤, 동료가 같은 이력을 쓰고 있을 때, 각각 어떤 영향을 주는지 정리해 보세요.</span></li>
+                    <li><span class="question-text">이미 원격 저장소에 공유한 Git 커밋의 내용을 취소하려 합니다. <code>revert</code>가 반대 내용의 새 커밋을 남기는 방식과 기존 커밋 이력을 덮어쓰는 방식을 비교한 뒤, 동료가 같은 이력을 쓰고 있을 때 각각 어떤 영향을 주는지 정리해 보세요.</span></li>
                     <li><span class="question-text">Jenkins는 지정된 Git 커밋 해시나 SVN 리비전(변경 버전 번호)을 체크아웃(저장소에서 해당 버전 코드를 꺼내 옴)해 빌드하고 배포합니다. 소스 버전과 Jenkins 빌드 번호, 운영 배포 버전을 어떻게 대조할지 정리한 뒤, 왜 개발자 PC의 로컬 파일만으로 운영 상태를 단정하면 안 되는지 짚어 보세요.</span></li>
                     <li><span class="question-text">Vue 3 함수 단위 테스트(작은 기능 하나만 검사), eGovFrame–Tibero 연동 테스트(여러 부품의 연결 검사), 브라우저부터 DB까지 이어 보는 전체(E2E) 테스트를 함께 운영합니다. 각 테스트 단계가 코드 로직 오류, SQL·트랜잭션 오류, 전체 사용자 흐름 오류 중 무엇을 가장 잘 잡아내는지 짝지어 보세요.</span></li>
                     <li><span class="question-text">외부 API와 Tibero를 가짜 객체(Mock, 실제 연결 대신 정해진 답만 돌려주는 테스트용 대역)로 바꾼 테스트는 통과했지만 실제 환경에서는 요청과 저장이 실패했습니다. 요청 직렬화와 SQL, 트랜잭션 경계를 검증하려면 어디까지 실제 구성 요소를 연결해 테스트해야 하는지 적은 뒤, 가짜 객체(Mock)의 한계를 설명해 보세요.</span></li>
