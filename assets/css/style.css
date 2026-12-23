@@ -1728,6 +1728,10 @@ html[lang="ko"] body[data-page="web-structure"] .timeline-hero__lede {
 	gap: 1.2rem;
 }
 
+.event-detail code {
+	overflow-wrap: anywhere;
+}
+
 .event-detail__header {
 	display: grid;
 	gap: 0.5rem;

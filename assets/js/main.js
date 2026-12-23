@@ -369,7 +369,7 @@ normalizeLanguage((((__oc0 = option.dataset) === null || __oc0 === void 0 ? void
 			modalScrollButton = document.createElement('button');
 			modalScrollButton.type = 'button';
 			modalScrollButton.className = 'modal-scroll-top';
-			modalScrollButton.setAttribute('aria-label', '이야기 맨 위로 이동');
+			modalScrollButton.setAttribute('aria-label', currentDocumentLanguage === 'en' ? 'Back to top of story' : '이야기 맨 위로 이동');
 			modalScrollButton.textContent = '↑';
 			modalScrollButton.setAttribute('hidden', '');
 			modalScrollButton.addEventListener('click', (event) => {
@@ -619,10 +619,13 @@ normalizeLanguage((((__oc0 = option.dataset) === null || __oc0 === void 0 ? void
 
 	const tooltip = createTooltip();
 	let tooltipHideTimer = null;
+	let tooltipFadeTimer = null;
 
 	function showTooltipFor(abbr) {
 		if (!abbr) return;
 		const text = abbr.title || '';
+		// 직전 용어의 숨김 예약 취소
+		clearTimeout(tooltipFadeTimer);
 		tooltip.textContent = text;
 		tooltip.style.display = 'block';
 		// 렌더링 후 치수 읽기
@@ -658,7 +661,8 @@ normalizeLanguage((((__oc0 = option.dataset) === null || __oc0 === void 0 ? void
 		}
 		tooltip.style.opacity = '0';
 		// fade 아웃 후 숨김
-		setTimeout(() => {
+		clearTimeout(tooltipFadeTimer);
+		tooltipFadeTimer = setTimeout(() => {
 			tooltip.style.display = 'none';
 		}, 200);
 	}
