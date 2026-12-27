@@ -2591,11 +2591,14 @@ input.part-owner::placeholder{color:#acb6a0}
         const noResults = document.getElementById("no-results");
         const phaseRanges = [{key:"first",from:1,to:18},{key:"last",from:19,to:36}];
 let activePhase = "all";
+        let sectionTitle = "";
 
         rows.forEach((row, index) => { var __oc0, __oc1;
           const week = index + 1;
           const phase = phaseRanges.find(({ from, to }) => week >= from && week <= to);
-          const searchableText = [row.querySelector(".question-cell").textContent,
+          const section = row.querySelector(".phase-label");
+          if (section) sectionTitle = section.textContent.split(" · ").pop();
+          const searchableText = [sectionTitle, row.querySelector(".question-cell").textContent,
             String(week),
             String(week).padStart(2, "0"),
             (((__oc0 = row.querySelector(".theme-cell")) === null || __oc0 === void 0 ? void 0 : __oc0.textContent)),
