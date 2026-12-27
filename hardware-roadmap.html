@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="color-scheme" content="dark" />
-    <title>순수 컴퓨터 정복 스터디 · 24주 커리큘럼 | ArcherLab IT Story</title>
+    <title>순수 컴퓨터 정복 스터디 · 26주 커리큘럼 | ArcherLab IT Story</title>
     <meta
       name="description"
-      content="논리 게이트에서 CPU·메모리·입출력·운영체제까지, 컴퓨터라는 기기 자체를 밑바닥부터 정복하는 24주 시스템 커리큘럼"
+      content="컴퓨터 본체와 CPU·GPU·NPU 해부부터 논리회로·메모리·입출력·운영체제까지, 컴퓨터라는 기기 자체를 정복하는 26주 시스템 커리큘럼"
     />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="assets/vendor/pretendard/pretendard.css" />
@@ -1906,10 +1906,10 @@ input.part-owner::placeholder{color:#acb6a0}
       <section class="table-section" aria-labelledby="roadmap-heading">
         <div class="section-heading">
           <div>
-            <p class="section-kicker">01—24 / ROADMAP</p>
-            <h1 id="roadmap-heading">스위치에서 운영체제까지</h1>
+            <p class="section-kicker">01—26 / ROADMAP</p>
+            <h1 id="roadmap-heading">컴퓨터 기기에서 운영체제까지</h1>
           </div>
-          <p class="section-heading__meta">전반기 · 논리회로에서 CPU·메모리·입출력까지<br>후반기 · 컴파일에서 커널·가상메모리·파일시스템까지</p>
+          <p class="section-heading__meta">전반기 · 컴퓨터 기기 해부에서 CPU·메모리·입출력까지<br>후반기 · 컴파일에서 커널·가상메모리·파일시스템까지</p>
         </div>
 
         <div class="roadmap-tools" aria-label="커리큘럼 찾기">
@@ -1923,14 +1923,15 @@ input.part-owner::placeholder{color:#acb6a0}
           </label>
           <div class="phase-filters" role="group" aria-label="단계별 필터">
             <button class="phase-filter" type="button" data-phase="all" aria-pressed="true">전체</button>
-            <button class="phase-filter" type="button" data-phase="logic" aria-pressed="false">01 논리·데이터 (01–04)</button>
-            <button class="phase-filter" type="button" data-phase="cpu" aria-pressed="false">02 CPU 구조 (05–08)</button>
-            <button class="phase-filter" type="button" data-phase="memio" aria-pressed="false">03 메모리·I/O (09–12)</button>
-            <button class="phase-filter" type="button" data-phase="exec" aria-pressed="false">04 실행·부팅 (13–15)</button>
-            <button class="phase-filter" type="button" data-phase="os" aria-pressed="false">05 커널·동시성 (16–20)</button>
-            <button class="phase-filter" type="button" data-phase="storage" aria-pressed="false">06 저장·종합 (21–24)</button>
+            <button class="phase-filter" type="button" data-phase="device" aria-pressed="false">01 기기 해부 (01–02)</button>
+            <button class="phase-filter" type="button" data-phase="logic" aria-pressed="false">02 논리·데이터 (03–06)</button>
+            <button class="phase-filter" type="button" data-phase="cpu" aria-pressed="false">03 CPU 구조 (07–10)</button>
+            <button class="phase-filter" type="button" data-phase="memio" aria-pressed="false">04 메모리·I/O (11–14)</button>
+            <button class="phase-filter" type="button" data-phase="exec" aria-pressed="false">05 실행·부팅 (15–17)</button>
+            <button class="phase-filter" type="button" data-phase="os" aria-pressed="false">06 커널·동시성 (18–22)</button>
+            <button class="phase-filter" type="button" data-phase="storage" aria-pressed="false">07 저장·종합 (23–26)</button>
           </div>
-          <output class="filter-status" id="filter-status" aria-live="polite">전체 24회차</output>
+          <output class="filter-status" id="filter-status" aria-live="polite">전체 26회차</output>
         </div>
 
         <div class="table-note" aria-hidden="true">
@@ -1938,9 +1939,9 @@ input.part-owner::placeholder{color:#acb6a0}
           <span>상세 주제마다 왜 공부해야 하는지, 익히면 무엇을 할 수 있는지, 원리·직접 확인 질문을 담았습니다.</span>
         </div>
 
-        <div class="table-scroll" tabindex="0" role="region" aria-label="24주 순수 컴퓨터 정복 스터디 표">
+        <div class="table-scroll" tabindex="0" role="region" aria-label="26주 순수 컴퓨터 정복 스터디 표">
           <table>
-            <caption>24주 순수 컴퓨터 정복 스터디 커리큘럼</caption>
+            <caption>26주 순수 컴퓨터 정복 스터디 커리큘럼</caption>
             <colgroup>
               <col style="width: 76px" />
               <col style="width: 190px" />
@@ -1958,12 +1959,46 @@ input.part-owner::placeholder{color:#acb6a0}
             <tbody>
 <tr class="phase-start">
 <th class="week-cell" scope="row"><span>회차</span>01</th>
-<td class="theme-cell"><span class="phase-label">01 · 논리와 데이터</span>전압은 어떻게 논리가 될까요?</td>
+<td class="theme-cell"><span class="phase-label">01 · 컴퓨터 기기 해부</span>컴퓨터 본체를 열면 어떤 부품이 들어 있을까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">MOSFET 스위치와 CMOS</span><input class="part-owner" id="w1p1" aria-label="1회 MOSFET 스위치와 CMOS 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">불 대수와 NOT·AND·OR</span><input class="part-owner" id="w1p2" aria-label="1회 불 대수와 NOT·AND·OR 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">드모르간 법칙과 논리 간소화</span><input class="part-owner" id="w1p3" aria-label="1회 드모르간 법칙과 논리 간소화 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">NAND 보편성과 조합회로(MUX·디코더)</span><input class="part-owner" id="w1p4" aria-label="1회 NAND 보편성과 조합회로(MUX·디코더) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">컴퓨터란 무엇인가(입력·처리·기억·출력)</span><input class="part-owner" id="w1p1" aria-label="1회 컴퓨터란 무엇인가(입력·처리·기억·출력) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">메인보드와 연결 통로(소켓·버스·포트)</span><input class="part-owner" id="w1p2" aria-label="1회 메인보드와 연결 통로(소켓·버스·포트) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">RAM과 저장장치(작업 책상 vs 창고)</span><input class="part-owner" id="w1p3" aria-label="1회 RAM과 저장장치(작업 책상 vs 창고) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">전원 공급과 냉각(전력·발열·성능 한계)</span><input class="part-owner" id="w1p4" aria-label="1회 전원 공급과 냉각(전력·발열·성능 한계) 발표자" placeholder="발표자" maxlength="16"></li>
+</ol></td>
+<td class="question-cell">
+<div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>노트북이나 데스크톱 사양표에는 CPU, RAM, SSD, 메인보드, 와트(W) 같은 숫자가 빼곡합니다. 스위치와 코드로 내려가기 전에 컴퓨터라는 물리적 기계를 겉에서부터 열어 전체 지도를 잡습니다.</p></div>
+<div class="question-panel"><ul class="question-list">
+<li><span class="question-text"><b>컴퓨터란 무엇인가(입력·처리·기억·출력)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 전자레인지와 일반 계산기도 안에 칩이 있지만 컴퓨터와는 다릅니다. 프로그램을 바꿔 깔아 전혀 다른 일을 시킬 수 있다는 점이 핵심입니다. 입력·처리·기억·출력 4대 역할로 나눠 보면 어떤 기기든 한눈에 읽힙니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 스마트폰·게임기·데스크톱·서버가 모두 같은 4대 구조임을 설명합니다. 하드웨어와 OS, 앱이 맡는 역할도 명확히 나눕니다.</span></span><span class="principle"><strong>원리</strong> 일반 계산기와 범용 컴퓨터를 구분 짓는 기준은 무엇일까요? 입력·처리·기억·출력 네 단계는 어떻게 서로 이어질까요?</span><span class="practice"><strong>확인</strong> 자주 쓰는 스마트폰과 PC에서 입력장치·처리장치·기억장치·출력장치에 해당하는 부품을 2개씩 짝지어 표로 정리해 보세요.</span></span></li>
+<li><span class="question-text"><b>메인보드와 연결 통로(소켓·버스·포트)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 아무리 좋은 CPU와 SSD를 사도 서로 이어 주는 메인보드 규격이 안 맞으면 꽂을 수조차 없습니다. 소켓·슬롯·내부 버스·외부 포트(USB-C·Thunderbolt·HDMI)는 부품 사이 데이터가 오가는 도로망입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> USB-C 모양이 똑같아도 충전 전용 케이블과 고속 데이터·모니터 출력 케이블 속도가 다른 이유를 규격으로 구분합니다.</span></span><span class="principle"><strong>원리</strong> 모양이 같은 USB-C 단자인데 제품마다 충전 속도와 영상 출력 지원 여부가 다른 이유는 무엇일까요?</span><span class="practice"><strong>확인</strong> 내 노트북이나 PC의 외부 포트 목록(USB-C, USB-A, HDMI 등)을 확인하고 각 포트가 내부의 어떤 장치와 연결되는지 적어 보세요.</span></span></li>
+<li><span class="question-text"><b>RAM과 저장장치(작업 책상 vs 창고)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> RAM 16GB와 SSD 512GB는 둘 다 용량을 GB로 적지만 역할이 완전히 다릅니다. 작업 책상(RAM)이 좁으면 창고(SSD)에서 물건을 계속 꺼내 와야 해서 앱을 전환할 때마다 버벅입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 노트북이 느릴 때 RAM을 늘려야 하는지 SSD를 바꿔야 하는지 증상만으로 정확히 판단합니다.</span></span><span class="principle"><strong>원리</strong> 전원을 끄면 RAM의 작업 내용은 사라지고 SSD 파일은 그대로 남습니다. 두 기억장치를 하나로 합치지 않고 따로 두는 이유는 무엇일까요?</span><span class="practice"><strong>확인</strong> 작업 관리자(또는 맥 활성 상태 보기)에서 현재 메모리 사용량(GB)과 디스크 사용량(GB)을 비교합니다. 브라우저 탭 10개를 열 때 어느 쪽 숫자가 먼저 뛰는지 확인해 보세요.</span></span></li>
+<li><span class="question-text"><b>전원 공급과 냉각(전력·발열·성능 한계)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 컴퓨터는 전기를 먹은 만큼 열을 냅니다. 파워 서플라이가 안정적으로 전압을 내려 주고 쿨러가 열을 빼내지 못하면, CPU와 GPU는 고장을 막으려 스스로 속도를 낮춥니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 충전기 와트(W)와 노트북 배터리 용량(Wh)의 뜻을 정확히 읽습니다. 얇은 노트북이 데스크톱보다 장시간 작업에서 느려지는 물리적 이유도 설명합니다.</span></span><span class="principle"><strong>원리</strong> 똑같은 CPU 칩을 얇은 노트북과 큰 데스크톱에 넣었을 때, 장시간 렌더링 속도가 크게 달라지는 이유는 무엇일까요?</span><span class="practice"><strong>확인</strong> 집의 스마트폰·노트북 충전기에 적힌 정격 출력(W = V × A)을 확인합니다. 65Wh 배터리를 65W로 이론상 몇 시간 만에 채울 수 있는지 계산해 보세요.</span></span></li>
+</ul></div></td></tr>
+<tr>
+<th class="week-cell" scope="row"><span>회차</span>02</th>
+<td class="theme-cell">CPU·GPU·NPU — 계산기는 왜 여러 종류일까요?</td>
+<td class="parts-cell"><ol class="parts">
+<li><span class="part-topic">CPU(만능 지휘자와 핵심 코어)</span><input class="part-owner" id="w2p1" aria-label="2회 CPU(만능 지휘자와 핵심 코어) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">GPU(대량 병렬 계산기와 VRAM)</span><input class="part-owner" id="w2p2" aria-label="2회 GPU(대량 병렬 계산기와 VRAM) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">NPU와 SoC(스마트폰·맥의 통합 칩)</span><input class="part-owner" id="w2p3" aria-label="2회 NPU와 SoC(스마트폰·맥의 통합 칩) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">PC·노트북·스마트폰·서버 기기 비교</span><input class="part-owner" id="w2p4" aria-label="2회 PC·노트북·스마트폰·서버 기기 비교 발표자" placeholder="발표자" maxlength="16"></li>
+</ol></td>
+<td class="question-cell">
+<div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>똑같이 칩이라고 부르지만 웹 브라우저를 돌리는 칩, 게임 화면과 AI를 그리는 칩, 스마트폰 통역을 돕는 칩은 구조부터 다릅니다. 한 컴퓨터 안에 여러 계산기가 공존하는 이유를 살펴봅니다.</p></div>
+<div class="question-panel"><ul class="question-list">
+<li><span class="question-text"><b>CPU(만능 지휘자와 핵심 코어)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> OS 실행, 파일 정리, 조건 분기, 앱 간 조율처럼 복잡하고 순서가 중요한 일은 CPU가 맡습니다. 소수의 강력한 코어가 어떤 종류의 작업이든 빠르게 판단하며 기기 전체를 지휘합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> CPU가 코어 수만 많은 칩과 어떻게 다른지 이해합니다. 일반 사무·웹·개발 작업에서 단일 코어 성능이 여전히 중요한 이유도 설명합니다.</span></span><span class="principle"><strong>원리</strong> GPU에 코어가 수천 개나 있는데도, 운영체제와 일반 앱을 여전히 CPU가 맡아야 하는 이유는 무엇일까요?</span><span class="practice"><strong>확인</strong> 내 PC 시스템 정보(또는 작업 관리자 성능 탭)에서 CPU 모델명·물리 코어 수·논리 프로세서 수·기본 클럭을 확인해 적어 보세요.</span></span></li>
+<li><span class="question-text"><b>GPU(대량 병렬 계산기와 VRAM)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 화면 픽셀 수백만 개를 색칠하거나 AI 행렬을 곱하는 일은 단순하지만 양이 어마어마합니다. GPU는 단순한 코어 수천 개와 넓은 전용 통로(VRAM)를 묶어 이런 작업을 한꺼번에 처리합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 게임 그래픽 옵션을 올리거나 로컬 AI 모델을 돌릴 때 VRAM 용량과 대역폭이 부족하면 생기는 속도 급락을 미리 가늠합니다.</span></span><span class="principle"><strong>원리</strong> GPU가 CPU처럼 복잡한 분기 예측 대신 단순한 코어를 수천 개 넣는 설계를 택한 이유는 무엇일까요?</span><span class="practice"><strong>확인</strong> 고화질 이미지(3840×2160)의 픽셀 총개수(약 830만 개)를 계산합니다. 초당 60장(60fps)을 그리려면 1초에 몇 억 픽셀을 계산해야 하는지 확인해 보세요.</span></span></li>
+<li><span class="question-text"><b>NPU와 SoC(스마트폰·맥의 통합 칩)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 스마트폰이나 최신 맥북(Apple Silicon)은 CPU·GPU·NPU·메모리 컨트롤러를 하나의 통합 칩(SoC)에 묶습니다. 칩 사이 거리가 짧아져 전기를 크게 아끼고 AI 전용 계산(NPU)을 저전력으로 돌립니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 통합 메모리 구조가 왜 복사 비용을 줄이고 영상·AI 작업에 유리한지 압니다. 부품 교체·확장이 어려운 단점도 함께 저울질합니다.</span></span><span class="principle"><strong>원리</strong> CPU·GPU·NPU를 한 칩에 통합하고 메모리를 함께 쓰면(통합 메모리) 배터리와 속도에서 어떤 이점이 생길까요?</span><span class="practice"><strong>확인</strong> 스마트폰이나 노트북 사양표에서 SoC 이름과 NPU(Neural Engine 등) 탑재 여부를 찾아봅니다. 데스크톱 분리형 GPU 구조와 장단점을 비교해 보세요.</span></span></li>
+<li><span class="question-text"><b>PC·노트북·스마트폰·서버 기기 비교</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 같은 컴퓨터라도 어디서 쓰느냐에 따라 설계 우선순위가 정반대가 됩니다. 스마트폰은 배터리, 데스크톱은 성능과 확장성, 서버는 24시간 안정성과 원격 관리를 최우선으로 둡니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 기기 스펙을 볼 때 숫자 하나만 보지 않고 전력·발열·확장성·안정성 기준으로 용도에 맞는 기기를 고릅니다.</span></span><span class="principle"><strong>원리</strong> 서버용 CPU와 RAM이 일반 게임용 PC 부품보다 비싸고 클럭이 낮은데도 데이터센터에서 쓰이는 이유는 무엇일까요?</span><span class="practice"><strong>확인</strong> PC·노트북·스마트폰·서버 4가지 기기를 전력 한도, 냉각 방식, 확장성, 24시간 안정성 4개 항목으로 나란히 비교 표로 정리해 보세요.</span></span></li>
+</ul></div></td></tr>
+<tr class="phase-start">
+<th class="week-cell" scope="row"><span>회차</span>03</th>
+<td class="theme-cell"><span class="phase-label">02 · 논리와 데이터</span>전압은 어떻게 논리가 될까요?</td>
+<td class="parts-cell"><ol class="parts">
+<li><span class="part-topic">MOSFET 스위치와 CMOS</span><input class="part-owner" id="w3p1" aria-label="3회 MOSFET 스위치와 CMOS 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">불 대수와 NOT·AND·OR</span><input class="part-owner" id="w3p2" aria-label="3회 불 대수와 NOT·AND·OR 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">드모르간 법칙과 논리 간소화</span><input class="part-owner" id="w3p3" aria-label="3회 드모르간 법칙과 논리 간소화 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">NAND 보편성과 조합회로(MUX·디코더)</span><input class="part-owner" id="w3p4" aria-label="3회 NAND 보편성과 조합회로(MUX·디코더) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>노트북으로 무거운 작업을 하면 금방 뜨거워지고 팬이 윙윙 돕니다. 1볼트도 안 되는 전기 스위치 수십억 개가 0과 1을 잃지 않고 판단하고 계산하는 원리를 첫 단계부터 살펴봅니다.</p></div>
@@ -1974,13 +2009,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>NAND 보편성과 조합회로(MUX·디코더)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 공장에서는 여러 종류의 스위치를 따로 만들기보다 만능 블록인 NAND 하나로 회로를 조립합니다. CPU가 여러 계산 결과 중 하나를 고르거나 번호에 맞는 저장칸을 찾을 때는 MUX(선택기)와 디코더가 일합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 칩 구조를 단순한 스위치 조립품과 신호 길잡이(선택·분배)로 나눠 보고, 컴퓨터 내부 구조도를 부담 없이 읽습니다.</span></span><span class="principle"><strong>원리</strong> NAND 스위치 하나만으로 NOT·AND·OR를 모두 만들 수 있습니다. MUX(선택기)는 여러 입력 중 원하는 하나만 어떻게 통과시킬까요?</span><span class="practice"><strong>확인</strong> 종이에 입력 4개 중 하나를 고르는 4:1 선택기 표를 그립니다. 이어서 0과 1 두 비트만으로 밝기 4단계를 고르는 번호 선택표를 작성해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>02</th>
+<th class="week-cell" scope="row"><span>회차</span>04</th>
 <td class="theme-cell">비트 수가 왜 숫자의 한계를 정할까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">이진수와 비트마스크</span><input class="part-owner" id="w2p1" aria-label="2회 이진수와 비트마스크 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">바이트·16진수·엔디언</span><input class="part-owner" id="w2p2" aria-label="2회 바이트·16진수·엔디언 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">2의 보수와 부호 확장</span><input class="part-owner" id="w2p3" aria-label="2회 2의 보수와 부호 확장 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">정수 오버플로와 언더플로</span><input class="part-owner" id="w2p4" aria-label="2회 정수 오버플로와 언더플로 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">이진수와 비트마스크</span><input class="part-owner" id="w4p1" aria-label="4회 이진수와 비트마스크 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">바이트·16진수·엔디언</span><input class="part-owner" id="w4p2" aria-label="4회 바이트·16진수·엔디언 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">2의 보수와 부호 확장</span><input class="part-owner" id="w4p3" aria-label="4회 2의 보수와 부호 확장 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">정수 오버플로와 언더플로</span><input class="part-owner" id="w4p4" aria-label="4회 정수 오버플로와 언더플로 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>게임 점수나 유튜브 조회수가 갑자기 마이너스로 뒤집히거나, 같은 파일 숫자가 다른 기기에서 엉뚱하게 읽히는 사고가 종종 납니다. 0과 1의 자리 수 약속이 만드는 경계 문제를 정리합니다.</p></div>
@@ -1991,13 +2026,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>정수 오버플로와 언더플로</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 32비트 정수 최댓값(약 21억)을 넘으면 옛 조회수 카운터처럼 마이너스가 되거나 0으로 돌아갑니다. 2038년 날짜 문제와 게임 재화 버그가 모두 이 한계에서 터집니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 주문 금액·조회수·파일 크기·카운터에 32비트와 64비트 중 무엇이 맞는지 미리 판단합니다. 0 아래로 내려가 큰 양수가 되는 언더플로 사고도 막습니다.</span></span><span class="principle"><strong>원리</strong> 가장 큰 양수에 1을 더하거나 0에서 1을 뺄 때, 정해진 비트 칸 안에서 어떤 자리 올림과 부호 변화가 일어날까요?</span><span class="practice"><strong>확인</strong> Java의 Integer.MAX_VALUE + 1과 BigInteger, JS의 Number.MAX_SAFE_INTEGER + 1과 +2 결과를 직접 출력해 보세요. 고정 비트 정수와 큰 정수·실수 표현의 차이를 비교해 봅니다.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>03</th>
+<th class="week-cell" scope="row"><span>회차</span>05</th>
 <td class="theme-cell">소수와 글자는 어떻게 바이트가 될까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">이진 소수와 IEEE 754 부동소수점</span><input class="part-owner" id="w3p1" aria-label="3회 이진 소수와 IEEE 754 부동소수점 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">반올림 오차·NaN·특수값</span><input class="part-owner" id="w3p2" aria-label="3회 반올림 오차·NaN·특수값 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">유니코드와 UTF-8·UTF-16</span><input class="part-owner" id="w3p3" aria-label="3회 유니코드와 UTF-8·UTF-16 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">메모리 정렬과 구조체 패딩</span><input class="part-owner" id="w3p4" aria-label="3회 메모리 정렬과 구조체 패딩 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">이진 소수와 IEEE 754 부동소수점</span><input class="part-owner" id="w5p1" aria-label="5회 이진 소수와 IEEE 754 부동소수점 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">반올림 오차·NaN·특수값</span><input class="part-owner" id="w5p2" aria-label="5회 반올림 오차·NaN·특수값 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">유니코드와 UTF-8·UTF-16</span><input class="part-owner" id="w5p3" aria-label="5회 유니코드와 UTF-8·UTF-16 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">메모리 정렬과 구조체 패딩</span><input class="part-owner" id="w5p4" aria-label="5회 메모리 정렬과 구조체 패딩 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>코드로 0.1 + 0.2를 더하면 0.30000000000000004가 나오고, 이모지 1개를 넣었는데 글자 수 제한이 2~4칸씩 깎이기도 합니다. 소수·글자·데이터 묶음이 바이트로 바뀌는 규칙을 확인합니다.</p></div>
@@ -2008,13 +2043,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>메모리 정렬과 구조체 패딩</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU는 1바이트씩 야금야금 읽기보다 4·8바이트 묶음으로 한 번에 읽습니다. 그래서 컴퓨터는 데이터 사이에 보이지 않는 빈 칸(패딩)을 끼워 넣습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 같은 정보를 담아도 배치 순서만 바꾸면 메모리 낭비가 줄어든다는 원리를 적용합니다. 파일 포맷이나 대량 데이터가 예상보다 커지는 이유도 설명합니다.</span></span><span class="principle"><strong>원리</strong> 1바이트, 8바이트, 1바이트 값을 나란히 두면 10바이트에서 끝나지 않고 24바이트가 되는 이유는 무엇일까요?</span><span class="practice"><strong>확인</strong> 8칸짜리 선반을 그려 [1B, 8B, 1B] 순서와 [8B, 1B, 1B] 순서로 배치합니다. 필요한 줄 수와 버려지는 빈 칸(패딩) 바이트를 직접 세어 비교해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>04</th>
+<th class="week-cell" scope="row"><span>회차</span>06</th>
 <td class="theme-cell">회로는 어떻게 계산하고 기억할까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">반가산기·전가산기와 올림수 전파</span><input class="part-owner" id="w4p1" aria-label="4회 반가산기·전가산기와 올림수 전파 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">뺄셈기·시프터와 ALU</span><input class="part-owner" id="w4p2" aria-label="4회 뺄셈기·시프터와 ALU 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">래치·클럭·D 플립플롭</span><input class="part-owner" id="w4p3" aria-label="4회 래치·클럭·D 플립플롭 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">레지스터·상태기계(FSM)·타이밍 한계</span><input class="part-owner" id="w4p4" aria-label="4회 레지스터·상태기계(FSM)·타이밍 한계 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">반가산기·전가산기와 올림수 전파</span><input class="part-owner" id="w6p1" aria-label="6회 반가산기·전가산기와 올림수 전파 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">뺄셈기·시프터와 ALU</span><input class="part-owner" id="w6p2" aria-label="6회 뺄셈기·시프터와 ALU 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">래치·클럭·D 플립플롭</span><input class="part-owner" id="w6p3" aria-label="6회 래치·클럭·D 플립플롭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">레지스터·상태기계(FSM)·타이밍 한계</span><input class="part-owner" id="w6p4" aria-label="6회 레지스터·상태기계(FSM)·타이밍 한계 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>계산만 하는 회로는 입력이 사라지면 결과도 잊어버립니다. 계산기(ALU)에 박자(클럭)와 기억 스위치(플립플롭)를 더하면 상태를 이어 가는 기계가 완성됩니다.</p></div>
@@ -2025,13 +2060,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>레지스터·상태기계(FSM)·타이밍 한계</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU의 작업 책상(레지스터)과 신호등·주문 처리·로그인 흐름은 모두 현재 상태와 입력으로 다음 상태를 정하는 상태기계(FSM)입니다. 신호 도착 시간 한계 때문에 클럭도 무한정 올리지 못합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 화면 전환이나 주문 상태(대기→결제→배송→완료)를 헷갈리지 않는 상태 표로 설계합니다. CPU 클럭이 5~6GHz 근처에서 멈춘 물리적 이유도 설명합니다.</span></span><span class="principle"><strong>원리</strong> 클럭이 너무 빨라져서 앞 단계 신호가 다음 박자 전에 도착하지 못하면 어떤 오류가 생길까요? 이를 막으려면 클럭 속도를 어떻게 조정해야 할까요?</span><span class="practice"><strong>확인</strong> 전등(꺼짐→약함→강함→꺼짐) 상태를 현재 상태·입력·다음 상태 표로 정리합니다. 한 단계 처리에 0.2나노초가 걸릴 때 최대 GHz(1 ÷ 0.2ns)도 계산해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>05</th>
-<td class="theme-cell"><span class="phase-label">02 · CPU 구조와 실행</span>CPU는 기계어 한 줄을 어떻게 실행할까요?</td>
+<th class="week-cell" scope="row"><span>회차</span>07</th>
+<td class="theme-cell"><span class="phase-label">03 · CPU 구조와 실행</span>CPU는 기계어 한 줄을 어떻게 실행할까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">폰 노이만 구조와 내장 프로그램</span><input class="part-owner" id="w5p1" aria-label="5회 폰 노이만 구조와 내장 프로그램 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">명령어 집합(ISA)과 레지스터</span><input class="part-owner" id="w5p2" aria-label="5회 명령어 집합(ISA)과 레지스터 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">RISC와 CISC (x86-64·ARM64)</span><input class="part-owner" id="w5p3" aria-label="5회 RISC와 CISC (x86-64·ARM64) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">가져오기·해독·실행·저장 사이클</span><input class="part-owner" id="w5p4" aria-label="5회 가져오기·해독·실행·저장 사이클 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">폰 노이만 구조와 내장 프로그램</span><input class="part-owner" id="w7p1" aria-label="7회 폰 노이만 구조와 내장 프로그램 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">명령어 집합(ISA)과 레지스터</span><input class="part-owner" id="w7p2" aria-label="7회 명령어 집합(ISA)과 레지스터 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">RISC와 CISC (x86-64·ARM64)</span><input class="part-owner" id="w7p3" aria-label="7회 RISC와 CISC (x86-64·ARM64) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">가져오기·해독·실행·저장 사이클</span><input class="part-owner" id="w7p4" aria-label="7회 가져오기·해독·실행·저장 사이클 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>맥(M시리즈)과 윈도우 PC(인텔/AMD)에 같은 프로그램을 그대로 설치하면 실행되지 않습니다. 메모리의 숫자가 실제 동작으로 바뀌는 원리와 CPU 설계 철학의 차이를 살펴봅니다.</p></div>
@@ -2042,13 +2077,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>가져오기·해독·실행·저장 사이클</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 복잡한 게임이나 영상 편집 앱도 CPU 안에서는 다음 주소 읽기 → 해석 → 계산 → 결과 쓰기 네 박자가 초당 수십억 번 반복됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 프로그램 카운터(다음 줄 번호표)가 한 줄씩 넘어가는 흐름과, 조건문·함수 호출 때 번호표만 바꿔 점프하는 원리를 머릿속으로 그립니다.</span></span><span class="principle"><strong>원리</strong> 더하기 명령은 계산이 끝나자마자 레지스터에 저장됩니다. 반면 메모리에서 불러오기 명령은 왜 메모리까지 한 번 더 다녀와야 할까요?</span><span class="practice"><strong>확인</strong> 종이에 현재 줄 번호(PC), 레지스터 A·B, 메모리 3칸을 그립니다. 불러오기→더하기→저장 5줄짜리 가상 프로그램을 한 줄씩 손으로 실행하며 값 변화를 표로 적어 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>06</th>
+<th class="week-cell" scope="row"><span>회차</span>08</th>
 <td class="theme-cell">분기·반복·함수는 CPU에서 어떻게 돌아갈까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">조건 플래그와 분기 명령</span><input class="part-owner" id="w6p1" aria-label="6회 조건 플래그와 분기 명령 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">반복문과 루프 최적화</span><input class="part-owner" id="w6p2" aria-label="6회 반복문과 루프 최적화 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">함수 호출 규약(ABI)과 반환 주소</span><input class="part-owner" id="w6p3" aria-label="6회 함수 호출 규약(ABI)과 반환 주소 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">호출 스택 프레임과 스택 오버플로</span><input class="part-owner" id="w6p4" aria-label="6회 호출 스택 프레임과 스택 오버플로 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">조건 플래그와 분기 명령</span><input class="part-owner" id="w8p1" aria-label="8회 조건 플래그와 분기 명령 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">반복문과 루프 최적화</span><input class="part-owner" id="w8p2" aria-label="8회 반복문과 루프 최적화 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">함수 호출 규약(ABI)과 반환 주소</span><input class="part-owner" id="w8p3" aria-label="8회 함수 호출 규약(ABI)과 반환 주소 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">호출 스택 프레임과 스택 오버플로</span><input class="part-owner" id="w8p4" aria-label="8회 호출 스택 프레임과 스택 오버플로 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>매일 쓰는 if, for, 함수 호출, StackOverflowError는 CPU에 따로 있는 문법이 아닙니다. 비교·점프·호출 스택이라는 단순한 동작이 코드를 굴리는 과정을 확인합니다.</p></div>
@@ -2059,13 +2094,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>호출 스택 프레임과 스택 오버플로</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> StackOverflowError는 끝없는 재귀 호출로 함수 작업 공간(스택 프레임)이 한도를 넘칠 때 터집니다. 오류 메시지의 스택 트레이스가 바로 쌓여 있는 프레임 목록입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 오류 로그의 스택 트레이스를 위에서 아래로 정확히 읽습니다. 재귀 깊이가 위험한 코드에서 반복문으로 바꾸는 판단도 내립니다.</span></span><span class="principle"><strong>원리</strong> 함수를 부를 때마다 호출 스택에는 어떤 정보가 쌓일까요? 함수가 끝날 때 그 공간을 아주 빠르게 정리하는 원리도 함께 살펴봅니다.</span><span class="practice"><strong>확인</strong> 익숙한 언어(Java·JS 등)로 종료 조건 없는 재귀 함수에 카운터를 넣어 실행합니다. 정확히 몇 번째 호출에서 스택 오버플로로 멈추는지 확인해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>07</th>
+<th class="week-cell" scope="row"><span>회차</span>09</th>
 <td class="theme-cell">같은 GHz인데 왜 실행 속도가 다를까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">명령 수·CPI와 실제 실행 시간</span><input class="part-owner" id="w7p1" aria-label="7회 명령 수·CPI와 실제 실행 시간 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">파이프라인과 멈춤(해저드)</span><input class="part-owner" id="w7p2" aria-label="7회 파이프라인과 멈춤(해저드) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">결과 전달(포워딩)과 파이프라인 대기</span><input class="part-owner" id="w7p3" aria-label="7회 결과 전달(포워딩)과 파이프라인 대기 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">분기 예측과 오예측 페널티</span><input class="part-owner" id="w7p4" aria-label="7회 분기 예측과 오예측 페널티 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">명령 수·CPI와 실제 실행 시간</span><input class="part-owner" id="w9p1" aria-label="9회 명령 수·CPI와 실제 실행 시간 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">파이프라인과 멈춤(해저드)</span><input class="part-owner" id="w9p2" aria-label="9회 파이프라인과 멈춤(해저드) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">결과 전달(포워딩)과 파이프라인 대기</span><input class="part-owner" id="w9p3" aria-label="9회 결과 전달(포워딩)과 파이프라인 대기 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">분기 예측과 오예측 페널티</span><input class="part-owner" id="w9p4" aria-label="9회 분기 예측과 오예측 페널티 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>똑같은 3GHz CPU 두 개라도 신형이 구형보다 두 배 빠르곤 합니다. GHz 숫자가 전부가 아닌 이유인 겹쳐 처리하기, 대기, 분기 예측을 살펴봅니다.</p></div>
@@ -2076,13 +2111,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>분기 예측과 오예측 페널티</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 현대 CPU는 조건문(if) 결과가 나오기 전에 과거 패턴을 보고 어느 길로 갈지 미리 찍어 실행합니다. 맞히면 아주 빠르지만 무작위 데이터처럼 계속 틀리면 이미 한 작업을 전부 버리고 다시 시작합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 똑같은 필터 코드인데 정렬된 데이터와 뒤섞인 데이터에서 속도가 몇 배씩 차이 나는 현상을 직접 진단하고 해법을 찾습니다.</span></span><span class="principle"><strong>원리</strong> 분기 예측이 한 번 틀리면 파이프라인에 미리 넣은 수십 개 명령에는 무슨 일이 생길까요? 반복문 끝에서 매번 틀리지 않는 요령도 알아봅니다.</span><span class="practice"><strong>확인</strong> 0~255 무작위 숫자 1,000만 개에서 128 이상만 더하는 코드를 뒤섞인 상태와 정렬된 상태로 실행합니다. if문 하나가 실제 시간을 얼마나 바꾸는지 비교해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>08</th>
+<th class="week-cell" scope="row"><span>회차</span>10</th>
 <td class="theme-cell">왜 클럭 대신 멀티코어·벡터로 갔을까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">슈퍼스칼라와 동시 명령 처리</span><input class="part-owner" id="w8p1" aria-label="8회 슈퍼스칼라와 동시 명령 처리 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">비순차 실행(OoO)과 순서 복원</span><input class="part-owner" id="w8p2" aria-label="8회 비순차 실행(OoO)과 순서 복원 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">SIMD 벡터 연산(한 번에 여러 값)</span><input class="part-owner" id="w8p3" aria-label="8회 SIMD 벡터 연산(한 번에 여러 값) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">발열·데너드 스케일링과 클럭의 벽</span><input class="part-owner" id="w8p4" aria-label="8회 발열·데너드 스케일링과 클럭의 벽 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">슈퍼스칼라와 동시 명령 처리</span><input class="part-owner" id="w10p1" aria-label="10회 슈퍼스칼라와 동시 명령 처리 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">비순차 실행(OoO)과 순서 복원</span><input class="part-owner" id="w10p2" aria-label="10회 비순차 실행(OoO)과 순서 복원 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">SIMD 벡터 연산(한 번에 여러 값)</span><input class="part-owner" id="w10p3" aria-label="10회 SIMD 벡터 연산(한 번에 여러 값) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">발열·데너드 스케일링과 클럭의 벽</span><input class="part-owner" id="w10p4" aria-label="10회 발열·데너드 스케일링과 클럭의 벽 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>2000년대 중반까지 쑥쑥 오르던 CPU 클럭은 3~5GHz 근처에서 거의 멈췄습니다. 대신 코어 수와 한 번에 여러 값을 다루는 기능이 늘어난 배경을 확인합니다.</p></div>
@@ -2093,13 +2128,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>발열·데너드 스케일링과 클럭의 벽</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 칩을 더 작게 만들어도 전압을 더 못 낮추게 되자 클럭만 올리면 칩이 다리미처럼 뜨거워졌습니다. 제조사들이 클럭 대신 멀티코어와 고성능/저전력 코어 혼합으로 방향을 튼 배경입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 최신 노트북과 스마트폰이 성능 코어(P)와 효율 코어(E)를 섞어 쓰는 이유를 설명합니다. 무거운 작업 중 갑자기 느려지는 발열 제어(쓰로틀링)도 진단합니다.</span></span><span class="principle"><strong>원리</strong> 예전에는 트랜지스터가 작아지면 발열도 같이 줄어 클럭을 계속 올렸습니다(데너드 스케일링). 왜 5GHz 안팎에서 그 공식이 깨졌을까요?</span><span class="practice"><strong>확인</strong> PC나 노트북에서 무거운 작업을 1분간 돌리며 작업 관리자(또는 활성 상태 보기)를 관찰합니다. 시작 직후 최고 클럭(GHz)과 시간이 지난 뒤 유지 클럭·팬 소음을 기록해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>09</th>
-<td class="theme-cell"><span class="phase-label">03 · 메모리 계층과 입출력</span>RAM이 있는데 왜 속도가 막힐까요?</td>
+<th class="week-cell" scope="row"><span>회차</span>11</th>
+<td class="theme-cell"><span class="phase-label">04 · 메모리 계층과 입출력</span>RAM이 있는데 왜 속도가 막힐까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">SRAM(캐시)과 DRAM(RAM)의 차이</span><input class="part-owner" id="w9p1" aria-label="9회 SRAM(캐시)과 DRAM(RAM)의 차이 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">DDR 메모리와 듀얼 채널 대역폭</span><input class="part-owner" id="w9p2" aria-label="9회 DDR 메모리와 듀얼 채널 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">메모리 벽: 지연 시간 vs 대역폭</span><input class="part-owner" id="w9p3" aria-label="9회 메모리 벽: 지연 시간 vs 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">참조 지역성(시간·공간 지역성)</span><input class="part-owner" id="w9p4" aria-label="9회 참조 지역성(시간·공간 지역성) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">SRAM(캐시)과 DRAM(RAM)의 차이</span><input class="part-owner" id="w11p1" aria-label="11회 SRAM(캐시)과 DRAM(RAM)의 차이 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">DDR 메모리와 듀얼 채널 대역폭</span><input class="part-owner" id="w11p2" aria-label="11회 DDR 메모리와 듀얼 채널 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">메모리 벽: 지연 시간 vs 대역폭</span><input class="part-owner" id="w11p3" aria-label="11회 메모리 벽: 지연 시간 vs 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">참조 지역성(시간·공간 지역성)</span><input class="part-owner" id="w11p4" aria-label="11회 참조 지역성(시간·공간 지역성) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>32GB RAM이 넉넉하게 꽂혀 있어도 CPU 입장에서는 RAM까지 다녀오는 길이 꽤 멉니다. RAM도 느리다는 반전과 캐시가 꼭 필요한 이유를 직접 확인합니다.</p></div>
@@ -2110,13 +2145,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>참조 지역성(시간·공간 지역성)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 작은 캐시가 대부분(95% 이상)의 요청을 맞히는 비결은 프로그램의 습성입니다. 방금 쓴 값을 또 쓰고(시간), 바로 옆에 있는 값도 곧 읽습니다(공간).</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 같은 Big-O 복잡도라도 배열과 연결 리스트의 실제 속도가 크게 벌어지는 이유를 설명합니다. 데이터를 연속으로 두는 설계 습관도 몸에 뱁니다.</span></span><span class="principle"><strong>원리</strong> 시간 지역성과 공간 지역성은 각각 캐시 용량과 64B 묶음 크기 중 어느 쪽 덕을 볼까요?</span><span class="practice"><strong>확인</strong> 4000×4000 2차원 배열을 가로줄(행)과 세로줄(열) 순서로 각각 더해 봅니다. 덧셈 횟수는 똑같은데 시간이 얼마나 다른지 비교해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>10</th>
+<th class="week-cell" scope="row"><span>회차</span>12</th>
 <td class="theme-cell">캐시 라인 64바이트가 성능을 어떻게 바꿀까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">L1·L2·L3 캐시 계층과 캐시 라인</span><input class="part-owner" id="w10p1" aria-label="10회 L1·L2·L3 캐시 계층과 캐시 라인 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">캐시 매핑과 충돌 미스</span><input class="part-owner" id="w10p2" aria-label="10회 캐시 매핑과 충돌 미스 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">교체 정책(LRU)과 쓰기 정책(Write-Back)</span><input class="part-owner" id="w10p3" aria-label="10회 교체 정책(LRU)과 쓰기 정책(Write-Back) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">프리페칭과 데이터 배치(AoS vs SoA)</span><input class="part-owner" id="w10p4" aria-label="10회 프리페칭과 데이터 배치(AoS vs SoA) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">L1·L2·L3 캐시 계층과 캐시 라인</span><input class="part-owner" id="w12p1" aria-label="12회 L1·L2·L3 캐시 계층과 캐시 라인 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">캐시 매핑과 충돌 미스</span><input class="part-owner" id="w12p2" aria-label="12회 캐시 매핑과 충돌 미스 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">교체 정책(LRU)과 쓰기 정책(Write-Back)</span><input class="part-owner" id="w12p3" aria-label="12회 교체 정책(LRU)과 쓰기 정책(Write-Back) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">프리페칭과 데이터 배치(AoS vs SoA)</span><input class="part-owner" id="w12p4" aria-label="12회 프리페칭과 데이터 배치(AoS vs SoA) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>CPU는 숫자 4바이트만 필요해도 주변 64바이트 묶음(캐시 라인)을 통째로 읽습니다. 데이터가 메모리에 놓인 모양 하나에 속도가 몇 배씩 달라지는 비밀을 확인합니다.</p></div>
@@ -2127,13 +2162,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>프리페칭과 데이터 배치(AoS vs SoA)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU는 0번·1번·2번처럼 규칙적으로 읽는 걸 눈치채면 다음 묶음을 미리 갖다 놓습니다(프리페칭). 객체 안에 안 쓰는 정보를 섞어 두기보다 필요한 값끼리 따로 묶으면 훨씬 빠릅니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 큰 객체 목록에서 숫자 하나만 합산할 때, 데이터 배치를 바꿔 메모리 읽기량과 시간을 크게 줄이는 방법을 판단합니다.</span></span><span class="principle"><strong>원리</strong> 회원 100만 명의 나이만 평균 낼 때, 회원 객체 배열(AoS)과 나이만 모은 배열(SoA)의 메모리 읽기량은 얼마나 다를까요?</span><span class="practice"><strong>확인</strong> Java나 JS 등으로 100만 명 데이터에서 이름·주소·메모·나이가 섞인 객체 배열의 나이 합산과 나이 배열 합산 시간을 비교해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>11</th>
+<th class="week-cell" scope="row"><span>회차</span>13</th>
 <td class="theme-cell">코어가 늘면 메모리에서는 무슨 일이 생길까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">멀티코어·SMT(하이퍼스레딩)와 암달의 법칙</span><input class="part-owner" id="w11p1" aria-label="11회 멀티코어·SMT(하이퍼스레딩)와 암달의 법칙 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">캐시 일관성과 MESI 프로토콜</span><input class="part-owner" id="w11p2" aria-label="11회 캐시 일관성과 MESI 프로토콜 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">거짓 공유(False Sharing)와 캐시 바운싱</span><input class="part-owner" id="w11p3" aria-label="11회 거짓 공유(False Sharing)와 캐시 바운싱 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">UMA·NUMA와 코어 간 순서 차이</span><input class="part-owner" id="w11p4" aria-label="11회 UMA·NUMA와 코어 간 순서 차이 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">멀티코어·SMT(하이퍼스레딩)와 암달의 법칙</span><input class="part-owner" id="w13p1" aria-label="13회 멀티코어·SMT(하이퍼스레딩)와 암달의 법칙 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">캐시 일관성과 MESI 프로토콜</span><input class="part-owner" id="w13p2" aria-label="13회 캐시 일관성과 MESI 프로토콜 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">거짓 공유(False Sharing)와 캐시 바운싱</span><input class="part-owner" id="w13p3" aria-label="13회 거짓 공유(False Sharing)와 캐시 바운싱 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">UMA·NUMA와 코어 간 순서 차이</span><input class="part-owner" id="w13p4" aria-label="13회 UMA·NUMA와 코어 간 순서 차이 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>코어가 4개, 8개여도 스레드를 8개 띄운다고 8배 빨라지지 않습니다. 오히려 느려지기도 합니다. 여러 코어가 같은 메모리를 볼 때 생기는 충돌과 거리 문제를 파헤칩니다.</p></div>
@@ -2144,13 +2179,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>UMA·NUMA와 코어 간 순서 차이</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 일반 PC는 모든 코어가 같은 거리의 RAM을 쓰지만(UMA), 대형 서버는 CPU마다 가까운 RAM이 따로 있습니다(NUMA). 멀리 있는 RAM을 쓰면 느리고, 코어마다 쓰기 결과가 보이는 시점도 조금씩 다릅니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 대형 클라우드 서버에서 코어와 메모리가 나뉜 구조를 이해합니다. 인텔/AMD와 ARM(Apple Silicon) 사이에서 멀티스레드 버그가 다르게 나타나는 이유도 설명합니다.</span></span><span class="principle"><strong>원리</strong> 코어 0이 A=1 직후 B=1을 적었는데, 코어 1이 B==1을 보고도 아직 A==0을 볼 수 있는 이유는 어떤 하드웨어 버퍼 때문일까요?</span><span class="practice"><strong>확인</strong> 내 책상 서랍에서 볼펜 꺼내기 대 옆 부서 창고에서 꺼내기로 UMA와 NUMA의 지연 차이를 정리합니다. 코어가 늘수록 모든 메모리를 같은 속도로 잇기 어려운 이유도 적어 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>12</th>
+<th class="week-cell" scope="row"><span>회차</span>14</th>
 <td class="theme-cell">CPU는 디스크·주변장치와 어떻게 대화할까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">시스템 버스·PCIe 레인과 대역폭</span><input class="part-owner" id="w12p1" aria-label="12회 시스템 버스·PCIe 레인과 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">NAND 플래시·SSD·FTL·NVMe</span><input class="part-owner" id="w12p2" aria-label="12회 NAND 플래시·SSD·FTL·NVMe 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">폴링과 하드웨어 인터럽트</span><input class="part-owner" id="w12p3" aria-label="12회 폴링과 하드웨어 인터럽트 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">DMA와 메모리 매핑 입출력(MMIO)</span><input class="part-owner" id="w12p4" aria-label="12회 DMA와 메모리 매핑 입출력(MMIO) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">시스템 버스·PCIe 레인과 대역폭</span><input class="part-owner" id="w14p1" aria-label="14회 시스템 버스·PCIe 레인과 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">NAND 플래시·SSD·FTL·NVMe</span><input class="part-owner" id="w14p2" aria-label="14회 NAND 플래시·SSD·FTL·NVMe 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">폴링과 하드웨어 인터럽트</span><input class="part-owner" id="w14p3" aria-label="14회 폴링과 하드웨어 인터럽트 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">DMA와 메모리 매핑 입출력(MMIO)</span><input class="part-owner" id="w14p4" aria-label="14회 DMA와 메모리 매핑 입출력(MMIO) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>100GB 파일을 SSD로 복사할 때 처음엔 빠르다 중간에 속도가 뚝 떨어지곤 합니다. USB나 그래픽카드 세대에 따라 속도가 달라지는 이유를 메인보드 연결 구조로 풀어봅니다.</p></div>
@@ -2161,13 +2196,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>DMA와 메모리 매핑 입출력(MMIO)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 영상을 틀거나 큰 파일을 읽을 때 CPU가 수 기가바이트를 일일이 복사하면 아무 일도 못 합니다. DMA가 대신 RAM으로 옮기고, CPU는 정해진 주소에 명령만 적는(MMIO) 식으로 분업합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 고화질 4K 영상을 재생해도 CPU 점유율이 낮은 이유와 디바이스 드라이버가 하드웨어에 명령을 내리는 원리를 쉽게 설명합니다.</span></span><span class="principle"><strong>원리</strong> 디스크나 랜카드 데이터를 CPU가 직접 복사하지 않고 DMA 컨트롤러에 맡기면, CPU는 그 시간에 무엇을 할 수 있을까요?</span><span class="practice"><strong>확인</strong> 수백 MB 파일을 복사하거나 동영상을 재생하면서 작업 관리자(또는 활성 상태 보기)를 열어 보세요. 디스크 읽기 속도(MB/s)에 비해 CPU 사용률(%)이 얼마나 낮은지 확인합니다.</span></span></li>
 </ul></div></td></tr>
 <tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>13</th>
-<td class="theme-cell"><span class="phase-label">04 · 빌드·부팅·메모리 관리</span>텍스트 소스 파일은 어떻게 실행 파일이 될까요?</td>
+<th class="week-cell" scope="row"><span>회차</span>15</th>
+<td class="theme-cell"><span class="phase-label">05 · 빌드·부팅·메모리 관리</span>텍스트 소스 파일은 어떻게 실행 파일이 될까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">전처리·컴파일·어셈블과 최적화</span><input class="part-owner" id="w13p1" aria-label="13회 전처리·컴파일·어셈블과 최적화 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">실행 파일 내부 구조(코드·데이터 영역)</span><input class="part-owner" id="w13p2" aria-label="13회 실행 파일 내부 구조(코드·데이터 영역) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">정적 링킹과 재배치(파일 하나로 묶기)</span><input class="part-owner" id="w13p3" aria-label="13회 정적 링킹과 재배치(파일 하나로 묶기) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">공유 라이브러리와 동적 로더</span><input class="part-owner" id="w13p4" aria-label="13회 공유 라이브러리와 동적 로더 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">전처리·컴파일·어셈블과 최적화</span><input class="part-owner" id="w15p1" aria-label="15회 전처리·컴파일·어셈블과 최적화 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">실행 파일 내부 구조(코드·데이터 영역)</span><input class="part-owner" id="w15p2" aria-label="15회 실행 파일 내부 구조(코드·데이터 영역) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">정적 링킹과 재배치(파일 하나로 묶기)</span><input class="part-owner" id="w15p3" aria-label="15회 정적 링킹과 재배치(파일 하나로 묶기) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">공유 라이브러리와 동적 로더</span><input class="part-owner" id="w15p4" aria-label="15회 공유 라이브러리와 동적 로더 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>내가 적은 글자(.c, .java, .js)는 어떻게 아이콘을 더블클릭하면 열리는 앱이 될까요? 내 PC에선 되는데 서버나 도커에서 라이브러리가 없다고 안 열리는 원인까지 이어집니다.</p></div>
@@ -2178,13 +2213,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>공유 라이브러리와 동적 로더</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 모든 앱이 공통 기본 기능을 자기 안에 복사하면 디스크와 RAM이 금방 찹니다. OS가 공용 부품(.dll, .dylib, .so)을 한 곳에 두고 실행 시 연결합니다. Alpine 도커 호환성 오류도 이 부품 종류 차이로 생깁니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 윈도우의 &quot;VCRUNTIME140.dll이 없어 실행할 수 없습니다&quot; 오류와 Alpine 도커 호환 문제를 단번에 이해하고 해법을 찾습니다.</span></span><span class="principle"><strong>원리</strong> 공유 라이브러리를 쓰면 용량을 크게 아끼는 대신, 배포 환경에 맞는 버전의 부품이 없을 때 어떤 문제가 새로 생길까요?</span><span class="practice"><strong>확인</strong> 내 PC에 설치된 큰 앱의 폴더를 열어 .dll(윈도우) 또는 .dylib(맥) 파일들을 살펴봅니다. 정적 방식과 동적 방식이 어울리는 상황을 2가지씩 적어 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>14</th>
+<th class="week-cell" scope="row"><span>회차</span>16</th>
 <td class="theme-cell">전원 버튼을 누르면 누가 첫 코드를 실행할까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">리셋 벡터와 펌웨어(전원 직후 첫 명령)</span><input class="part-owner" id="w14p1" aria-label="14회 리셋 벡터와 펌웨어(전원 직후 첫 명령) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">UEFI·POST·하드웨어 점검과 보안 부팅</span><input class="part-owner" id="w14p2" aria-label="14회 UEFI·POST·하드웨어 점검과 보안 부팅 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">부트로더와 커널 불러오기</span><input class="part-owner" id="w14p3" aria-label="14회 부트로더와 커널 불러오기 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">커널 시작과 첫 번째 프로그램(PID 1)</span><input class="part-owner" id="w14p4" aria-label="14회 커널 시작과 첫 번째 프로그램(PID 1) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">리셋 벡터와 펌웨어(전원 직후 첫 명령)</span><input class="part-owner" id="w16p1" aria-label="16회 리셋 벡터와 펌웨어(전원 직후 첫 명령) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">UEFI·POST·하드웨어 점검과 보안 부팅</span><input class="part-owner" id="w16p2" aria-label="16회 UEFI·POST·하드웨어 점검과 보안 부팅 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">부트로더와 커널 불러오기</span><input class="part-owner" id="w16p3" aria-label="16회 부트로더와 커널 불러오기 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">커널 시작과 첫 번째 프로그램(PID 1)</span><input class="part-owner" id="w16p4" aria-label="16회 커널 시작과 첫 번째 프로그램(PID 1) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>새 RAM을 꽂고 처음 켰더니 화면이 한참 안 나오거나, 공유기 업데이트 중에 &quot;절대 전원을 끄지 마세요&quot;라는 경고가 뜹니다. 모두 컴퓨터가 켜지는 초기 단계와 이어집니다.</p></div>
@@ -2195,13 +2230,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>커널 시작과 첫 번째 프로그램(PID 1)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 커널이 RAM과 장치 준비를 마치면 모든 프로그램의 시작점이 되는 첫 프로그램(PID 1)을 띄웁니다. 그 아래로 바탕화면·와이파이·로그인 창·브라우저가 차례대로 실행됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 부팅이 느릴 때 하드웨어 점검 시간 때문인지 자동 시작 앱 때문인지 구분해 원인을 좁힙니다.</span></span><span class="principle"><strong>원리</strong> 부팅 직후 백그라운드 서비스 여러 개가 동시에 뜰 때, 서로 준비 순서가 어긋나면 어떤 오류가 발생할까요?</span><span class="practice"><strong>확인</strong> 작업 관리자 시작 앱 탭(또는 맥 시스템 설정 → 일반 → 로그인 항목)에서 자동 실행 항목과 마지막 BIOS 시간을 확인하고 OS 단계를 구분해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>15</th>
+<th class="week-cell" scope="row"><span>회차</span>17</th>
 <td class="theme-cell">malloc과 GC는 메모리를 어떻게 쪼개 줄까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">프로그램의 메모리 지도(코드·힙·스택)</span><input class="part-owner" id="w15p1" aria-label="15회 프로그램의 메모리 지도(코드·힙·스택) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">메모리 할당기(malloc/free)의 작동 원리</span><input class="part-owner" id="w15p2" aria-label="15회 메모리 할당기(malloc/free)의 작동 원리 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">메모리 단편화와 묶음 할당(풀·슬랩)</span><input class="part-owner" id="w15p3" aria-label="15회 메모리 단편화와 묶음 할당(풀·슬랩) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">직접 해제 vs 가비지 컬렉션(GC)·JIT</span><input class="part-owner" id="w15p4" aria-label="15회 직접 해제 vs 가비지 컬렉션(GC)·JIT 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">프로그램의 메모리 지도(코드·힙·스택)</span><input class="part-owner" id="w17p1" aria-label="17회 프로그램의 메모리 지도(코드·힙·스택) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">메모리 할당기(malloc/free)의 작동 원리</span><input class="part-owner" id="w17p2" aria-label="17회 메모리 할당기(malloc/free)의 작동 원리 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">메모리 단편화와 묶음 할당(풀·슬랩)</span><input class="part-owner" id="w17p3" aria-label="17회 메모리 단편화와 묶음 할당(풀·슬랩) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">직접 해제 vs 가비지 컬렉션(GC)·JIT</span><input class="part-owner" id="w17p4" aria-label="17회 직접 해제 vs 가비지 컬렉션(GC)·JIT 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>브라우저 탭을 몇 개 안 열었는데 메모리가 수 GB 차고, 자바·노드 서버가 한동안 잘 돌다 메모리 사용량이 안 떨어지기도 합니다. 메모리를 빌리고 돌려주는 두 방식을 비교합니다.</p></div>
@@ -2212,13 +2247,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>직접 해제 vs 가비지 컬렉션(GC)·JIT</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> C·Rust는 직접 혹은 소유권 규칙으로 메모리를 비웁니다. Java·JS는 GC가 안 쓰는 객체를 찾아 비웁니다. 두 방식은 장단점이 뚜렷합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 언어를 고를 때 수동 관리(예측 가능한 낮은 지연·적은 메모리)와 GC(안전성·주기적 청소 비용)의 차이를 객관적으로 따집니다. 안 쓰는 참조를 끊어 누수도 막습니다.</span></span><span class="principle"><strong>원리</strong> 함수 안에서 만든 객체인데 전역 변수나 캐시에 넣어 두면 GC가 왜 못 지울까요? 메모리 정리 중 잠깐 멈춤(STW)이 생기는 이유도 살펴봅니다.</span><span class="practice"><strong>확인</strong> Chrome 개발자 도구(Memory 탭) 또는 Java(VisualVM 등)·Node에서 작은 객체를 대량 생성했다가 참조를 비웁니다. 메모리 그래프가 톱니처럼 오르내리는지 확인해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>16</th>
-<td class="theme-cell"><span class="phase-label">05 · 운영체제 커널과 동시성</span>프로그램은 운영체제와 어디서 만날까요?</td>
+<th class="week-cell" scope="row"><span>회차</span>18</th>
+<td class="theme-cell"><span class="phase-label">06 · 운영체제 커널과 동시성</span>프로그램은 운영체제와 어디서 만날까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">유저 모드와 커널 모드(권한 분리)</span><input class="part-owner" id="w16p1" aria-label="16회 유저 모드와 커널 모드(권한 분리) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">시스템 호출(syscall)과 전환 비용</span><input class="part-owner" id="w16p2" aria-label="16회 시스템 호출(syscall)과 전환 비용 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">파일 디스크립터(FD)와 자원 한도</span><input class="part-owner" id="w16p3" aria-label="16회 파일 디스크립터(FD)와 자원 한도 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">시그널(Ctrl+C·강제 종료·오류 신호)</span><input class="part-owner" id="w16p4" aria-label="16회 시그널(Ctrl+C·강제 종료·오류 신호) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">유저 모드와 커널 모드(권한 분리)</span><input class="part-owner" id="w18p1" aria-label="18회 유저 모드와 커널 모드(권한 분리) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">시스템 호출(syscall)과 전환 비용</span><input class="part-owner" id="w18p2" aria-label="18회 시스템 호출(syscall)과 전환 비용 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">파일 디스크립터(FD)와 자원 한도</span><input class="part-owner" id="w18p3" aria-label="18회 파일 디스크립터(FD)와 자원 한도 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">시그널(Ctrl+C·강제 종료·오류 신호)</span><input class="part-owner" id="w18p4" aria-label="18회 시그널(Ctrl+C·강제 종료·오류 신호) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>브라우저 탭 하나가 뻗어도 PC 전체가 멈추지 않고, 한 앱이 오류 나도 다른 앱 비밀번호를 훔쳐 읽지 못합니다. CPU와 OS가 세운 보안 벽과 공식 출입구(시스템콜)를 살펴봅니다.</p></div>
@@ -2229,13 +2264,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>시그널(Ctrl+C·강제 종료·오류 신호)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 터미널의 Ctrl+C나 작업 관리자의 종료·강제 종료는 모두 OS가 보내는 신호(시그널)입니다. 앱이 신호를 잘 받으면 하던 데이터를 안전하게 저장하고 꺼집니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 종료 요청(Ctrl+C / SIGTERM)과 강제 종료(SIGKILL)를 구분합니다. 서버나 앱 종료 시 진행 중인 작업이 날아가지 않도록 설계합니다.</span></span><span class="principle"><strong>원리</strong> 종료 요청(SIGTERM)은 가로채 정리 시간을 벌 수 있지만, 강제 종료(SIGKILL)는 왜 절대 막지 못하게 설계했을까요?</span><span class="practice"><strong>확인</strong> Java(Runtime.addShutdownHook)나 Node.js(SIGINT 핸들러)로 Ctrl+C를 받았을 때 정리 문구를 띄우고 1초 뒤 안전 종료되는 짧은 코드를 실행해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>17</th>
+<th class="week-cell" scope="row"><span>회차</span>19</th>
 <td class="theme-cell">주소가 같아도 왜 프로세스마다 데이터가 다를까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">가상 주소 공간과 프로세스 격리</span><input class="part-owner" id="w17p1" aria-label="17회 가상 주소 공간과 프로세스 격리 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">페이징과 다단계 페이지 테이블</span><input class="part-owner" id="w17p2" aria-label="17회 페이징과 다단계 페이지 테이블 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">MMU와 TLB(주소 번역 캐시)</span><input class="part-owner" id="w17p3" aria-label="17회 MMU와 TLB(주소 번역 캐시) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">페이지 폴트와 스왑·버벅임(스래싱)</span><input class="part-owner" id="w17p4" aria-label="17회 페이지 폴트와 스왑·버벅임(스래싱) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">가상 주소 공간과 프로세스 격리</span><input class="part-owner" id="w19p1" aria-label="19회 가상 주소 공간과 프로세스 격리 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">페이징과 다단계 페이지 테이블</span><input class="part-owner" id="w19p2" aria-label="19회 페이징과 다단계 페이지 테이블 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">MMU와 TLB(주소 번역 캐시)</span><input class="part-owner" id="w19p3" aria-label="19회 MMU와 TLB(주소 번역 캐시) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">페이지 폴트와 스왑·버벅임(스래싱)</span><input class="part-owner" id="w19p4" aria-label="19회 페이지 폴트와 스왑·버벅임(스래싱) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>16GB RAM PC에서 앱들의 합계 사용량이 20GB가 넘어도 안 꺼지기도 하고, 작업 관리자에 가상 메모리와 실제 메모리가 따로 보입니다. 가상 메모리의 구조를 해부합니다.</p></div>
@@ -2246,13 +2281,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>페이지 폴트와 스왑·버벅임(스래싱)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> OS는 메모리를 요청받을 때 바로 RAM을 안 주고 처음 쓸 때 연결합니다(페이지 폴트). RAM이 차서 디스크(스왑/페이지 파일)로 밀어내기 시작하면 PC가 크게 버벅입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> RAM이 부족하면 PC가 클릭마다 멈칫거리는 스래싱 현상을 진단합니다. RAM 증설 체감이 큰 구간도 정확히 설명합니다.</span></span><span class="principle"><strong>원리</strong> 빈 페이지를 처음 연결하는 가벼운 폴트(minor)와 디스크에서 다시 읽는 무거운 폴트(major)는 속도 차이가 얼마나 날까요?</span><span class="practice"><strong>확인</strong> 큰 배열(예: 500MB)을 만들기만 한 직후와 4,096바이트마다 값을 써 넣은 직후의 소요 시간·메모리 증가량을 작업 관리자(또는 활성 상태 보기)로 비교해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>18</th>
+<th class="week-cell" scope="row"><span>회차</span>20</th>
 <td class="theme-cell">코어 4개로 프로그램 100개를 어떻게 동시에 돌릴까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">프로세스 상태와 관리 정보(PCB)</span><input class="part-owner" id="w18p1" aria-label="18회 프로세스 상태와 관리 정보(PCB) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">프로세스 복제(fork)와 Copy-on-Write(COW)</span><input class="part-owner" id="w18p2" aria-label="18회 프로세스 복제(fork)와 Copy-on-Write(COW) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">선점형 스케줄링과 타임 슬라이스</span><input class="part-owner" id="w18p3" aria-label="18회 선점형 스케줄링과 타임 슬라이스 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">문맥 교환(Context Switch)과 캐시 오염 비용</span><input class="part-owner" id="w18p4" aria-label="18회 문맥 교환(Context Switch)과 캐시 오염 비용 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">프로세스 상태와 관리 정보(PCB)</span><input class="part-owner" id="w20p1" aria-label="20회 프로세스 상태와 관리 정보(PCB) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">프로세스 복제(fork)와 Copy-on-Write(COW)</span><input class="part-owner" id="w20p2" aria-label="20회 프로세스 복제(fork)와 Copy-on-Write(COW) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">선점형 스케줄링과 타임 슬라이스</span><input class="part-owner" id="w20p3" aria-label="20회 선점형 스케줄링과 타임 슬라이스 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">문맥 교환(Context Switch)과 캐시 오염 비용</span><input class="part-owner" id="w20p4" aria-label="20회 문맥 교환(Context Switch)과 캐시 오염 비용 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>코어가 4개뿐인 노트북에서도 음악, 브라우저 탭 30개, 메신저, 백신, IDE가 안 끊기고 돕니다. 시간 조각 나누기와 작업 전환 비용을 살펴봅니다.</p></div>
@@ -2263,13 +2298,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>문맥 교환(Context Switch)과 캐시 오염 비용</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 일을 바꿀 때는 이전 작업 상태를 저장하고 새 작업 상태를 꺼냅니다. 더 큰 손해는 방금 데워 둔 CPU 캐시가 새 작업 데이터로 덮어씌워져 식어 버린다는 점입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 스레드를 무작정 늘렸다가 전환 비용 때문에 오히려 처리량이 떨어지는 함정을 미리 피합니다.</span></span><span class="principle"><strong>원리</strong> 같은 프로그램 안의 스레드 전환이 서로 다른 프로그램 전환보다 조금 더 가벼운 이유는 어떤 공유 정보 덕분일까요?</span><span class="practice"><strong>확인</strong> 한 과목 2시간 공부 대 4과목 5분씩 번갈아 공부를 떠올리며, 책 펴고 정리하는 전환 시간(문맥 교환)과 집중 회복(캐시 예열)을 계산해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>19</th>
+<th class="week-cell" scope="row"><span>회차</span>21</th>
 <td class="theme-cell">동시에 더하면 왜 값이 사라질까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">스레드 구조(공유 공간 vs 각자 공간)</span><input class="part-owner" id="w19p1" aria-label="19회 스레드 구조(공유 공간 vs 각자 공간) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">경쟁 상태(Race Condition)와 임계 구역</span><input class="part-owner" id="w19p2" aria-label="19회 경쟁 상태(Race Condition)와 임계 구역 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">CPU의 원자적 연산(CAS·LOCK)</span><input class="part-owner" id="w19p3" aria-label="19회 CPU의 원자적 연산(CAS·LOCK) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">스핀락·뮤텍스·조건 변수</span><input class="part-owner" id="w19p4" aria-label="19회 스핀락·뮤텍스·조건 변수 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">스레드 구조(공유 공간 vs 각자 공간)</span><input class="part-owner" id="w21p1" aria-label="21회 스레드 구조(공유 공간 vs 각자 공간) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">경쟁 상태(Race Condition)와 임계 구역</span><input class="part-owner" id="w21p2" aria-label="21회 경쟁 상태(Race Condition)와 임계 구역 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">CPU의 원자적 연산(CAS·LOCK)</span><input class="part-owner" id="w21p3" aria-label="21회 CPU의 원자적 연산(CAS·LOCK) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">스핀락·뮤텍스·조건 변수</span><input class="part-owner" id="w21p4" aria-label="21회 스핀락·뮤텍스·조건 변수 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>두 사람이 공유 메모장의 숫자 100을 동시에 보고 각자 1씩 더해 저장하면 결과는 101로 줄어듭니다. CPU 명령부터 잠금장치까지 이 버그의 뿌리를 봅니다.</p></div>
@@ -2280,13 +2315,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>스핀락·뮤텍스·조건 변수</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 풀릴 때까지 빙글빙글 돌며 기다리는 스핀락은 아주 짧은 대기에만 알맞습니다. OS에 풀리면 깨워 달라고 요청해 잠드는 뮤텍스는 긴 대기에 어울립니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 대기 시간 길이에 맞춰 스핀락·뮤텍스·조건 변수를 골라 씁니다. 조건 재확인 없이 한 번만 깨어나는 실수도 막습니다.</span></span><span class="principle"><strong>원리</strong> 자물쇠가 0.001ms 만에 풀릴 때와 10ms 뒤에 풀릴 때, 돌며 기다리기(스핀락)와 잠들었다 깨어나기(뮤텍스) 중 각각 어느 쪽이 유리할까요?</span><span class="practice"><strong>확인</strong> 편한 언어의 Lock이나 Mutex로 공유 카운터 버그를 고쳐 정확성을 확인합니다. 잠금 안에 1ms 대기를 넣었을 때 전체 시간이 얼마나 늘어나는지 비교해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>20</th>
+<th class="week-cell" scope="row"><span>회차</span>22</th>
 <td class="theme-cell">동시성 버그는 왜 재현조차 어려울까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">명령어 재배치와 메모리 배리어</span><input class="part-owner" id="w20p1" aria-label="20회 명령어 재배치와 메모리 배리어 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">가시성과 Release·Acquire 약속</span><input class="part-owner" id="w20p2" aria-label="20회 가시성과 Release·Acquire 약속 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">교착 상태(Deadlock) 4조건과 예방</span><input class="part-owner" id="w20p3" aria-label="20회 교착 상태(Deadlock) 4조건과 예방 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">기아·우선순위 역전과 락 경합 줄이기</span><input class="part-owner" id="w20p4" aria-label="20회 기아·우선순위 역전과 락 경합 줄이기 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">명령어 재배치와 메모리 배리어</span><input class="part-owner" id="w22p1" aria-label="22회 명령어 재배치와 메모리 배리어 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">가시성과 Release·Acquire 약속</span><input class="part-owner" id="w22p2" aria-label="22회 가시성과 Release·Acquire 약속 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">교착 상태(Deadlock) 4조건과 예방</span><input class="part-owner" id="w22p3" aria-label="22회 교착 상태(Deadlock) 4조건과 예방 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">기아·우선순위 역전과 락 경합 줄이기</span><input class="part-owner" id="w22p4" aria-label="22회 기아·우선순위 역전과 락 경합 줄이기 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>내 컴퓨터에선 백 번 돌려도 통과하다가 실제 사용자가 몰릴 때만 가끔 멈추거나 엉뚱한 값이 나옵니다. 순서 뒤집힘과 4조건 데드락을 정리합니다.</p></div>
@@ -2297,13 +2332,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>기아·우선순위 역전과 락 경합 줄이기</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 멈추진 않았어도 한 스레드가 계속 밀리거나(기아), 낮은 우선순위 작업이 락을 잡은 채 밀려 급한 작업까지 지연될 수 있습니다(화성 탐사선 패스파인더 장애). 큰 락 하나에 여러 스레드가 몰리면 성능도 급락합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 큰 잠금을 여러 구역으로 나누거나(샤딩) 각자 변수에 센 뒤 마지막에 합치는 설계로 멀티코어 속도를 끌어올립니다.</span></span><span class="principle"><strong>원리</strong> 공유 카운터 하나를 매번 잠그는 방식보다, 스레드마다 따로 센 뒤 끝날 때 합치는 방식이 왜 더 빠를까요?</span><span class="practice"><strong>확인</strong> 편한 언어로 스레드 4개가 100만 번씩 셀 때 잠긴 단일 카운터와 스레드별 4개 카운터 후 합산의 실행 시간을 비교해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>21</th>
-<td class="theme-cell"><span class="phase-label">06 · 영속성·커널 I/O·종합 해부</span>파일 이름과 디스크 블록은 어떻게 연결될까요?</td>
+<th class="week-cell" scope="row"><span>회차</span>23</th>
+<td class="theme-cell"><span class="phase-label">07 · 영속성·커널 I/O·종합 해부</span>파일 이름과 디스크 블록은 어떻게 연결될까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">디스크 블록과 가상 파일 시스템(VFS)</span><input class="part-owner" id="w21p1" aria-label="21회 디스크 블록과 가상 파일 시스템(VFS) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">inode·폴더 구조·하드/심볼릭 링크</span><input class="part-owner" id="w21p2" aria-label="21회 inode·폴더 구조·하드/심볼릭 링크 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">블록 할당(익스텐트)과 공간 낭비</span><input class="part-owner" id="w21p3" aria-label="21회 블록 할당(익스텐트)과 공간 낭비 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">정전 복구와 저널링·COW 파일시스템</span><input class="part-owner" id="w21p4" aria-label="21회 정전 복구와 저널링·COW 파일시스템 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">디스크 블록과 가상 파일 시스템(VFS)</span><input class="part-owner" id="w23p1" aria-label="23회 디스크 블록과 가상 파일 시스템(VFS) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">inode·폴더 구조·하드/심볼릭 링크</span><input class="part-owner" id="w23p2" aria-label="23회 inode·폴더 구조·하드/심볼릭 링크 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">블록 할당(익스텐트)과 공간 낭비</span><input class="part-owner" id="w23p3" aria-label="23회 블록 할당(익스텐트)과 공간 낭비 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">정전 복구와 저널링·COW 파일시스템</span><input class="part-owner" id="w23p4" aria-label="23회 정전 복구와 저널링·COW 파일시스템 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>큰 로그 파일을 지웠는데 디스크 용량이 안 줄어들고, 정전 후 다시 켰는데 파일 시스템이 안 깨지는 비밀이 파일 이름·알맹이(inode)·작업 일지(저널)에 있습니다.</p></div>
@@ -2314,13 +2349,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>정전 복구와 저널링·COW 파일시스템</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 파일을 저장할 때는 데이터·크기·폴더 목록 여러 곳을 고칩니다. 중간 정전으로 구조가 꼬이지 않게 작업 일지를 먼저 쓰는 저널링이나 새 곳에 다 쓰고 교체하는 COW를 씁니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 갑자기 전원이 나가도 파일 시스템 전체가 안 깨지는 이유를 설명합니다. 중요 파일을 안전하게 바꾸는 임시 파일 저장 → 이름 교체 패턴도 익힙니다.</span></span><span class="principle"><strong>원리</strong> 파일을 직접 덮어쓰다 정전되면 파일이 깨집니다. 임시 파일에 저장한 뒤 이름만 바꾸면 왜 훨씬 안전할까요?</span><span class="practice"><strong>확인</strong> 문서 편집기가 저장 시 .tmp 임시 파일을 생성해 교체하는 흐름을 단계별로 그려 보세요. 어느 단계에서 전원이 꺼져도 원본이 사는지 확인합니다.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>22</th>
+<th class="week-cell" scope="row"><span>회차</span>24</th>
 <td class="theme-cell">파일을 저장하면 정말 디스크에 바로 기록될까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">앱 버퍼와 OS 페이지 캐시</span><input class="part-owner" id="w22p1" aria-label="22회 앱 버퍼와 OS 페이지 캐시 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">Dirty Page·늦은 쓰기와 mmap</span><input class="part-owner" id="w22p2" aria-label="22회 Dirty Page·늦은 쓰기와 mmap 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">flush와 fsync(진짜 저장하기)</span><input class="part-owner" id="w22p3" aria-label="22회 flush와 fsync(진짜 저장하기) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">버퍼드 I/O vs Direct I/O와 쓰기 증폭</span><input class="part-owner" id="w22p4" aria-label="22회 버퍼드 I/O vs Direct I/O와 쓰기 증폭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">앱 버퍼와 OS 페이지 캐시</span><input class="part-owner" id="w24p1" aria-label="24회 앱 버퍼와 OS 페이지 캐시 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">Dirty Page·늦은 쓰기와 mmap</span><input class="part-owner" id="w24p2" aria-label="24회 Dirty Page·늦은 쓰기와 mmap 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">flush와 fsync(진짜 저장하기)</span><input class="part-owner" id="w24p3" aria-label="24회 flush와 fsync(진짜 저장하기) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">버퍼드 I/O vs Direct I/O와 쓰기 증폭</span><input class="part-owner" id="w24p4" aria-label="24회 버퍼드 I/O vs Direct I/O와 쓰기 증폭 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>저장 완료가 떴는데 직후 정전이 나니 빈 파일이 남기도 합니다. 반대로 방금 닫은 큰 파일을 다시 열면 눈 깜짝할 새 열리는 일도 같은 원리에서 나옵니다.</p></div>
@@ -2331,13 +2366,13 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>버퍼드 I/O vs Direct I/O와 쓰기 증폭</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 자체 RAM 캐시를 이미 쓰는 데이터베이스는 OS 캐시까지 거치면 데이터를 두 번 보관하는 꼴입니다. 앱이 100MB만 썼는데 SSD 내부 정리 때문에 300MB가 기록되는 쓰기 증폭도 생깁니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> DB가 OS 캐시를 건너뛰는 Direct I/O의 이유를 설명합니다. 작은 로그를 덮어쓰기보다 이어 쓰기(Append-Only)가 SSD 수명과 속도에 유리한 이유도 압니다.</span></span><span class="principle"><strong>원리</strong> 데이터베이스가 OS 페이지 캐시를 건너뛰고 디스크를 직접 읽고 쓰면 메모리 낭비와 갑작스러운 지연이 왜 줄어들까요?</span><span class="practice"><strong>확인</strong> 작은 조각 10만 번 덮어쓰기와 한 덩어리로 끝에 이어 붙이기 중 SSD 정리 작업(쓰기 증폭)이 적은 쪽을 고르고 이유를 정리해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>23</th>
+<th class="week-cell" scope="row"><span>회차</span>25</th>
 <td class="theme-cell">운영체제는 수많은 입출력과 자원을 어떻게 제어할까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">논블로킹 I/O와 멀티플렉싱(epoll·kqueue)</span><input class="part-owner" id="w23p1" aria-label="23회 논블로킹 I/O와 멀티플렉싱(epoll·kqueue) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">비동기 I/O(io_uring)와 제로카피</span><input class="part-owner" id="w23p2" aria-label="23회 비동기 I/O(io_uring)와 제로카피 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">네임스페이스(컨테이너의 시야 격리)</span><input class="part-owner" id="w23p3" aria-label="23회 네임스페이스(컨테이너의 시야 격리) 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">cgroups 자원 제한과 OOM Killer</span><input class="part-owner" id="w23p4" aria-label="23회 cgroups 자원 제한과 OOM Killer 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">논블로킹 I/O와 멀티플렉싱(epoll·kqueue)</span><input class="part-owner" id="w25p1" aria-label="25회 논블로킹 I/O와 멀티플렉싱(epoll·kqueue) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">비동기 I/O(io_uring)와 제로카피</span><input class="part-owner" id="w25p2" aria-label="25회 비동기 I/O(io_uring)와 제로카피 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">네임스페이스(컨테이너의 시야 격리)</span><input class="part-owner" id="w25p3" aria-label="25회 네임스페이스(컨테이너의 시야 격리) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">cgroups 자원 제한과 OOM Killer</span><input class="part-owner" id="w25p4" aria-label="25회 cgroups 자원 제한과 OOM Killer 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
 <div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>서버 한 대가 수만 접속을 버티는 비결이나 Docker 컨테이너가 가볍고도 &quot;Exit 137&quot; 메모리 초과로 꺼지는 현상 뒤에는 OS의 입출력·자원 제어 기능이 있습니다.</p></div>
@@ -2348,21 +2383,21 @@ input.part-owner::placeholder{color:#acb6a0}
 <li><span class="question-text"><b>cgroups 자원 제한과 OOM Killer</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 네임스페이스가 보이는 범위를 나눈다면 cgroups는 쓸 수 있는 CPU와 RAM 한도를 정합니다. 컨테이너가 갑자기 &quot;Exit 137&quot;로 죽으면 한도 초과로 OS가 강제 종료(OOM)시킨 것입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> &quot;Exit 137&quot;과 CPU 제한(쓰로틀링) 오류를 만났을 때 메모리 추이를 보고 한도 부족인지 누수인지 바로 판단합니다.</span></span><span class="principle"><strong>원리</strong> 메모리 한도가 256MB인 컨테이너가 300MB를 쓰려 하면 PC 전체는 멀쩡한데 그 프로그램만 종료(SIGKILL / 137)됩니다. 왜 그럴까요?</span><span class="practice"><strong>확인</strong> Docker가 있다면 docker run --memory=64m 옵션으로 메모리를 계속 늘리는 짧은 Java나 JS 코드를 돌려 &quot;Exit 137&quot;을 직접 확인합니다. 없다면 OOM 사례를 정리해 보세요.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>24</th>
+<th class="week-cell" scope="row"><span>회차</span>26</th>
 <td class="theme-cell">프로그램 실행부터 파일 저장까지 기계 안에서 무슨 일이 벌어질까요?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">전원 버튼에서 내 프로그램 시작까지</span><input class="part-owner" id="w24p1" aria-label="24회 전원 버튼에서 내 프로그램 시작까지 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">코드 한 줄이 겪는 CPU·메모리 여정</span><input class="part-owner" id="w24p2" aria-label="24회 코드 한 줄이 겪는 CPU·메모리 여정 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">멀티스레드와 파일 저장의 전체 여정</span><input class="part-owner" id="w24p3" aria-label="24회 멀티스레드와 파일 저장의 전체 여정 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">병목 찾기 종합(측정으로 원인 증명하기)</span><input class="part-owner" id="w24p4" aria-label="24회 병목 찾기 종합(측정으로 원인 증명하기) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">전원 버튼에서 내 프로그램 시작까지</span><input class="part-owner" id="w26p1" aria-label="26회 전원 버튼에서 내 프로그램 시작까지 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">코드 한 줄이 겪는 CPU·메모리 여정</span><input class="part-owner" id="w26p2" aria-label="26회 코드 한 줄이 겪는 CPU·메모리 여정 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">멀티스레드와 파일 저장의 전체 여정</span><input class="part-owner" id="w26p3" aria-label="26회 멀티스레드와 파일 저장의 전체 여정 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">병목 찾기 종합(측정으로 원인 증명하기)</span><input class="part-owner" id="w26p4" aria-label="26회 병목 찾기 종합(측정으로 원인 증명하기) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>24주 동안 살펴본 스위치·CPU·캐시·버스·부팅·메모리·OS·파일 시스템을 한 줄 이야기로 모두 엮습니다. 이제 내 컴퓨터 안에서 벌어지는 일을 막힘없이 그립니다.</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 체감 사례</span><p>26주 동안 살펴본 스위치·CPU·캐시·버스·부팅·메모리·OS·파일 시스템을 한 줄 이야기로 모두 엮습니다. 이제 내 컴퓨터 안에서 벌어지는 일을 막힘없이 그립니다.</p></div>
 <div class="question-panel"><ul class="question-list">
 <li><span class="question-text"><b>전원 버튼에서 내 프로그램 시작까지</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 따로 익힌 부팅, 실행 파일, OS, 가상 메모리가 하나로 이어져야 아이콘 더블클릭으로 앱이 뜨는 장면이 투명하게 보입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 전원 인가 → UEFI → 부트로더 → 커널 → PID 1 → 실행 파일 적재 → 가상 메모리 배치 → main 실행을 한 장의 지도로 그려 설명합니다.</span></span><span class="principle"><strong>원리</strong> 아이콘을 더블클릭한 순간부터 첫 창이 뜨기 전까지, OS와 CPU는 파일에서 무엇을 읽어 어디에 배치할까요?</span><span class="practice"><strong>확인</strong> 종이 한 장에 전원 버튼부터 프로그램 첫 줄 실행까지 7단계를 직접 그려 봅니다. 막히는 단계가 있으면 해당 주차로 돌아가 빈칸을 채워 보세요.</span></span></li>
 <li><span class="question-text"><b>코드 한 줄이 겪는 CPU·메모리 여정</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 평범한 sum += a[i]; 한 줄도 분기 예측, 파이프라인, 캐시 라인, 주소 번역(TLB), DRAM까지 여러 관문을 통과합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 똑같은 한 줄 코드가 어떤 때는 순식간에 끝나고 어떤 때는 수백 배 느려집니다. 어느 관문에서 막혔는지 차례로 추적합니다.</span></span><span class="principle"><strong>원리</strong> 배열 원소 하나를 더할 때 캐시·TLB가 모두 적중하면 순식간입니다. RAM이나 디스크까지 가면 대기가 대략 몇 배 길어질까요?</span><span class="practice"><strong>확인</strong> sum += a[i]; 가 지나는 관문 5개(해석 → 분기 예측 → TLB → L1/L2/L3 → RAM) 체크리스트를 만들고, 각 단계에서 느려지는 코드 예시를 하나씩 붙여 보세요.</span></span></li>
 <li><span class="question-text"><b>멀티스레드와 파일 저장의 전체 여정</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 여러 스레드가 값을 함께 고친 뒤 파일로 남기는 일은 하드웨어(MESI·배리어·DMA·SSD)와 OS(락·페이지 캐시·저널·fsync)가 손발을 맞춰야 완성됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 데이터가 섞였을 때와 정전 후 저장 내용이 사라졌을 때 각각 어느 계층 약속이 깨졌는지 구분해 고칩니다.</span></span><span class="principle"><strong>원리</strong> 멀티스레드 안전장치(락·배리어)와 정전 대비 안전장치(fsync) 중 하나만 빠져도 각각 어떤 사고가 날까요?</span><span class="practice"><strong>확인</strong> 스레드 2개가 공유 카운터를 올린 뒤 파일에 저장하는 흐름을 놓고, 락 누락과 fsync 누락 시의 결과를 짝지어 설명해 보세요.</span></span></li>
-<li><span class="question-text"><b>병목 찾기 종합(측정으로 원인 증명하기)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 머리로 아는 것과 실제 느린 코드를 고치는 일은 다릅니다. 추측하지 않고 CPU·메모리·디스크·동시성 중 어느 쪽이 병목인지 숫자로 확인하는 습관이 24주 공부의 열쇠입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 낯선 프로그램이 느릴 때 작업 관리자·활성 상태 보기·개발자 도구·시간 측정만으로 범인(CPU·분기/캐시·메모리·락·파일 저장)을 좁혀냅니다.</span></span><span class="principle"><strong>원리</strong> 느리다는 같은 증상에서 CPU 100%, CPU는 낮고 디스크 100%, 둘 다 낮은데 멈춘 상황일 때 각각 무엇부터 의심해야 할까요?</span><span class="practice"><strong>확인</strong> 앞의 느린 코드 4종(뒤섞인 if문·열 우선 배열·락 경합 카운터·매 줄 fsync) 중 하나를 골라 개선 전후 시간과 시스템 모니터 변화를 재서 공유해 보세요.</span></span></li>
+<li><span class="question-text"><b>병목 찾기 종합(측정으로 원인 증명하기)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 머리로 아는 것과 실제 느린 코드를 고치는 일은 다릅니다. 추측하지 않고 CPU·메모리·디스크·동시성 중 어느 쪽이 병목인지 숫자로 확인하는 습관이 26주 공부의 열쇠입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 낯선 프로그램이 느릴 때 작업 관리자·활성 상태 보기·개발자 도구·시간 측정만으로 범인(CPU·분기/캐시·메모리·락·파일 저장)을 좁혀냅니다.</span></span><span class="principle"><strong>원리</strong> 느리다는 같은 증상에서 CPU 100%, CPU는 낮고 디스크 100%, 둘 다 낮은데 멈춘 상황일 때 각각 무엇부터 의심해야 할까요?</span><span class="practice"><strong>확인</strong> 앞의 느린 코드 4종(뒤섞인 if문·열 우선 배열·락 경합 카운터·매 줄 fsync) 중 하나를 골라 개선 전후 시간과 시스템 모니터 변화를 재서 공유해 보세요.</span></span></li>
 </ul></div></td></tr>
 </tbody>
           </table>
@@ -2381,7 +2416,7 @@ input.part-owner::placeholder{color:#acb6a0}
 
     <footer>
       <span>ArcherLab IT Story · 순수 컴퓨터 정복 스터디</span>
-      <span class="footer-note">24주 커리큘럼</span>
+      <span class="footer-note">26주 커리큘럼</span>
     </footer>
 
     <script>
@@ -2392,12 +2427,13 @@ input.part-owner::placeholder{color:#acb6a0}
         const status = document.getElementById("filter-status");
         const noResults = document.getElementById("no-results");
         const phaseRanges = [
-          { key: "logic", from: 1, to: 4 },
-          { key: "cpu", from: 5, to: 8 },
-          { key: "memio", from: 9, to: 12 },
-          { key: "exec", from: 13, to: 15 },
-          { key: "os", from: 16, to: 20 },
-          { key: "storage", from: 21, to: 24 }
+          { key: "device", from: 1, to: 2 },
+          { key: "logic", from: 3, to: 6 },
+          { key: "cpu", from: 7, to: 10 },
+          { key: "memio", from: 11, to: 14 },
+          { key: "exec", from: 15, to: 17 },
+          { key: "os", from: 18, to: 22 },
+          { key: "storage", from: 23, to: 26 }
         ];
         let activePhase = "all";
         let sectionTitle = "";
@@ -2497,7 +2533,7 @@ input.part-owner::placeholder{color:#acb6a0}
         });
 
         document.querySelectorAll("input.part-owner").forEach((input) => {
-          const key = "itstory-comp24-" + input.id;
+          const key = "itstory-comp26-" + input.id;
           try { input.value = localStorage.getItem(key) || ""; } catch {}
           input.addEventListener("input", () => {
             try { localStorage.setItem(key, input.value); } catch { status.textContent = "이름을 저장하지 못했습니다"; }
