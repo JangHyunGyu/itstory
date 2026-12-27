@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="color-scheme" content="dark" />
-    <title>풀스택 개발자 기초 스터디 · 36주 커리큘럼 | ArcherLab IT Story</title>
+    <title>순수 컴퓨터 정복 스터디 · 24주 커리큘럼 | ArcherLab IT Story</title>
     <meta
       name="description"
-      content="IT 입문자가 함께 공부하며 개념과 원리를 익히는 36주 풀스택 개발자 기초 스터디 커리큘럼"
+      content="논리 게이트에서 CPU·메모리·입출력·운영체제까지, 컴퓨터라는 기기 자체를 밑바닥부터 정복하는 24주 시스템 커리큘럼"
     />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="assets/vendor/pretendard/pretendard.css" />
@@ -1886,9 +1886,10 @@ input.part-owner::placeholder{color:#acb6a0}
 .topic-hint{display:grid;gap:6px;padding:9px 11px;margin:0 0 9px;border:1px solid rgba(159,194,255,0.16);border-radius:9px;background:rgba(122,166,240,0.065);color:#cbd9f0;font-size:12px;line-height:1.52}
 .topic-hint__row{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px;align-items:start;word-break:keep-all;overflow-wrap:anywhere}
 .topic-hint__row strong{display:inline-block;margin:1px 0 0;padding:1px 6px;border-radius:5px;background:rgba(159,194,255,0.14);color:#dceaff;font-size:10.5px;font-weight:750;white-space:nowrap}
+.topic-hint__row--benefit strong{background:rgba(181,239,87,0.14);color:#dcff9e}
 @media (min-width: 761px){tbody tr:has(.question-toggle[aria-expanded="true"])>th,tbody tr:has(.question-toggle[aria-expanded="true"])>td{vertical-align:top}}
 @media (max-width: 760px){.week-cell,.theme-cell,.parts-cell{width:auto}.week-story p{font-size:12px}.topic-hint{font-size:11.5px;padding:8px 10px}}
-@media print{.question-panel[hidden],.question-list[hidden]{display:block!important}.question-toggle,.roadmap-tools{display:none!important}tr{break-inside:avoid}.week-story{border-color:#b8c8a0;background:#f5f9ef}.week-story__label{color:#415f16}.week-story p{color:#222222}.topic-hint{border-color:#b8c6d8;background:#f4f7fb;color:#222222}.topic-hint__row strong{background:#dde7f5;color:#1b365d}}
+@media print{.question-panel[hidden],.question-list[hidden]{display:block!important}.question-toggle,.roadmap-tools{display:none!important}tr{break-inside:avoid}.week-story{border-color:#b8c8a0;background:#f5f9ef}.week-story__label{color:#415f16}.week-story p{color:#222222}.topic-hint{border-color:#b8c6d8;background:#f4f7fb;color:#222222}.topic-hint__row strong{background:#dde7f5;color:#1b365d}.topic-hint__row--benefit strong{background:#e3f0d3;color:#2f4c10}}
 </style>
     <script src="/assets/js/archerlab-session.js" defer data-archerlab-account data-account-theme="itstory-dark"></script>
   </head>
@@ -1896,7 +1897,7 @@ input.part-owner::placeholder{color:#acb6a0}
     <header class="page-header">
       <div class="page-header__inner">
         <a class="brand" href="/" aria-label="ArcherLab IT Story"><span class="brand-prefix">ArcherLab </span>IT Story</a>
-        <span class="header-label">2027 풀스택 개발자 기초 스터디</span>
+        <span class="header-label">2027 순수 컴퓨터 스터디</span>
         <div class="header-actions"><a class="home-link" href="https://itstory.archerlab.dev/index.html" aria-label="IT Story 홈으로 이동">IT Story 홈</a><span data-archerlab-account-slot></span></div>
       </div>
     </header>
@@ -1905,10 +1906,10 @@ input.part-owner::placeholder{color:#acb6a0}
       <section class="table-section" aria-labelledby="roadmap-heading">
         <div class="section-heading">
           <div>
-            <p class="section-kicker">01—36 / ROADMAP</p>
-            <h1 id="roadmap-heading">전기 신호부터 화면의 픽셀까지</h1>
+            <p class="section-kicker">01—24 / ROADMAP</p>
+            <h1 id="roadmap-heading">스위치에서 운영체제까지</h1>
           </div>
-          <p class="section-heading__meta">상반기 · 전기 신호에서 운영체제까지<br>하반기 · 클릭이 서버를 거쳐 화면에 돌아오기까지</p>
+          <p class="section-heading__meta">전반기 · 논리회로에서 CPU·메모리·입출력까지<br>후반기 · 컴파일에서 커널·가상메모리·파일시스템까지</p>
         </div>
 
         <div class="roadmap-tools" aria-label="커리큘럼 찾기">
@@ -1917,24 +1918,29 @@ input.part-owner::placeholder{color:#acb6a0}
               <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
               <path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
             </svg>
-            <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">회차·주제·실무 질문 검색</span>
-            <input id="roadmap-search" type="search" placeholder="회차·주제·실무 질문 검색" autocomplete="off" />
+            <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">회차·주제·왜 배울까·질문 검색</span>
+            <input id="roadmap-search" type="search" placeholder="회차·주제·왜 배울까·질문 검색" autocomplete="off" />
           </label>
-          <div class="phase-filters" role="group" aria-label="상반기·하반기 필터">
+          <div class="phase-filters" role="group" aria-label="단계별 필터">
             <button class="phase-filter" type="button" data-phase="all" aria-pressed="true">전체</button>
-            <button class="phase-filter" type="button" data-phase="first" aria-pressed="false">상반기 01–18</button>
-<button class="phase-filter" type="button" data-phase="last" aria-pressed="false">하반기 19–36</button></div>
-          <output class="filter-status" id="filter-status" aria-live="polite">전체 36회차</output>
+            <button class="phase-filter" type="button" data-phase="logic" aria-pressed="false">01 논리·데이터 (01–04)</button>
+            <button class="phase-filter" type="button" data-phase="cpu" aria-pressed="false">02 CPU 구조 (05–08)</button>
+            <button class="phase-filter" type="button" data-phase="memio" aria-pressed="false">03 메모리·I/O (09–12)</button>
+            <button class="phase-filter" type="button" data-phase="exec" aria-pressed="false">04 실행·부팅 (13–15)</button>
+            <button class="phase-filter" type="button" data-phase="os" aria-pressed="false">05 커널·동시성 (16–20)</button>
+            <button class="phase-filter" type="button" data-phase="storage" aria-pressed="false">06 저장·종합 (21–24)</button>
+          </div>
+          <output class="filter-status" id="filter-status" aria-live="polite">전체 24회차</output>
         </div>
 
         <div class="table-note" aria-hidden="true">
           <span><strong>발표 인원</strong> · 매주 4명 · 입력한 이름은 이 브라우저에 저장됩니다</span>
-          <span>매주 네 명이 한 주제씩 맡습니다. 실무 질문에 답할 때는 원리를 설명하고 근거를 보여 주세요.</span>
+          <span>상세 주제마다 왜 공부해야 하는지, 익히면 무엇을 할 수 있는지, 원리·실측 질문을 담았습니다.</span>
         </div>
 
-        <div class="table-scroll" tabindex="0" role="region" aria-label="36주 풀스택 개발자 기초 스터디 표">
+        <div class="table-scroll" tabindex="0" role="region" aria-label="24주 순수 컴퓨터 정복 스터디 표">
           <table>
-            <caption>36주 풀스택 개발자 기초 스터디 커리큘럼</caption>
+            <caption>24주 순수 컴퓨터 정복 스터디 커리큘럼</caption>
             <colgroup>
               <col style="width: 76px" />
               <col style="width: 190px" />
@@ -1946,621 +1952,417 @@ input.part-owner::placeholder{color:#acb6a0}
                 <th scope="col">회차</th>
                 <th scope="col">공통 주제</th>
                 <th scope="col">회차별 발표 주제</th>
-                <th scope="col">실무 사례와 발표 질문</th>
+                <th scope="col">학습 이유 · 원리 · 실측 질문</th>
               </tr>
             </thead>
             <tbody>
 <tr class="phase-start">
 <th class="week-cell" scope="row"><span>회차</span>01</th>
-<td class="theme-cell"><span class="phase-label">01 · 전기와 정보</span>코드를 실행하면 왜 전기를 쓸까?</td>
+<td class="theme-cell"><span class="phase-label">01 · 논리와 데이터</span>전압은 어떻게 논리가 될까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">원자와 전자</span><input class="part-owner" id="w1p1" aria-label="1회 원자와 전자 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">전하와 전기장</span><input class="part-owner" id="w1p2" aria-label="1회 전하와 전기장 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">전위와 디지털 신호</span><input class="part-owner" id="w1p3" aria-label="1회 전위와 디지털 신호 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">전류와 전력</span><input class="part-owner" id="w1p4" aria-label="1회 전류와 전력 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">MOSFET 스위치와 CMOS</span><input class="part-owner" id="w1p1" aria-label="1회 MOSFET 스위치와 CMOS 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">불 대수와 NOT·AND·OR</span><input class="part-owner" id="w1p2" aria-label="1회 불 대수와 NOT·AND·OR 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">드모르간 법칙과 논리 간소화</span><input class="part-owner" id="w1p3" aria-label="1회 드모르간 법칙과 논리 간소화 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">NAND 보편성과 조합회로(MUX·디코더)</span><input class="part-owner" id="w1p4" aria-label="1회 NAND 보편성과 조합회로(MUX·디코더) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>브라우저에서 계산을 반복하자 화면이 멈추고 팬이 돌기 시작했다. CPU가 뜨거워지는 이유와 화면이 멈추는 이유는 어떻게 다를까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>0.9V 전원 위에서 움직이는 CPU가 어떻게 0과 1을 잃지 않고 수십억 번 스위칭하며 덧셈과 조건 분기를 해낼까요? 트랜지스터 스위치에서 조합회로까지 올라가는 첫 계단을 밟아 봅니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>원자와 전자</b><span class="principle"><strong>원리</strong> 금속과 반도체에서 전자가 움직일 수 있는 조건은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 서버 CPU 안에서 신호를 전달하는 배선과 신호를 제어하는 스위치에 서로 다른 재료를 쓰는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>전하와 전기장</b><span class="principle"><strong>원리</strong> 전하를 분리하면 어떤 전기장이 생기고 에너지는 어디에 저장될까?</span><span class="practice"><strong>실무</strong> 브라우저의 배열과 서버의 객체가 DRAM에 놓였다고 하자. 전원을 끄면 왜 그 비트들을 계속 유지할 수 없을까?</span></span></li>
-<li><span class="question-text"><b>전위와 디지털 신호</b><span class="principle"><strong>원리</strong> 회로는 두 지점의 전위차를 어떻게 0과 1로 구분할까?</span><span class="practice"><strong>실무</strong> JavaScript의 true를 JSON으로 보내면 서버에서도 같은 전압을 읽을까? 논리값과 전송 문자, 회로의 신호는 각각 어떻게 다를까?</span></span></li>
-<li><span class="question-text"><b>전류와 전력</b><span class="principle"><strong>원리</strong> 전하가 이동할 때 단위 시간당 전달하는 에너지는 어떻게 구할까?</span><span class="practice"><strong>실무</strong> 같은 페이지에서 계산을 반복할 때와 입력을 기다릴 때 CPU 사용률과 소비 전력은 어떻게 달라질까?</span></span></li>
+<li><span class="question-text"><b>MOSFET 스위치와 CMOS</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 소프트웨어가 실행된다는 건 결국 게이트 전압이 트랜지스터 채널을 수십억 번 여닫는 물리 현상입니다. NMOS와 PMOS를 상보적으로 짝지은 CMOS 구조를 모르면 CPU가 왜 대기할 때는 덜 뜨겁고 클럭이 오를수록 전력을 많이 먹는지 설명할 수 없습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 클럭·전압·발열이 서로 얽히는 이유를 회로 차원에서 설명하고, 논리 게이트의 스위칭 지연과 정적·동적 누설 전류가 어디서 생기는지 회로도에서 짚어낼 수 있습니다.</span></span><span class="principle"><strong>원리</strong> CMOS 인버터에서 입력 전압이 0에서 1로 바뀔 때 NMOS와 PMOS의 도통 상태는 어떻게 엇갈리며, 정적 상태에서 전류가 거의 흐르지 않는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> PMOS와 NMOS가 둘 다 켜지는 순간(단락 전류)과 부하 커패시터 충·방전 전류 중 어떤 쪽이 클럭 주파수에 비례해 늘어나며, 0.8V→1.0V로 전압을 올리면 동적 전력(CV²f)은 몇 % 증가하는지 계산해 보자.</span></span></li>
+<li><span class="question-text"><b>불 대수와 NOT·AND·OR</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU 내부의 모든 조건 판정과 플래그 조합은 NOT·AND·OR 세 연산의 규칙 위에서 만들어집니다. 진리표와 불 대수 공리 없이 논리식을 다루면 하드웨어 회로와 고수준 코드의 조건식을 같은 언어로 번역하지 못합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 복잡한 권한·상태 조건을 진리표로 빠짐없이 전개하고, 중복 항이나 도달 불가능한 조건 분기를 논리적으로 증명해 단순화할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 전압의 높고 낮음이라는 물리적 구간을 NOT·AND·OR 진리표로 추상화할 때, 잡음 여유(Noise Margin)는 어떤 오차를 흡수해 줄까?</span><span class="practice"><strong>실측</strong> 3개 입력(enable, ready, error)으로 ‘동작 허용’ 진리표(8행)를 작성하고, 이를 최소항의 합(SOP)과 최대항의 곱(POS) 두 형태로 표현해 게이트 수가 적은 쪽을 고르자.</span></span></li>
+<li><span class="question-text"><b>드모르간 법칙과 논리 간소화</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 칩 면적과 지연 시간은 게이트 수와 직렬 단수에 직결되고, 코드에서도 부정 조건이 겹치면 분기 버그가 잦습니다. 드모르간 법칙과 카노맵 기반 간소화는 회로 비용과 사람의 인지 부하를 동시에 줄이는 도구입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> !(A || (B &amp;&amp; !C)) 같은 중첩 부정을 실수 없이 평탄화하고, 불필요한 게이트 단을 줄여 전파 지연과 논리 결함을 함께 낮출 수 있습니다.</span></span><span class="principle"><strong>원리</strong> NOT(A AND B)가 (NOT A) OR (NOT B)와 항상 같은 이유를 진리표와 스위치 직렬·병렬 배치로 어떻게 증명할 수 있을까?</span><span class="practice"><strong>실측</strong> 4변수 논리식이나 접근 제어 조건식을 진리표로 펼친 뒤 드모르간 법칙과 흡수 법칙으로 축약하고, Python/C로 16가지 입력 전체를 순회해 간소화 전후 결과가 100% 일치함을 검증하자.</span></span></li>
+<li><span class="question-text"><b>NAND 보편성과 조합회로(MUX·디코더)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 실제 칩 공장에서 모든 게이트를 따로 설계하지 않고 NAND/NOR 하나로 회로를 구성하며, CPU가 레지스터·명령어·연산 결과를 고르는 일은 전부 MUX와 디코더가 맡습니다. 이 둘을 모르면 ‘전류가 어떻게 데이터를 선택하는가’가 블랙박스로 남습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> NAND 게이트만으로 NOT·AND·OR·XOR를 조립하고, 선택 신호(select)가 ALU 출력과 메모리 주소를 라우팅하는 조합회로 블록 다이어그램을 읽고 설계할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> NAND 게이트 하나만으로 모든 불 함수를 구현할 수 있는 이유와, 2:1 멀티플렉서(MUX)가 선택 비트로 두 입력 중 하나만 통과시키는 회로 구조는 어떻게 생겼을까?</span><span class="practice"><strong>실측</strong> NAND 게이트만 써서 XOR와 4:1 MUX(2:1 MUX 트리)를 회로도로 구성하고, 3비트→8라인 디코더가 8개 레지스터 중 정확히 하나만 활성화하는 선택 신호표를 작성해 보자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>02</th>
-<td class="theme-cell">코드가 바뀌면 발열도 달라질까?</td>
+<td class="theme-cell">비트 수가 왜 숫자의 한계를 정할까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">저항과 발열</span><input class="part-owner" id="w2p1" aria-label="2회 저항과 발열 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">충전과 방전</span><input class="part-owner" id="w2p2" aria-label="2회 충전과 방전 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">동작 빈도와 전력</span><input class="part-owner" id="w2p3" aria-label="2회 동작 빈도와 전력 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">전력량과 측정</span><input class="part-owner" id="w2p4" aria-label="2회 전력량과 측정 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">이진수와 비트마스크</span><input class="part-owner" id="w2p1" aria-label="2회 이진수와 비트마스크 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">바이트·16진수·엔디언</span><input class="part-owner" id="w2p2" aria-label="2회 바이트·16진수·엔디언 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">2의 보수와 부호 확장</span><input class="part-owner" id="w2p3" aria-label="2회 2의 보수와 부호 확장 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">정수 오버플로와 언더플로</span><input class="part-owner" id="w2p4" aria-label="2회 정수 오버플로와 언더플로 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>백그라운드 탭에서 화면을 보지 않아도 배터리가 빨리 닳는다. 앱과 서버가 불필요하게 하는 일은 뭘까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>8비트 카운터는 255 다음이 0이고, 32비트 타임스탬프는 2038년에 뒤집히며, 같은 4바이트라도 x86과 네트워크 패킷에서는 바이트 순서가 반대입니다. 비트 표현의 약속이 만드는 모든 경계 문제를 파헤칩니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>저항과 발열</b><span class="principle"><strong>원리</strong> 같은 도선에서 전류가 두 배가 되면 열로 바뀌는 전력은 몇 배일까?</span><span class="practice"><strong>실무</strong> 배치 작업 중 서버 전원선의 전류가 두 배로 늘었다. 전원선의 열 손실과 서버 전체 소비 전력을 같은 비율로 계산해도 될까?</span></span></li>
-<li><span class="question-text"><b>충전과 방전</b><span class="principle"><strong>원리</strong> 회로의 작은 정전용량을 충전하고 방전할 때 왜 에너지가 들까?</span><span class="practice"><strong>실무</strong> 변화가 없는 표를 매초 다시 계산한다. 픽셀이 그대로여도 CPU가 에너지를 쓰는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>동작 빈도와 전력</b><span class="principle"><strong>원리</strong> 회로가 같은 전압에서 초당 더 자주 상태를 바꾸면 동적 전력은 어떻게 달라질까?</span><span class="practice"><strong>실무</strong> 폴링 간격을 1초에서 10초로 늘렸다. 요청 수와 배터리 사용량이 같은 비율로 줄지 않는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>전력량과 측정</b><span class="principle"><strong>원리</strong> 순간 전력 W와 누적 전력량 Wh는 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 같은 작업을 100W로 10초, 60W로 20초 동안 실행했다. 서버가 쓴 에너지는 어느 쪽이 더 적을까?</span></span></li>
+<li><span class="question-text"><b>이진수와 비트마스크</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU 플래그 레지스터, 파일 권한(rwx), 페이지 테이블 엔트리, 커널 옵션은 모두 비트 하나하나에 의미를 싣습니다. 비트 연산(&amp;, |, ^, &lt;&lt;, &gt;&gt;)이 익숙하지 않으면 하드웨어 스펙 문서와 시스템 API 헤더를 해독할 수 없습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 특정 비트를 읽기·켜기·끄기·뒤집는 마스크 식을 즉석에서 작성하고, 2의 거듭제곱 정렬이나 플래그 집합을 메모리 낭비 없이 압축 표현할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 정수 N에서 하위 k비트를 추출하거나 k번째 비트만 0으로 지울 때 AND·OR·NOT·시프트는 각 비트 자리에 어떤 영향을 줄까?</span><span class="practice"><strong>실측</strong> 64비트 값에서 비트 12~20 구간(9비트 페이지 인덱스)을 뽑아내는 마스크 식을 C/Python으로 작성하고, (x &amp; (x - 1)) == 0 이 2의 거듭제곱 판별에 쓰이는 경계값(0, 1, 2^31)을 시험해 보자.</span></span></li>
+<li><span class="question-text"><b>바이트·16진수·엔디언</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 메모리 덤프·네트워크 패킷·바이너리 파일 포맷은 모두 바이트 배열과 16진수로 다룹니다. 리틀 엔디언과 빅 엔디언을 놓치면 0x0010을 4096으로 읽거나 프로토콜 헤더를 거꾸로 해석하는 치명적 버그가 생깁니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> hexdump·Wireshark·디버거 메모리 뷰를 16진수 2자리=1바이트 단위로 바로 읽고, 이기종 아키텍처·네트워크 바이트 순서(ntohl/htonl) 변환 오류를 찾아낼 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 0x12345678이라는 4바이트 정수를 메모리 주소 0x100~0x103에 저장할 때 리틀 엔디언과 빅 엔디언은 바이트를 각각 어떤 순서로 배치할까?</span><span class="practice"><strong>실측</strong> C에서 uint32_t v = 0x12345678의 주소를 unsigned char*로 캐스팅해 4바이트를 출력하거나 xxd로 바이너리 파일을 덤프해 현재 CPU의 엔디언을 직접 확인하자.</span></span></li>
+<li><span class="question-text"><b>2의 보수와 부호 확장</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 현대의 거의 모든 CPU는 덧셈 회로 하나로 음수와 양수를 함께 계산하기 위해 2의 보수를 씁니다. 부호 확장(sign extension)과 제로 확장(zero extension)을 구분하지 못하면 signed char 0xFF가 int -1이 되어 보안 취약점과 오작동을 부릅니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 임의의 비트 폭에서 2의 보수 음수 범위를 즉시 계산하고, 작은 정수 타입을 큰 타입으로 변환할 때 상위 비트가 0으로 채워질지 부호 비트로 채워질지 어셈블리 명령(movsx vs movzx)으로 판별할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 8비트 2의 보수에서 -128은 표현되는데 +128은 표현되지 않는 이유와, 0과 -0이 따로 생기지 않는 수학적 구조는 무엇일까?</span><span class="practice"><strong>실측</strong> signed char(-1, -128)와 unsigned char(255)를 int와 unsigned int로 각각 캐스팅해 출력하고, objdump로 컴파일러가 생성한 movsx/movzx(또는 ARM sxtb/uxtb) 명령을 대조해 보자.</span></span></li>
+<li><span class="question-text"><b>정수 오버플로와 언더플로</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 유한한 비트 폭을 넘는 덧셈·곱셈·뺄셈은 조용히 반대 부호나 작은 값으로 래핑됩니다. 특히 C/C++에서 부호 있는 오버플로는 정의되지 않은 동작(UB)이라 컴파일러가 보안 검사를 통째로 제거해 버릴 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 메모리 할당 크기 계산(count * size), 타임스탬프 차이, 루프 카운터 언더플로에서 터지는 버그를 미리 감지하고 포화 연산·사전 검사·-fwrapv/-fsanitize=undefined로 방어할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 부호 없는 32비트 정수 0에서 1을 뺄 때와, 부호 있는 32비트 INT_MAX에 1을 더할 때 하드웨어 플래그(Carry vs Overflow)는 각각 어떻게 켜질까?</span><span class="practice"><strong>실측</strong> if (a + 100 &lt; a) 같은 검사가 gcc -O2에서 왜 삭제되는지 Godbolt/objdump로 확인하고, -fsanitize=undefined(UBSan)로 실제 오버플로 지점을 잡아내자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>03</th>
-<td class="theme-cell">전압이 어떻게 데이터가 될까?</td>
+<td class="theme-cell">소수와 글자는 어떻게 바이트가 될까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">논리 레벨과 잡음</span><input class="part-owner" id="w3p1" aria-label="3회 논리 레벨과 잡음 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">신호 지연과 읽기 시점</span><input class="part-owner" id="w3p2" aria-label="3회 신호 지연과 읽기 시점 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">비트와 바이트</span><input class="part-owner" id="w3p3" aria-label="3회 비트와 바이트 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">값과 인코딩</span><input class="part-owner" id="w3p4" aria-label="3회 값과 인코딩 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">이진 소수와 IEEE 754 부동소수점</span><input class="part-owner" id="w3p1" aria-label="3회 이진 소수와 IEEE 754 부동소수점 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">반올림 오차·NaN·특수값</span><input class="part-owner" id="w3p2" aria-label="3회 반올림 오차·NaN·특수값 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">유니코드와 UTF-8·UTF-16</span><input class="part-owner" id="w3p3" aria-label="3회 유니코드와 UTF-8·UTF-16 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">메모리 정렬과 구조체 패딩</span><input class="part-owner" id="w3p4" aria-label="3회 메모리 정렬과 구조체 패딩 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>브라우저가 보낸 값 1을 서버가 다르게 읽었다. 신호와 바이트, 자료형 중 어디서 해석이 달라졌을까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>0.1 + 0.2가 0.3이 아니고, 같은 문자열인데 언어마다 길이가 다르며, 1바이트와 8바이트 필드 두 개짜리 구조체가 9바이트가 아니라 16바이트를 차지합니다. 바이트 위의 인코딩과 메모리 배치 규칙을 정리합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>논리 레벨과 잡음</b><span class="principle"><strong>원리</strong> 0과 1을 전압 하나씩이 아니라 범위로 정하는 이유는 뭘까?</span><span class="practice"><strong>실무</strong> 서로 다른 전압으로 작동하는 휴대폰과 서버가 어떻게 같은 비트를 주고받을까?</span></span></li>
-<li><span class="question-text"><b>신호 지연과 읽기 시점</b><span class="principle"><strong>원리</strong> 값이 안정되기 전에 신호를 읽으면 어떤 문제가 생길까?</span><span class="practice"><strong>실무</strong> 응답 시간이 300ms다. 신호가 이동한 시간과 서버에서 대기한 시간을 어떻게 구분할까?</span></span></li>
-<li><span class="question-text"><b>비트와 바이트</b><span class="principle"><strong>원리</strong> 비트 여덟 개로 서로 다른 상태를 몇 개까지 표현할까?</span><span class="practice"><strong>실무</strong> 브라우저에서 Uint8Array에 256을 넣었다. 서버에 보내기 전부터 값이 0인 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>값과 인코딩</b><span class="principle"><strong>원리</strong> 같은 숫자도 표현 규칙에 따라 비트열이 어떻게 달라질까?</span><span class="practice"><strong>실무</strong> 숫자 1을 한 바이트 정수로 보낼 때와 문자 1을 UTF-8로 보낼 때 네트워크 로그에는 각각 어떤 값이 찍힐까?</span></span></li>
-</ul></div></td></tr>
-<tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>04</th>
-<td class="theme-cell"><span class="phase-label">02 · 반도체와 논리회로</span>트랜지스터는 어떻게 계산을 시작할까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">실리콘과 전하 운반자</span><input class="part-owner" id="w4p1" aria-label="4회 실리콘과 전하 운반자 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">도핑과 반도체</span><input class="part-owner" id="w4p2" aria-label="4회 도핑과 반도체 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">MOSFET과 전기장</span><input class="part-owner" id="w4p3" aria-label="4회 MOSFET과 전기장 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">CMOS 인버터</span><input class="part-owner" id="w4p4" aria-label="4회 CMOS 인버터 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>브라우저와 서버가 같은 조건을 검사한다. 코드의 참과 거짓을 칩 안에서는 어떤 회로가 처리할까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>실리콘과 전하 운반자</b><span class="principle"><strong>원리</strong> 실리콘에서 전자와 정공은 각각 어떻게 전류를 운반할까?</span><span class="practice"><strong>실무</strong> 서버가 요청을 처리하지 않아도 CPU에서 누설 전류가 흐르는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>도핑과 반도체</b><span class="principle"><strong>원리</strong> 인이나 붕소를 넣으면 실리콘에서 전류를 주로 운반하는 입자가 어떻게 달라질까?</span><span class="practice"><strong>실무</strong> 서버 CPU와 스마트폰 칩 모두에 n형과 p형 영역을 만드는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>MOSFET과 전기장</b><span class="principle"><strong>원리</strong> 게이트 전압이 전류의 통로를 어떻게 열고 닫을까?</span><span class="practice"><strong>실무</strong> 서버가 권한 플래그를 읽을 때 메모리 회로는 수많은 셀 중 필요한 셀을 어떻게 연결할까?</span></span></li>
-<li><span class="question-text"><b>CMOS 인버터</b><span class="principle"><strong>원리</strong> 입력 전압이 낮거나 높을 때 pMOS와 nMOS 중 어느 쪽이 켜질까?</span><span class="practice"><strong>실무</strong> 화면의 disabled 값을 뒤집는 논리와 인버터의 진리표는 어떻게 닮았을까? 코드 한 줄과 소자 하나를 일대일로 대응시킬 수 있을까?</span></span></li>
+<li><span class="question-text"><b>이진 소수와 IEEE 754 부동소수점</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 컴퓨터는 실수를 무한한 수직선이 아니라 부호·지수·가수 비트로 근사해 저장합니다. IEEE 754 비트 구조를 모르면 그래픽스·ML·금융·물리 엔진에서 왜 0.1이 정확히 저장되지 않고 큰 수와 작은 수를 더할 때 값이 증발하는지 알 수 없습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 32비트 float/64비트 double의 비트 배치를 직접 분해해 실제 십진값을 복원하고, 표현 가능 정밀도가 2^53(double)에서 1씩 끊기기 시작하는 지점을 계산할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> IEEE 754에서 지수(exponent)에 바이어스(127 또는 1023)를 더하는 이유와, 정규화 수(normalized)가 숨은 비트(implicit 1)로 가수 정밀도를 1비트 공짜로 얻는 원리는 뭘까?</span><span class="practice"><strong>실측</strong> 0.1, 0.5, 5.75의 float32 비트 패턴을 struct/memcpy로 16진수 덤프해 부호·지수·가수로 직접 손계산하고, 2^24 + 1.0f == 2^24가 참이 되는 이유를 실행 결과로 확인하자.</span></span></li>
+<li><span class="question-text"><b>반올림 오차·NaN·특수값</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 비정규화 수(subnormal), ±0, ±Infinity, NaN은 연산 예외를 멈추지 않고 흘려보내기 위해 설계된 값입니다. 이 규칙을 모르면 NaN == NaN이 거짓인 함정, 정렬 비교자 붕괴, 누적 합산 오차(Catastrophic Cancellation)에 속수무책이 됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> Kahan 합산·상대 오차(epsilon) 비교·고정소수점/정수 센트 단위를 상황에 맞게 고르고, 비정규화 수 구간에서 CPU 성능이 급락하는 현상과 NaN 전파 경로를 진단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 거의 같은 두 큰 부동소수점을 뺄 때 유효숫자가 사라지는 ‘재앙적 소거’는 왜 발생하며, NaN을 어떤 수와 비교해도 항상 false를 돌려주는 설계 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 1.0f에 1e-8f를 1억 번 더한 값과 곱셈 결과를 비교해 오차를 측정하고, NaN·-0.0·+Infinity의 비트 패턴과 ==, isfinite(), copysign() 동작을 코드로 실측하자.</span></span></li>
+<li><span class="question-text"><b>유니코드와 UTF-8·UTF-16</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 텍스트는 바이트 그 자체가 아니라 문자 코드 포인트와 인코딩 규칙의 조합입니다. UTF-8의 가변 바이트 구조와 UTF-16 서러게이트 페어를 모르면 글자 수 제한, 바이트 자르기 깨짐, 로그·패킷 인코딩 불일치가 반복됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> UTF-8 선두 비트 패턴만 보고 1~4바이트 문자 경계와 손상 여부를 판별하고, 언어별 문자열 길이(바이트·UTF-16 코드 단위·코드 포인트·그래핌 클러스터) 차이를 정확히 구분할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> UTF-8이 ASCII와 100% 하위 호환되면서도 바이트 스트림 중간에서 아무 지점이나 잡아도 다음 문자 시작점을 찾을 수(self-synchronizing) 있는 비트 접두사 설계는 무엇일까?</span><span class="practice"><strong>실측</strong> 문자열 ‘A가😀’를 UTF-8과 UTF-16LE/BE 바이트열로 덤프해 바이트 수를 비교하고, UTF-8 3바이트 문자의 중간을 잘랐을 때 디코더가 대체 문자(U+FFFD)를 내는 경계를 확인하자.</span></span></li>
+<li><span class="question-text"><b>메모리 정렬과 구조체 패딩</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU와 메모리 버스는 1바이트씩이 아니라 워드·캐시 라인 경계 단위로 데이터를 읽습니다. 정렬(alignment)과 패딩을 모르면 구조체가 예상보다 메모리를 2배 먹거나, 비정렬 접근으로 성능 저하·하드웨어 트랩(SIGBUS)을 겪게 됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> sizeof와 alignof 결과를 코드만 보고 예측하고, 필드 재배치로 메모리 사용량과 캐시 미스를 줄이며 직렬화 버퍼에서 __attribute__((packed))를 써야 할 때와 피해야 할 때를 판단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> struct { char a; double b; char c; }의 크기가 10바이트가 아니라 24바이트가 되는 이유와, 구조체 끝부분에 꼬리 패딩(tail padding)이 붙는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 필드 순서만 바꾼 두 구조체를 C에서 sizeof/offsetof로 비교하고, pahole(또는 컴파일러 레이아웃 덤프)로 각 패딩 바이트 위치를 눈으로 확인하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>05</th>
-<td class="theme-cell">스위치로 조건을 어떻게 판단할까?</td>
+<th class="week-cell" scope="row"><span>회차</span>04</th>
+<td class="theme-cell">회로는 어떻게 계산하고 기억할까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">NOT과 AND</span><input class="part-owner" id="w5p1" aria-label="5회 NOT과 AND 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">OR와 괄호</span><input class="part-owner" id="w5p2" aria-label="5회 OR와 괄호 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">드모르간 법칙</span><input class="part-owner" id="w5p3" aria-label="5회 드모르간 법칙 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">NAND로 회로 구성</span><input class="part-owner" id="w5p4" aria-label="5회 NAND로 회로 구성 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">반가산기·전가산기와 캐리 전파</span><input class="part-owner" id="w4p1" aria-label="4회 반가산기·전가산기와 캐리 전파 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">뺄셈기·시프터와 ALU</span><input class="part-owner" id="w4p2" aria-label="4회 뺄셈기·시프터와 ALU 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">래치·클럭·D 플립플롭</span><input class="part-owner" id="w4p3" aria-label="4회 래치·클럭·D 플립플롭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">레지스터·상태기계(FSM)·타이밍 제약</span><input class="part-owner" id="w4p4" aria-label="4회 레지스터·상태기계(FSM)·타이밍 제약 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>정지된 관리자가 수정 버튼을 볼 수 있다. 조건식의 괄호 하나가 결과를 어떻게 바꿀까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>조합회로는 입력이 바뀌면 출력이 곧바로 따라 변해 과거를 기억하지 못합니다. 산술 연산 회로(ALU)에 클럭과 되먹임(feedback)을 더해, 비로소 ‘계산하고 상태를 기억하는 기계’의 뼈대를 완성합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>NOT과 AND</b><span class="principle"><strong>원리</strong> NOT과 AND로 두 조건을 어떻게 묶을까?</span><span class="practice"><strong>실무</strong> 본인이면서 정지되지 않은 계정만 수정할 수 있다. 네 가지 입력 조합 중 어떤 조합에서 수정 버튼을 보여 줄까?</span></span></li>
-<li><span class="question-text"><b>OR와 괄호</b><span class="principle"><strong>원리</strong> AND와 OR 중 어느 연산이 먼저일까?</span><span class="practice"><strong>실무</strong> Java 조건식 admin || owner &amp;&amp; !blocked를 정지된 관리자가 통과한다. 괄호를 어디에 넣어야 차단할까?</span></span></li>
-<li><span class="question-text"><b>드모르간 법칙</b><span class="principle"><strong>원리</strong> 두 조건을 묶어 부정하면 각 조건과 연결 연산자는 어떻게 바뀔까?</span><span class="practice"><strong>실무</strong> 권한 검사 코드에서 !(admin || owner)를 풀어 쓴다면 어떤 식이 같은 사용자를 거부할까?</span></span></li>
-<li><span class="question-text"><b>NAND로 회로 구성</b><span class="principle"><strong>원리</strong> NAND만으로 NOT과 AND를 어떻게 만들까?</span><span class="practice"><strong>실무</strong> 서버의 접근 허용 조건을 NAND 회로로 옮겼다. 관리자·본인·정지 여부를 모두 검증하려면 어떤 입력 조합을 시험할까?</span></span></li>
+<li><span class="question-text"><b>반가산기·전가산기와 캐리 전파</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 64비트 덧셈 한 번의 속도는 최하위 비트의 올림수(carry)가 최상위 비트까지 퍼지는 시간에 묶입니다. 리플 캐리 가산기의 한계를 알면 왜 CPU가 캐리 룩어헤드(CLA) 같은 병렬 회로를 쓰는지, 64비트 연산이 클럭 주기에 어떤 제약을 거는지 이해됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> XOR/AND로 가산기 회로를 직접 그리고, 비트 폭이 커질 때 직렬 캐리 전파 지연이 선형(O(n))으로 증가하는 문제를 로그 시간(O(log n)) 구조로 푸는 원리를 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 리플 캐리 전가산기 64개를 이어 붙였을 때 최악의 지연 경로(critical path)는 어디이며, 캐리 룩어헤드 가산기는 앞자리 올림을 기다리지 않고 어떻게 미리 계산할까?</span><span class="practice"><strong>실측</strong> 1비트 전가산기 지연이 2 게이트 단이라 가정할 때 64비트 리플 캐리의 총 게이트 지연과, 0xFFFF_FFFF + 1 입력 시 모든 비트가 연속으로 뒤집히는 최악 전파 시나리오를 시뮬레이션(또는 코드 추적)하자.</span></span></li>
+<li><span class="question-text"><b>뺄셈기·시프터와 ALU</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> ALU(산술논리장치)는 CPU가 실제 연산을 수행하는 심장입니다. 덧셈기를 그대로 재활용해 뺄셈·비교·플래그(Z, N, C, V)를 만들고 배럴 시프터로 비트 이동을 1사이클에 끝내는 설계를 알면 어셈블리 조건 분기의 뿌리가 보입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ALU 제어 신호가 연산 종류를 고르는 데이터 경로를 읽고, 연산 후 생성되는 4가지 상태 플래그(Zero, Negative, Carry, Overflow) 조합만으로 ==, &lt;, unsigned &lt; 를 판별할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> A - B를 A + (~B) + 1로 계산할 때 ‘부호 있는 A &lt; B’와 ‘부호 없는 A &lt; B’는 각각 어떤 상태 플래그 조합으로 구분될까?</span><span class="practice"><strong>실측</strong> C/Python으로 8비트 ALU 함수(ADD, SUB, AND, OR, XOR, SHL, SHR)와 Z/N/C/V 플래그 계산기를 구현하고, 5 - 3, 3 - 5, 127 + 1, 0 - 1의 플래그 결과를 전부 검증하자.</span></span></li>
+<li><span class="question-text"><b>래치·클럭·D 플립플롭</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 기억 장치의 최소 단위는 출력이 입력으로 되돌아가는 쌍안정 회로입니다. 레벨 트리거 래치와 에지 트리거 D 플립플롭의 차이를 알아야 ‘왜 컴퓨터 전체가 클럭 박자에 맞춰 동시에 다음 상태로 넘어가는지’가 명쾌해집니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> SR 래치에서 D 플립플롭으로 진화한 이유를 금지 상태·글리치 관점에서 설명하고, 클럭 상승 에지에서만 상태가 캡처되는 동기식 회로의 파형을 직접 그릴 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 조합회로 입력에 잠깐 섞인 잡음(glitch)이 레벨 트리거 래치에는 통과할 수 있는데, 상승 에지 트리거 D 플립플롭은 어떻게 대부분 차단할까?</span><span class="practice"><strong>실측</strong> 클럭 1주기 동안 D 입력이 여러 번 흔들리는 타이밍 다이어그램을 그려 D 래치와 D 플립플롭 각각의 출력 Q 파형을 비교하고, 2개 플립플롭을 이어 시프트 레지스터 동작을 추적하자.</span></span></li>
+<li><span class="question-text"><b>레지스터·상태기계(FSM)·타이밍 제약</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU의 제어장치, 캐시 컨트롤러, 프로토콜 파서는 전부 상태기계(FSM)이며, CPU가 6GHz 이상으로 무한정 빨라지지 못하는 직접적 이유는 플립플롭의 셋업·홀드 타임과 조합회로 전파 지연 때문입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 복잡한 하드웨어/소프트웨어 상태 전이를 FSM 표로 모델링하고, 임계 경로 지연·셋업 타임·클럭 스큐로부터 회로의 최대 동작 주파수(f_max)를 직접 계산할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 최대 클럭 주기 T &gt;= t_clk-q + t_comb + t_setup + t_skew 조건에서, 셋업 타임 위반과 홀드 타임 위반은 각각 어떤 타이밍 결함으로 나타나며 메타안정성은 왜 위험할까?</span><span class="practice"><strong>실측</strong> t_clk-q=20ps, t_comb=140ps, t_setup=15ps, t_skew=10ps인 회로의 최대 GHz를 계산하고, 비동기 입력 신호가 들어올 때 왜 2단 동기화 플립플롭(synchronizer)을 두는지 파형으로 그려 보자.</span></span></li>
+</ul></div></td></tr>
+<tr class="phase-start">
+<th class="week-cell" scope="row"><span>회차</span>05</th>
+<td class="theme-cell"><span class="phase-label">02 · CPU 구조와 실행</span>CPU는 기계어 한 줄을 어떻게 실행할까?</td>
+<td class="parts-cell"><ol class="parts">
+<li><span class="part-topic">폰 노이만 구조와 내장 프로그램</span><input class="part-owner" id="w5p1" aria-label="5회 폰 노이만 구조와 내장 프로그램 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">ISA·오피코드·레지스터 파일</span><input class="part-owner" id="w5p2" aria-label="5회 ISA·오피코드·레지스터 파일 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">RISC와 CISC (x86-64·ARM64·RISC-V)</span><input class="part-owner" id="w5p3" aria-label="5회 RISC와 CISC (x86-64·ARM64·RISC-V) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">Fetch·Decode·Execute·Load/Store</span><input class="part-owner" id="w5p4" aria-label="5회 Fetch·Decode·Execute·Load/Store 발표자" placeholder="발표자" maxlength="16"></li>
+</ol></td>
+<td class="question-cell">
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>이제 논리 게이트와 레지스터가 한 칩 위에 모였습니다. ‘메모리에 담긴 숫자(기계어)가 프로그램이 되는 순간’인 내장 프로그램 구조와 ISA, 명령어 실행 사이클을 해부합니다.</p></div>
+<div class="question-panel"><ul class="question-list">
+<li><span class="question-text"><b>폰 노이만 구조와 내장 프로그램</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 현대 컴퓨터가 계산기와 다른 본질은 ‘코드와 데이터가 같은 메모리에 숫자로 저장된다’는 점입니다. 이 구조는 범용성을 줬지만 동시에 폰 노이만 병목(명령·데이터 대역폭 경쟁)과 코드 인젝션 공격(데이터를 코드로 실행)이라는 양날의 검을 남겼습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 하버드 구조(분리된 I-캐시/D-캐시)가 현대 CPU 내부에서 폰 노이만 구조와 어떻게 절충됐는지 설명하고, W^X(쓰기 가능하면서 실행 가능 금지) 메모리 보호가 왜 필요한지 구조적으로 이해할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> CPU는 메모리 주소에서 읽어 온 4바이트가 정수 데이터인지 기계어 명령인지 스스로 어떻게 구분하며, 수정된 하버드 구조(분리 L1 I$/D$)는 어떤 병목을 줄여 줄까?</span><span class="practice"><strong>실측</strong> x86-64 리눅스에서 objdump -d로 함수의 기계어 바이트를 확인하고, 같은 바이트를 읽기 전용 .text에 두었을 때와 데이터 영역 .data에서 실행하려 할 때(SIGSEGV/NX 비트)의 차이를 실험해 보자.</span></span></li>
+<li><span class="question-text"><b>ISA·오피코드·레지스터 파일</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 명령어 집합 구조(ISA)는 하드웨어 설계자와 컴파일러·OS 사이의 공식 계약서입니다. 오피코드·레지스터 번호·즉시값이 비트 단위로 인코딩되는 법을 알면 어셈블리가 암기 과목이 아니라 규칙적인 기계어로 읽힙니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 명령어 레퍼런스 매뉴얼을 보며 기계어 16진수 바이트를 오피코드·피연산자로 직접 해독하고, 왜 범용 레지스터가 16~32개로 제한되는지 인코딩 비트 폭과 회로 비용으로 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 32비트 고정 길이 명령어에서 오피코드·목적지·원본1·원본2 레지스터 필드에 각각 몇 비트를 배정하느냐가 레지스터 수와 즉시값 크기를 어떻게 트레이드오프할까?</span><span class="practice"><strong>실측</strong> 간단한 ADD/SUB/LD/ST/BEQ 명령 5개를 담은 32비트 가상 ISA를 정의하고, C 코드 3줄을 직접 기계어 16진수로 인코딩한 뒤 objdump로 실제 x86-64 또는 ARM64 바이트와 비교해 보자.</span></span></li>
+<li><span class="question-text"><b>RISC와 CISC (x86-64·ARM64·RISC-V)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 서버와 노트북은 x86-64(CISC)에서 ARM64·RISC-V(RISC)로 다변화되고 있습니다. 가변 길이 명령 vs 고정 길이 로드/스토어 철학의 차이를 알아야 이식, 크로스 컴파일, 디코더 전력 효율 문제를 정확히 읽을 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> x86-64의 복잡한 명령이 내부에서 µop(마이크로옵)으로 분해되는 과정을 설명하고, 동일한 C 함수를 x86-64와 ARM64(또는 RISC-V) 어셈블리로 비교해 레지스터 수·명령 길이·메모리 접근 방식 차이를 읽어낼 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 가변 길이(1~15바이트) 명령을 쓰는 x86-64의 프론트엔드 디코더가 고정 4바이트 명령을 쓰는 ARM64/RISC-V보다 명령 경계 찾기와 병렬 디코딩에서 불리한 이유는 뭘까?</span><span class="practice"><strong>실측</strong> Compiler Explorer(godbolt.org)에 같은 배열 합산 함수를 넣고 x86-64(gcc -O2)와 ARM64·RISC-V 출력을 나란히 띄워 총 명령어 수, 바이트 크기, 메모리 로드/스토어 횟수를 비교하자.</span></span></li>
+<li><span class="question-text"><b>Fetch·Decode·Execute·Load/Store</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 프로그램 실행의 최소 단위는 PC(프로그램 카운터)가 가리키는 주소에서 명령을 가져와 해독·실행·메모리 접근·레지스터 기록으로 끝내는 5단계 사이클입니다. 이 데이터 경로를 머릿속에 그려야 뒤따르는 파이프라인·예외·인터럽트가 전부 한 그림으로 연결됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 단일 사이클 CPU 데이터 경로에서 ADD, LDR, STR, BEQ 각 명령이 어떤 제어 신호를 켜고 어느 선을 지나가는지 손가락으로 짚어가며 추적할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> ADD 명령은 ALU 결과가 바로 레지스터 파일로 가는데, LOAD 명령은 왜 ALU를 한 번 더 쓰고 메모리 단계를 거친 뒤 Write-Back할까?</span><span class="practice"><strong>실측</strong> gdb(또는 lldb)에서 작은 C 프로그램을 실행해 stepi(si)와 info registers로 한 명령씩 전진하며 rip/pc, rsp/sp, rax/x0, eflags 변화와 메모리 읽기/쓰기 시점을 기록하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>06</th>
-<td class="theme-cell">비트 수가 왜 숫자의 한계를 정할까?</td>
+<td class="theme-cell">분기·반복·함수는 CPU에서 어떻게 돌아갈까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">이진수와 자릿값</span><input class="part-owner" id="w6p1" aria-label="6회 이진수와 자릿값 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">바이트와 16진수</span><input class="part-owner" id="w6p2" aria-label="6회 바이트와 16진수 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">2의 보수</span><input class="part-owner" id="w6p3" aria-label="6회 2의 보수 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">정수 오버플로</span><input class="part-owner" id="w6p4" aria-label="6회 정수 오버플로 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">조건 플래그와 분기 명령</span><input class="part-owner" id="w6p1" aria-label="6회 조건 플래그와 분기 명령 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">반복문과 어셈블리 루프 구조</span><input class="part-owner" id="w6p2" aria-label="6회 반복문과 어셈블리 루프 구조 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">함수 호출 규약(ABI)과 반환 주소</span><input class="part-owner" id="w6p3" aria-label="6회 함수 호출 규약(ABI)과 반환 주소 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">호출 스택 프레임과 스택 오버플로</span><input class="part-owner" id="w6p4" aria-label="6회 호출 스택 프레임과 스택 오버플로 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>Java에서 int의 최댓값에 1을 더하면 왜 음수가 될까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>CPU에는 if, for, function 같은 문법이 없습니다. 오직 비교 플래그, 점프, 스택 포인터, 반환 주소만으로 고수준 언어의 모든 제어 흐름을 구현합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>이진수와 자릿값</b><span class="principle"><strong>원리</strong> 이진수 한 자리가 늘면 표현할 수 있는 값은 몇 배가 될까?</span><span class="practice"><strong>실무</strong> 권한을 읽기 1, 쓰기 2, 삭제 4로 정했다. 로그에 찍힌 권한값 5는 어떤 조합일까?</span></span></li>
-<li><span class="question-text"><b>바이트와 16진수</b><span class="principle"><strong>원리</strong> 16진수 두 자리는 왜 한 바이트에 맞을까?</span><span class="practice"><strong>실무</strong> 통신 로그의 0xFF를 Java byte로 읽으면 왜 -1이고 부호 없이 읽으면 255일까?</span></span></li>
-<li><span class="question-text"><b>2의 보수</b><span class="principle"><strong>원리</strong> 2의 보수로 음수를 어떻게 나타낼까?</span><span class="practice"><strong>실무</strong> 센서 API가 8비트 부호 있는 온도값 0xF3을 보냈다. 화면에 243도가 뜬 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>정수 오버플로</b><span class="principle"><strong>원리</strong> 가장 큰 양수에 1을 더하면 부호 비트는 어떻게 바뀔까?</span><span class="practice"><strong>실무</strong> 조회수가 2,147,483,647을 넘을 때 Java int와 DB 열의 범위를 왜 함께 확인해야 할까?</span></span></li>
+<li><span class="question-text"><b>조건 플래그와 분기 명령</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 고수준의 if/else와 switch는 전부 CMP/TEST와 조건 분기(je, jg, ja 등) 혹은 조건 이동(cmov)으로 내려갑니다. signed/unsigned 분기 명령의 차이와 점프 테이블 최적화를 알면 미묘한 타입 버그와 분기 비용을 읽을 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 어셈블리만 보고 원래 코드가 부호 있는 비교인지 없는 비교인지, 컴파일러가 분기 대신 cmov(분기를 없애는 조건 이동)를 썼는지 판별할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> CMP a, b는 내부적으로 어떤 연산을 수행하고 결과를 버리며, switch 문이 항목이 많을 때 연속 if-else 대신 점프 테이블을 만드는 조건은 뭘까?</span><span class="practice"><strong>실측</strong> if (a &gt; b)를 signed int와 unsigned int로 각각 컴파일해 jg/jl vs ja/jb 차이를 objdump로 확인하고, 삼항 연산자 a &gt; b ? x : y 가 cmov로 변환되는 옵션을 찾아보자.</span></span></li>
+<li><span class="question-text"><b>반복문과 어셈블리 루프 구조</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 프로그램 실행 시간의 대부분은 루프 안에서 쓰입니다. 루프 조건 위치, 루프 언롤링(unrolling), 불변식 호이스팅 같은 컴파일러 최적화가 어셈블리에서 어떤 모양으로 나오는지 알아야 성능 병목의 원인을 소스 코드가 아닌 실제 기계어 수준에서 짚을 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 어셈블리에서 루프 헤더·백에지(back-edge)·카운터 레지스터를 단번에 찾고, 컴파일러가 루프 내 메모리 별칭(aliasing) 때문에 최적화를 포기했는지 판별할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 컴파일러가 for 루프를 진입 검사 + do-while 형태로 뒤집는 이유(loop inversion)는 매 반복당 분기 명령 수를 어떻게 줄여 줄까?</span><span class="practice"><strong>실측</strong> 배열 합산 함수를 -O0, -O2, -O3로 각각 컴파일해 루프 본문의 명령 수·언롤링 배수·벡터화 여부를 비교하고 perf stat으로 실제 instructions·cycles·branches 차이를 재 보자.</span></span></li>
+<li><span class="question-text"><b>함수 호출 규약(ABI)과 반환 주소</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 서로 다른 언어나 컴파일러로 만든 함수가 함께 호출될 수 있는 이유는 ABI(System V AMD64, AAPCS64 등)가 인자 레지스터, 반환값, caller-saved/callee-saved 레지스터를 엄격히 약속했기 때문입니다. FFI·C 확장·크래시 덤프 분석은 ABI 없이는 불가능합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> x86-64/ARM64에서 코어 덤프나 레지스터 상태만 보고 함수의 1~6번째 인자와 반환값을 읽어내고, ABI 불일치로 인한 스택 깨짐·인자 오해 버그를 찾아낼 수 있습니다.</span></span><span class="principle"><strong>원리</strong> caller-saved와 callee-saved 레지스터를 둘 다 두는 이유와, call 명령이 반환 주소를 스택에 푸시(ARM은 LR 저장)할 때 리프 함수(leaf function)에서 얻는 이점은 뭘까?</span><span class="practice"><strong>실측</strong> 인자가 8개인 C 함수를 작성해 컴파일한 뒤 앞 6개 인자는 레지스터(rdi, rsi, rdx, rcx, r8, r9)로, 나머지 2개는 스택으로 넘어가는 경계를 objdump와 gdb로 직접 확인하자.</span></span></li>
+<li><span class="question-text"><b>호출 스택 프레임과 스택 오버플로</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 지역 변수, 저장된 레지스터, 반환 주소가 모두 같은 스택 영역에 인접해 놓입니다. 이 구조를 이해해야 재귀 깊이에 따른 스택 오버플로, 스택 크기 제한(ulimit -s), 그리고 버퍼 오버플로·스택 카나리 같은 보안 메커니즘이 손에 잡힙니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 백트레이스가 깨진 코어 덤프에서 프레임 포인터(rbp/fp)와 스택 메모리 덤프를 수동으로 따라 올라가며 호출 체인을 복원하고, 함수별 스택 사용량을 정적(-fstack-usage)으로 감시할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 스택이 높은 주소에서 낮은 주소로 자랄 때, 지역 배열 버퍼 오버플로가 정확히 어떤 순서로 인접 지역 변수·저장된 rbp·반환 주소를 덮어쓸까?</span><span class="practice"><strong>실측</strong> gcc -fstack-usage로 함수별 프레임 바이트를 출력하고, ulimit -s를 바꿔 재귀 함수가 SIGSEGV로 죽는 최대 깊이를 실측하며 -fstack-protector(카나리) 유무에 따른 어셈블리 차이를 보자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>07</th>
-<td class="theme-cell">CPU는 비트를 어떻게 더하고 고를까?</td>
+<td class="theme-cell">같은 GHz인데 왜 실행 속도가 다를까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">반가산기</span><input class="part-owner" id="w7p1" aria-label="7회 반가산기 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">전가산기</span><input class="part-owner" id="w7p2" aria-label="7회 전가산기 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">2의 보수와 뺄셈</span><input class="part-owner" id="w7p3" aria-label="7회 2의 보수와 뺄셈 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">선택 회로와 ALU</span><input class="part-owner" id="w7p4" aria-label="7회 선택 회로와 ALU 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">명령 수·CPI와 CPU 실행 시간</span><input class="part-owner" id="w7p1" aria-label="7회 명령 수·CPI와 CPU 실행 시간 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">파이프라인과 구조·데이터·제어 해저드</span><input class="part-owner" id="w7p2" aria-label="7회 파이프라인과 구조·데이터·제어 해저드 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">포워딩과 파이프라인 스톨</span><input class="part-owner" id="w7p3" aria-label="7회 포워딩과 파이프라인 스톨 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">동적 분기 예측과 오예측 페널티</span><input class="part-owner" id="w7p4" aria-label="7회 동적 분기 예측과 오예측 페널티 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>이미지 편집 화면에서 밝기를 올렸더니 흰 부분이 검게 바뀌었다. 덧셈 결과에서 어떤 비트가 사라졌을까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>클럭 주파수만 보면 CPU 성능을 맞힐 수 없습니다. 파이프라인 겹쳐 실행, 데이터 의존성 스톨, 분기 오예측이 실제 실행 시간(IPC)을 몇 배씩 갈라놓는 원리를 숫자로 검증합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>반가산기</b><span class="principle"><strong>원리</strong> 한 자리 이진 덧셈에서 합과 올림은 어떤 논리식으로 구할까?</span><span class="practice"><strong>실무</strong> 두 화소의 최하위 비트가 모두 1이다. XOR만으로 합성하면 어떤 정보가 사라질까?</span></span></li>
-<li><span class="question-text"><b>전가산기</b><span class="principle"><strong>원리</strong> 아래 자리에서 넘어온 올림을 어떻게 더할까?</span><span class="practice"><strong>실무</strong> 밝기 255에 1을 더해 Uint8Array에 넣으면 왜 0이 될까? 아홉 번째 비트는 어디로 갈까?</span></span></li>
-<li><span class="question-text"><b>2의 보수와 뺄셈</b><span class="principle"><strong>원리</strong> 덧셈 회로로 뺄셈을 하려면 두 번째 수를 어떻게 바꿀까?</span><span class="practice"><strong>실무</strong> 밝기 3에서 5를 뺀 값을 부호 없는 8비트 배열에 넣었더니 254가 됐다. 어떤 계산을 거쳤을까?</span></span></li>
-<li><span class="question-text"><b>선택 회로와 ALU</b><span class="principle"><strong>원리</strong> 여러 연산 결과 중 하나를 고르는 선택 신호는 어떤 역할을 할까?</span><span class="practice"><strong>실무</strong> 이미지 처리 코드가 밝기를 255에서 멈추게 하려면 덧셈 결과와 상한값 중 무엇을 언제 골라야 할까?</span></span></li>
+<li><span class="question-text"><b>명령 수·CPI와 CPU 실행 시간</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> ‘CPU 시간 = 명령 수 × CPI × 클럭 주기’는 컴퓨터구조 전체를 관통하는 철칙(Iron Law)입니다. 클럭만 높거나 명령 수만 적다고 빠르지 않으며, 세 변수가 서로를 어떻게 상쇄하는지 알아야 성능 비교를 숫자로 검증할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 벤치마크 결과에서 명령 수 감소가 캐시 미스나 분기 오예측 증가(CPI 상승)로 상쇄됐는지 IPC(1/CPI) 지표로 정확히 진단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 컴파일러 최적화로 명령 수는 40% 줄였는데 전체 실행 시간이 10%만 줄었다면, CPI와 클럭 주기 중 어디에서 손실이 발생했을까?</span><span class="practice"><strong>실측</strong> 같은 작업의 두 구현(-O0 vs -O2 또는 두 알고리즘)을 perf stat -e cycles,instructions,branches,branch-misses로 실행해 명령 수, IPC, 소요 시간을 표로 대조하자.</span></span></li>
+<li><span class="question-text"><b>파이프라인과 구조·데이터·제어 해저드</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU는 명령 하나가 끝날 때까지 기다리지 않고 공장의 조립 라인처럼 여러 명령을 겹쳐 실행합니다. 파이프라인에 구멍이 생기는 3가지 해저드(구조·데이터·제어)를 알아야 왜 단순해 보이는 코드가 칩 안에서 멈칫거리는지 보입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 명령어 시퀀스에서 RAW(Read After Write) 데이터 의존성과 분기 제어 의존성을 찾아내고, 파이프라인 단수가 깊어질수록 처리량(throughput)은 오르지만 분기 오예측 손실(latency)은 커지는 트레이드오프를 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> ADD R1, R2, R3 직후 SUB R4, R1, R5를 실행할 때와, LW R1, 0(R2) 직후 ADD R4, R1, R5를 실행할 때 각각 몇 사이클의 버블(stall)이 생길까?</span><span class="practice"><strong>실측</strong> 독립적인 누적 변수 1개(의존성 사슬)로 배열을 합산할 때와 4개 누적 변수(acc0..acc3)로 나눠 합산할 때의 실행 시간과 IPC를 측정해 RAW 데이터 의존성 비용을 수치로 입증하자.</span></span></li>
+<li><span class="question-text"><b>포워딩과 파이프라인 스톨</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 하드웨어는 매번 레지스터 파일에 기록되기를 기다리지 않고 EX/MEM 단계 결과를 곧바로 ALU 입력으로 우회(forwarding/bypassing)합니다. 하지만 로드-유즈(load-use)처럼 결과가 메모리 단계에서야 나오는 경우는 우회로도 1사이클을 피할 수 없어 컴파일러 스케줄링이 개입합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 파이프라인 다이어그램에서 포워딩 경로가 어떤 버블을 지워주고 어떤 지점은 못 지우는지 판별하며, 긴 지연 사슬을 깨는 코드 배치 전략을 세울 수 있습니다.</span></span><span class="principle"><strong>원리</strong> EXE 결과를 다음 명령 입력으로 즉시 넘겨주는 바이패스 경로가 있음에도, LOAD 명령 직후에 바로 그 값을 쓰는 명령은 왜 스톨을 피하기 어려울까?</span><span class="practice"><strong>실측</strong> 5단계 파이프라인(IF-ID-EX-MEM-WB) 시간표를 종이/표로 그려 (1) 포워딩 없음 (2) 포워딩 있음 (3) load-use 사이 독립 명령 삽입 세 경우의 총 사이클 수를 비교하자.</span></span></li>
+<li><span class="question-text"><b>동적 분기 예측과 오예측 페널티</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 현대 CPU 파이프라인은 14~19단계 이상 깊어 분기 결과를 기다리면 성능이 붕괴합니다. 그래서 CPU는 과거 이력으로 미래 분기를 찍고(BHT/BTB/TAGE), 틀리면 수십 사이클치 작업을 통째로 폐기(flush)합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 예측 불가능한 분기가 많은 핫 루프를 식별하고, perf의 branch-misses 비율을 근거로 데이터 정렬·비트마스크·branchless(cmov) 변환 중 어떤 해법이 맞는지 결정할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 1비트 예측기가 루프 탈출마다 두 번씩 틀리는 문제를 2비트 포화 카운터는 어떻게 해결하며, TAGE 같은 전역 이력 예측기는 상관관계 있는 분기를 어떻게 맞힐까?</span><span class="practice"><strong>실측</strong> 무작위 정수 배열에서 ‘if (a[i] &gt;= 128) sum += a[i];’를 정렬 전·정렬 후·branchless(마스크) 세 방식으로 실행하고 perf stat으로 branch-misses와 실행 시간 차이를 측정하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>08</th>
-<td class="theme-cell">회로는 이전 값을 어떻게 기억할까?</td>
+<td class="theme-cell">왜 클럭 대신 멀티코어·벡터로 갔을까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">되먹임과 래치</span><input class="part-owner" id="w8p1" aria-label="8회 되먹임과 래치 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">클럭과 플립플롭</span><input class="part-owner" id="w8p2" aria-label="8회 클럭과 플립플롭 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">레지스터와 쓰기 신호</span><input class="part-owner" id="w8p3" aria-label="8회 레지스터와 쓰기 신호 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">상태와 전이</span><input class="part-owner" id="w8p4" aria-label="8회 상태와 전이 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">슈퍼스칼라와 명령어 수준 병렬성(ILP)</span><input class="part-owner" id="w8p1" aria-label="8회 슈퍼스칼라와 명령어 수준 병렬성(ILP) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">비순차 실행(OoO)과 레지스터 리네이밍</span><input class="part-owner" id="w8p2" aria-label="8회 비순차 실행(OoO)과 레지스터 리네이밍 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">SIMD 벡터 연산(AVX·NEON)</span><input class="part-owner" id="w8p3" aria-label="8회 SIMD 벡터 연산(AVX·NEON) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">동적 전력·데너드 스케일링과 클럭의 벽</span><input class="part-owner" id="w8p4" aria-label="8회 동적 전력·데너드 스케일링과 클럭의 벽 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>화면의 좋아요 버튼을 한 번 눌렀다. 회로가 잠깐 기억한 값과 새로고침 뒤에도 남는 값은 어떻게 다를까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>단일 순차 코어와 클럭 상승만으로는 한계에 부딪혔습니다. CPU가 한 클럭에 여러 명령을 병렬로 삼키는 기술(슈퍼스칼라·OoO·SIMD)과, 물리적 전력 한계가 오늘날의 멀티코어 시대를 만든 이유를 확인합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>되먹임과 래치</b><span class="principle"><strong>원리</strong> 출력이 다시 입력으로 돌아가면 이전 값을 어떻게 유지할까?</span><span class="practice"><strong>실무</strong> CPU 캐시가 데이터를 잠시 보관할 수 있는 이유는 뭘까? 전원을 끈 뒤에도 이 원리만으로 값을 유지할 수 있을까?</span></span></li>
-<li><span class="question-text"><b>클럭과 플립플롭</b><span class="principle"><strong>원리</strong> 상승 에지에서 값을 저장하는 회로는 두 에지 사이의 입력을 어떻게 다룰까?</span><span class="practice"><strong>실무</strong> 성능 기록의 CPU 클럭과 브라우저의 초당 화면 갱신 횟수가 크게 다른 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>레지스터와 쓰기 신호</b><span class="principle"><strong>원리</strong> 쓰기 신호가 꺼져 있을 때 레지스터는 어떤 값을 유지할까?</span><span class="practice"><strong>실무</strong> 좋아요 수를 계산하는 도중 디버거에서 레지스터 값만 바꿨다. 서버에 저장된 값도 바뀌었을까?</span></span></li>
-<li><span class="question-text"><b>상태와 전이</b><span class="principle"><strong>원리</strong> 같은 입력도 현재 상태에 따라 다른 결과를 내는 이유는 뭘까?</span><span class="practice"><strong>실무</strong> 좋아요 요청을 보내고 응답을 기다리는 동안 다시 클릭했다. 대기·성공·실패 상태마다 어떤 동작을 허용할까?</span></span></li>
+<li><span class="question-text"><b>슈퍼스칼라와 명령어 수준 병렬성(ILP)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 현대 코어는 실행 유닛(ALU·FPU·Load/Store)을 여러 개 두고 매 사이클 4~8개 명령을 동시에 발행합니다. IPC가 1보다 훨씬 커질 수 있는 원리와 반대로 의존성 때문에 1 미만으로 떨어지는 이유를 알아야 코어 활용률을 읽을 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 코드에 내재된 명령어 수준 병렬성(ILP)을 계산하고, 포트 경합(예: 정수 곱셈 유닛 부족)과 프론트엔드 디코드 폭 한계를 구분해 성능 병목을 좁힐 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 명령을 매 사이클 4개씩 인출·해독(4-wide)하는 슈퍼스칼라 코어에서도 실제 평균 IPC가 1.5~2.5에 머무는 주된 구조적 이유는 뭘까?</span><span class="practice"><strong>실측</strong> uops.info 또는 llvm-mca에 핫 루프 어셈블리를 넣어 각 명령의 포트 배치, 처리량(throughput), 지연(latency), 예상 IPC를 정적 분석해 보자.</span></span></li>
+<li><span class="question-text"><b>비순차 실행(OoO)과 레지스터 리네이밍</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 앞 명령이 캐시 미스로 수백 사이클 멈출 때 CPU가 뒷 명령을 손 놓고 기다리면 칩의 90%가 놀게 됩니다. OoO(Out-of-Order) 엔진과 물리 레지스터 리네이밍, ROB(Reorder Buffer)는 거짓 의존성(WAR/WAW)을 없애고 명령 순서를 뒤집어 실행하면서도 결과는 프로그램 순서대로 보이게 만듭니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ‘왜 같은 CPU 코어 안에서도 명령 실행 순서와 가시적 커밋 순서가 다른지’ 이해하고, 투기적 실행(speculative execution)의 부작용(Meltdown/Spectre 계열 사이드 채널)이 발생한 근본 원리를 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 아키텍처 레지스터 이름(rax 등)은 16개뿐인데 CPU 내부에 물리 레지스터 파일이 180~300개씩 들어 있으며, 리네이밍이 WAR·WAW 거짓 의존성을 없애는 원리는 뭘까?</span><span class="practice"><strong>실측</strong> 서로 다른 데이터를 다루는 독립 루프 2개를 합쳤을 때(또는 종속 연산을 섞었을 때) 단일 스레드 실행 시간이 두 개를 따로 잰 합의 2배보다 얼마나 줄어드는지 벤치마크하고 perf로 stalled-cycles를 확인하자.</span></span></li>
+<li><span class="question-text"><b>SIMD 벡터 연산(AVX·NEON)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 이미지 처리, 검색 인덱스 스캔, JSON 파싱, 암호화, ML 추론은 똑같은 연산을 수많은 원소에 적용합니다. SIMD(128/256/512비트 레지스터)를 알면 스레드 하나만 써도 데이터 처리량을 4~16배 끌어올릴 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 컴파일러 자동 벡터화 리포트(-fopt-info-vec)를 읽고 벡터화가 막힌 원인(포인터 별칭, 조기 종료, 비연속 접근)을 풀어내며, 필요시 인트린식(AVX2/NEON)의 이득 여부를 판단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 256비트 AVX2 레지스터 한 번의 명령이 32비트 정수 8개를 동시에 처리할 때, 정렬 조건·루프 꼬리(tail) 처리·데이터 레이아웃(AoS vs SoA)이 왜 성능에 결정적일까?</span><span class="practice"><strong>실측</strong> 두 float 배열 내적 코드를 -O2 -fno-tree-vectorize와 -O3 -march=native로 각각 컴파일해 objdump의 ymm/zmm(또는 NEON v0.4s) 명령 등장 여부와 실제 처리량(GB/s)을 비교하자.</span></span></li>
+<li><span class="question-text"><b>동적 전력·데너드 스케일링과 클럭의 벽</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 2005년 무렵 CPU 클럭이 3~5GHz 근처에서 사실상 멈춘 사건은 소프트웨어 역사를 송두리째 바꿨습니다. 누설 전류 급증과 데너드 스케일링 붕괴를 알아야 ‘공짜 점심(더 빠른 단일 코어)은 끝났다’는 말의 물리적 근거를 잡게 됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 전압·클럭·코어 수·TDP 사이의 트레이드오프를 계산해 왜 현대 칩이 P/E 코어(이종 코어), 다크 실리콘, 전력 제한(thermal throttling)을 쓰는지 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 트랜지스터를 작게 만들수록 예전에는 전압을 낮춰 전력 밀도를 일정하게 유지(데너드 스케일링)했는데, 왜 어느 순간 전압을 더 못 내리게 되면서 다크 실리콘 문제가 생겼을까?</span><span class="practice"><strong>실측</strong> 부하 상태에서 터보 클럭·전력(W)·온도(°C)를 30초간 기록(turbostat/powermetrics 등)해, 코어 1개 부하와 전 코어 부하 시 유지되는 클럭과 와트당 성능 차이를 비교하자.</span></span></li>
 </ul></div></td></tr>
 <tr class="phase-start">
 <th class="week-cell" scope="row"><span>회차</span>09</th>
-<td class="theme-cell"><span class="phase-label">03 · 데이터 표현</span>같은 바이트가 왜 다르게 읽힐까?</td>
+<td class="theme-cell"><span class="phase-label">03 · 메모리 계층과 입출력</span>RAM이 있는데 왜 속도가 막힐까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">비트열과 자료형</span><input class="part-owner" id="w9p1" aria-label="9회 비트열과 자료형 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">유니코드와 UTF-8</span><input class="part-owner" id="w9p2" aria-label="9회 유니코드와 UTF-8 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">UTF-16과 Java</span><input class="part-owner" id="w9p3" aria-label="9회 UTF-16과 Java 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">바이트 순서</span><input class="part-owner" id="w9p4" aria-label="9회 바이트 순서 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">SRAM과 DRAM 셀 구조</span><input class="part-owner" id="w9p1" aria-label="9회 SRAM과 DRAM 셀 구조 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">DDR SDRAM·뱅크·메모리 컨트롤러</span><input class="part-owner" id="w9p2" aria-label="9회 DDR SDRAM·뱅크·메모리 컨트롤러 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">메모리 벽과 지연·대역폭</span><input class="part-owner" id="w9p3" aria-label="9회 메모리 벽과 지연·대역폭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">참조 지역성(시간·공간 지역성)</span><input class="part-owner" id="w9p4" aria-label="9회 참조 지역성(시간·공간 지역성) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>한글과 이모지가 섞인 닉네임이 DB에 저장될 때 왜 길이 제한을 넘을까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>CPU는 0.3나노초마다 한 사이클씩 달리지만 DRAM에서 값 하나를 가져오면 60~100나노초(200~300사이클)가 지나갑니다. ‘메모리 벽’의 물리적 정체와 캐시가 통하는 근본 법칙을 봅니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>비트열과 자료형</b><span class="principle"><strong>원리</strong> 같은 비트열을 숫자와 문자로 읽으면 무엇이 달라질까?</span><span class="practice"><strong>실무</strong> 서버가 보낸 0x41이 로그에는 65, 화면에는 A로 나온다. 어느 단계에서 해석이 달라졌을까?</span></span></li>
-<li><span class="question-text"><b>유니코드와 UTF-8</b><span class="principle"><strong>원리</strong> 유니코드 코드 포인트와 UTF-8 바이트 수는 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 닉네임 A가😀를 UTF-8로 저장할 때 7바이트 제한을 넘을까?</span></span></li>
-<li><span class="question-text"><b>UTF-16과 Java</b><span class="principle"><strong>원리</strong> UTF-16에서 한 글자에 코드 단위가 두 개 필요한 때는 언제일까?</span><span class="practice"><strong>실무</strong> Java에서 A가😀의 length()와 codePointCount()가 다른 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>바이트 순서</b><span class="principle"><strong>원리</strong> 두 바이트 정수의 저장 순서는 어떻게 정할까?</span><span class="practice"><strong>실무</strong> 패킷의 길이 필드 00 10을 수신기가 4096으로 읽었다. 송신기가 16을 보냈다면 양쪽의 바이트 순서는 어떻게 다를까?</span></span></li>
+<li><span class="question-text"><b>SRAM과 DRAM 셀 구조</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU 내부 캐시는 6개 트랜지스터(6T SRAM)를 쓰고 메인 메모리는 1개 트랜지스터와 1개 커패시터(1T1C DRAM)를 씁니다. 이 물리적 차이가 속도(1ns vs 60ns), 집적도, 전력, 파괴적 읽기(destructive read)와 리프레시 비용을 모두 결정합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ‘왜 L1 캐시를 16GB로 만들지 않는가’를 면적·전력·지연 시간으로 명쾌하게 설명하고, DRAM이 주기적 리프레시로 인해 일시적 지연 스파이크를 겪는 원리를 이해할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> DRAM 커패시터에서 전하를 읽어 내는 과정이 왜 파괴적 읽기이며, 읽은 직후 원래 값을 다시 써 주는(restore/precharge) 단계가 필요한 이유는 뭘까?</span><span class="practice"><strong>실측</strong> SRAM 6T vs DRAM 1T1C의 셀당 트랜지스터 수·리프레시 여부·지연 시간·GB당 비용 비교표를 작성하고, 시스템에서 실제 캐시 크기(L1/L2/L3)와 DRAM 용량 비율(lscpu)을 조회하자.</span></span></li>
+<li><span class="question-text"><b>DDR SDRAM·뱅크·메모리 컨트롤러</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> DRAM은 단순한 거대 배열이 아니라 채널·랭크·뱅크·행(Row)·열(Column)로 나뉜 2차원 격자입니다. 행 버퍼(Row Buffer) 히트/미스와 메모리 타이밍(tCAS/tRCD/tRP)을 알아야 실제 메모리 대역폭이 이론치보다 떨어지는 이유를 읽을 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> DDR 대역폭 계산식(버스 폭 8B × 전송률 MT/s × 채널 수)으로 하드웨어 스펙을 검증하고, 단일 채널 vs 듀얼 채널 메모리 구성과 랜덤 vs 순차 접근의 지연 차이를 예측할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> DDR 메모리의 ‘Row Buffer Hit’와 ‘Row Buffer Conflict’에서 tRP(precharge)와 tRCD(activate) 대기 시간이 왜 추가될까?</span><span class="practice"><strong>실측</strong> 현재 PC/서버의 DDR 규격과 채널 수로 이론 최대 대역폭(GB/s)을 계산한 뒤, STREAM(또는 간단한 메모리 복사 루프)으로 실측 대역폭 달성률(%)을 비교해 보자.</span></span></li>
+<li><span class="question-text"><b>메모리 벽과 지연·대역폭</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 성능 문제는 크게 지연 시간(latency) 바운드와 대역폭(bandwidth) 바운드로 갈립니다. 100사이클 넘게 걸리는 메모리 지연과 초당 수십 GB의 대역폭은 전혀 다른 개념이라, 둘을 혼동하면 엉뚱한 최적화를 하게 됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 포인터 체이싱(링크드 리스트)처럼 지연에 묶인 코드와 연속 배열 스트리밍처럼 대역폭에 묶인 코드를 구분하고, Roofline 모델로 내 코드가 계산 바운드인지 메모리 바운드인지 판정할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> ‘초당 전송량(대역폭)을 2배로 늘렸는데 포인터를 따라가는 트리 탐색 속도는 거의 안 올랐다’면 왜 그런 일이 벌어질까?</span><span class="practice"><strong>실측</strong> 같은 크기(예: 128MB)의 노드들을 순차 배열과 무작위 순서 연결 리스트로 각각 순회하며 1회 접근당 나노초(ns)를 측정해 지연 바운드와 대역폭 바운드의 격차를 수치로 보자.</span></span></li>
+<li><span class="question-text"><b>참조 지역성(시간·공간 지역성)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 캐시 메모리 계층이 기적처럼 높은 적중률(95~99%)을 내는 유일한 근거는 프로그램이 가진 시간·공간 지역성입니다. 지역성을 해치는 자료구조(거대한 포인터 그래프·해시맵 남발)는 아무리 Big-O가 좋아도 실제로는 느립니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 알고리즘을 Big-O 연산 횟수만이 아니라 메모리 접근 패턴(지역성)으로 함께 평가하고, 같은 시간 복잡도의 배열 vs 연결 리스트·B-트리 vs 이진 탐색 트리 간 실측 격차를 예측할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 시간 지역성(최근 쓴 값을 다시 씀)과 공간 지역성(인접 주소를 곧 씀)은 각각 캐시의 ‘용량’과 ‘라인 크기’ 중 어느 쪽 덕분에 효과를 볼까?</span><span class="practice"><strong>실측</strong> 1024×1024 이상 큰 2차원 배열을 행 우선(row-major)과 열 우선(column-major)으로 각각 합산하고, perf stat -e cache-misses,L1-dcache-load-misses 로 적중률과 소요 시간 차이를 측정하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>10</th>
-<td class="theme-cell">소수 계산은 왜 어긋날까?</td>
+<td class="theme-cell">캐시 라인 64바이트가 성능을 어떻게 바꿀까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">이진 소수</span><input class="part-owner" id="w10p1" aria-label="10회 이진 소수 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">부동소수점 표현</span><input class="part-owner" id="w10p2" aria-label="10회 부동소수점 표현 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">정밀도와 반올림</span><input class="part-owner" id="w10p3" aria-label="10회 정밀도와 반올림 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">금액과 십진 연산</span><input class="part-owner" id="w10p4" aria-label="10회 금액과 십진 연산 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">L1·L2·L3 캐시 계층과 캐시 라인</span><input class="part-owner" id="w10p1" aria-label="10회 L1·L2·L3 캐시 계층과 캐시 라인 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">캐시 매핑(직접·집합 연관)과 태그 비교</span><input class="part-owner" id="w10p2" aria-label="10회 캐시 매핑(직접·집합 연관)과 태그 비교 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">교체 정책(LRU)과 쓰기 정책(Write-Back)</span><input class="part-owner" id="w10p3" aria-label="10회 교체 정책(LRU)과 쓰기 정책(Write-Back) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">프리페칭과 데이터 배치(AoS vs SoA)</span><input class="part-owner" id="w10p4" aria-label="10회 프리페칭과 데이터 배치(AoS vs SoA) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>결제 금액을 계산할 때 0.1과 0.2의 합을 0.3과 바로 비교해도 될까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>CPU는 정수 4바이트만 달라고 해도 항상 이웃한 64바이트 덩어리(캐시 라인)를 통째로 끌어옵니다. 캐시 내부의 주소 매핑·교체·쓰기 규칙과 데이터 배치 전략이 실제 속도를 몇 배씩 바꿉니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>이진 소수</b><span class="principle"><strong>원리</strong> 어떤 분수가 이진 소수로 유한하게 표현될까?</span><span class="practice"><strong>실무</strong> 요금 단위가 0.5일 때는 맞던 합계가 0.1로 바꾸자 어긋난다. 두 값을 이진수로 쓰면 무슨 차이가 보일까?</span></span></li>
-<li><span class="question-text"><b>부동소수점 표현</b><span class="principle"><strong>원리</strong> 부동소수점에서 지수와 유효숫자는 각각 무엇을 나타낼까?</span><span class="practice"><strong>실무</strong> 센서값 5.75를 이진수로 바꿔 저장할 때 소수점 위치는 어디에 기록될까?</span></span></li>
-<li><span class="question-text"><b>정밀도와 반올림</b><span class="principle"><strong>원리</strong> 표현할 수 있는 두 값 사이의 수는 어떻게 저장할까?</span><span class="practice"><strong>실무</strong> Java에서 0.1 + 0.2 == 0.3이 거짓이라면 실제 계산값을 어떻게 출력해 확인할까?</span></span></li>
-<li><span class="question-text"><b>금액과 십진 연산</b><span class="principle"><strong>원리</strong> 십진 연산에서도 반올림 시점이 중요한 이유는 뭘까?</span><span class="practice"><strong>실무</strong> 할인액을 상품마다 반올림할 때와 주문 전체에서 한 번 반올림할 때 결제 금액이 달라지는 예는 뭘까?</span></span></li>
+<li><span class="question-text"><b>L1·L2·L3 캐시 계층과 캐시 라인</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU는 단 4바이트가 아니라 64바이트(일부 ARM/Apple Silicon은 128바이트) 단위로 데이터를 전송·보관합니다. L1/L2/L3 크기와 지연 사다리를 모르면 작업 세트(working set)가 캐시 경계를 넘을 때 왜 성능이 절벽처럼 떨어지는지 모릅니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 워킹셋 크기별 지연 곡선을 그려 내 장비의 L1/L2/L3/DRAM 경계 용량을 실측으로 찾아내고, 캐시 라인 경계를 넘는 데이터 구조가 왜 2배의 트래픽을 유발하는지 계산할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 캐시 라인 크기를 64바이트에서 512바이트로 무작정 키우지 못하는 이유는 랜덤 접근 시 어떤 낭비(대역폭·공간 낭비·false sharing)가 커지기 때문일까?</span><span class="practice"><strong>실측</strong> 배열 크기를 4KB부터 128MB까지 2배씩 키우며 일정 스트라이드 접근 지연을 측정해 L1→L2→L3→DRAM으로 뛰는 계단형 그래프(절벽 지점)를 직접 확인하자.</span></span></li>
+<li><span class="question-text"><b>캐시 매핑(직접·집합 연관)과 태그 비교</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 주소는 Tag·Index·Offset 비트로 쪼개져 캐시 세트(set)를 고릅니다. 직접 매핑과 N-way 집합 연관 구조를 알아야, 캐시 용량이 남았는데도 2의 거듭제곱 간격 접근 때문에 특정 세트만 계속 비워지는 ‘충돌 미스(Conflict Miss)’를 잡아낼 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 캐시 용량·라인 크기·연관도(way)로부터 Tag/Index/Offset 비트 수를 손으로 나누고, 큰 2차원 배열 스트라이드가 2의 거듭제곱일 때 발생하는 캐시 스래싱(thrashing)을 진단·해결할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 32KB, 8-way 집합 연관, 64B 라인 캐시에서 세트 수와 Index 비트 수는 몇이며, 두 주소가 같은 세트로 몰려 충돌 미스를 일으키는 조건은 뭘까?</span><span class="practice"><strong>실측</strong> 4KB·2의 거듭제곱 stride(예: 4096B)로 배열 원소를 밟는 루프와 4160B stride로 밟는 루프의 시간을 비교하고 perf L1-dcache-load-misses 로 세트 충돌 현상을 증명하자.</span></span></li>
+<li><span class="question-text"><b>교체 정책(LRU)과 쓰기 정책(Write-Back)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 캐시가 가득 찼을 때 무엇을 내보내고(LRU/Pseudo-LRU), 값을 고쳤을 때 언제 DRAM에 반영할지(Write-Through vs Write-Back + Dirty 비트)가 메모리 버스 부하와 크래시 시 데이터 유실을 결정합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> Write-Back 캐시와 쓰기 버퍼(Store Buffer) 때문에 CPU의 쓰기가 RAM에 즉시 보이지 않는 이유를 설명하고, Write-Allocate vs Non-Temporal Store(캐시 오염 회피) 전략을 구분해 쓸 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 캐시 크기보다 조금 큰 데이터를 순차 스캔할 때 정확한 LRU 교체 정책이 오히려 모든 접근에서 미스(thrashing)를 내는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 대용량 배열을 단순 memset/memcpy할 때와 스트리밍(non-temporal) 쓰기를 쓸 때 L3 캐시 보존 효과와 처리량을 비교해, 캐시 오염(cache pollution)이 다른 데이터에 주는 영향을 관찰하자.</span></span></li>
+<li><span class="question-text"><b>프리페칭과 데이터 배치(AoS vs SoA)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 하드웨어 프리페처는 일정한 보폭(stride)으로 이동하는 패턴을 감지해 미래 캐시 라인을 미리 끌어옵니다. 객체 배열(AoS) 대신 속성별 배열(SoA)로 데이터를 놓으면 필요한 필드만 캐시 라인에 꽉 채워 대역폭과 SIMD 효율이 극대화됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 자주 읽는 ‘뜨거운 필드’와 드물게 읽는 ‘차가운 필드’를 분리(hot/cold splitting)하고, AoS에서 SoA로 리팩터링해 캐시 미스와 실행 시간을 실제로 2~5배 줄일 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 64바이트 구조체 배열에서 4바이트 필드 하나만 100만 개 합산할 때, AoS와 SoA는 각각 몇 바이트의 DRAM 트래픽과 몇 개의 캐시 라인을 읽어야 할까?</span><span class="practice"><strong>실측</strong> 100만 개 파티클(x, y, z, vx, vy, vz, metadata[40])에서 x 좌표만 갱신하는 코드를 AoS와 SoA 두 버전으로 작성해 perf cache-misses, L1-dcache-loads, 소요 시간을 비교 측정하자.</span></span></li>
 </ul></div></td></tr>
-<tr class="phase-start">
+<tr>
 <th class="week-cell" scope="row"><span>회차</span>11</th>
-<td class="theme-cell"><span class="phase-label">04 · CPU와 메모리</span>CPU는 명령 한 줄을 어떻게 실행할까?</td>
+<td class="theme-cell">코어가 늘면 메모리에서는 무슨 일이 생길까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">명령어 집합과 기계어</span><input class="part-owner" id="w11p1" aria-label="11회 명령어 집합과 기계어 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">프로그램 카운터와 인출</span><input class="part-owner" id="w11p2" aria-label="11회 프로그램 카운터와 인출 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">해독과 실행</span><input class="part-owner" id="w11p3" aria-label="11회 해독과 실행 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">로드와 스토어</span><input class="part-owner" id="w11p4" aria-label="11회 로드와 스토어 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">멀티코어·SMT(하이퍼스레딩)와 암달의 법칙</span><input class="part-owner" id="w11p1" aria-label="11회 멀티코어·SMT(하이퍼스레딩)와 암달의 법칙 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">캐시 일관성과 MESI 프로토콜</span><input class="part-owner" id="w11p2" aria-label="11회 캐시 일관성과 MESI 프로토콜 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">거짓 공유(False Sharing)와 캐시 바운싱</span><input class="part-owner" id="w11p3" aria-label="11회 거짓 공유(False Sharing)와 캐시 바운싱 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">UMA·NUMA와 하드웨어 메모리 순서</span><input class="part-owner" id="w11p4" aria-label="11회 UMA·NUMA와 하드웨어 메모리 순서 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>메모리의 두 수를 더해 다시 저장하려면 CPU 안에서 어떤 값이 이동할까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>코어가 하나일 때는 없던 문제가 코어가 2개 이상 되는 순간 폭발합니다. 각 코어의 L1/L2 캐시가 서로 다른 값을 보지 않게 맞추는 MESI 프로토콜, 거짓 공유, NUMA 거리 비용을 해부합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>명령어 집합과 기계어</b><span class="principle"><strong>원리</strong> 명령어는 연산 종류와 피연산자를 어떻게 구분할까?</span><span class="practice"><strong>실무</strong> 디버거에 ADD R3, R1, R2가 보인다. 첫 피연산자가 목적지라면 실행 뒤 어느 레지스터를 확인할까?</span></span></li>
-<li><span class="question-text"><b>프로그램 카운터와 인출</b><span class="principle"><strong>원리</strong> 프로그램 카운터는 다음 명령의 위치를 어떻게 정할까?</span><span class="practice"><strong>실무</strong> 4바이트 고정 길이 명령을 주소 100에서 두 번 실행했다. 분기가 없다면 다음 중단점은 어디에 걸까?</span></span></li>
-<li><span class="question-text"><b>해독과 실행</b><span class="principle"><strong>원리</strong> 명령을 해독한 뒤 ALU에는 어떤 값이 들어갈까?</span><span class="practice"><strong>실무</strong> 덧셈 결과가 예상과 다르다. 실행 전후의 어떤 레지스터를 기록해야 입력 오류를 가려낼까?</span></span></li>
-<li><span class="question-text"><b>로드와 스토어</b><span class="principle"><strong>원리</strong> 레지스터와 메모리 사이에서 값은 어떻게 오갈까?</span><span class="practice"><strong>실무</strong> 디버거에서 합계 레지스터는 8인데 메모리에는 3이 남아 있다. 아직 어떤 명령이 실행되지 않았을까?</span></span></li>
+<li><span class="question-text"><b>멀티코어·SMT(하이퍼스레딩)와 암달의 법칙</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 코어 수를 2배로 늘려도 직렬 구간과 공유 자원 경합 때문에 속도가 2배가 되지 않으며, SMT(논리 코어)는 물리 코어가 2배인 게 아니라 실행 유닛의 빈 틈을 채우는 기술입니다. 이 한계를 모르면 스레드만 무작정 늘려 성능을 망칩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 직렬 비율(s)로 최대 속도 향상 상한을 암달의 법칙으로 사전 계산하고, 물리 코어와 SMT 논리 코어를 구분해 CPU 바운드 vs 메모리 대기 바운드 워크로드의 스레드 수를 정확히 산정할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 직렬 구간이 전체의 10%만 있어도 코어를 무한대로 늘릴 때 속도 향상이 10배를 넘지 못하는 이유와, SMT가 ALU 포화 상태에서는 오히려 느려질 수 있는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 병렬 구간과 직렬 구간이 섞인 작업을 스레드 1, 2, 4, 물리코어 수, 논리코어(SMT) 수로 각각 돌려 실측 속도 향상 곡선을 암달의 법칙 이론 곡선과 겹쳐 비교하자.</span></span></li>
+<li><span class="question-text"><b>캐시 일관성과 MESI 프로토콜</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 코어마다 L1/L2 캐시가 따로 있으면 같은 메모리 주소의 복사본이 여러 개 생깁니다. 하드웨어가 Modified·Exclusive·Shared·Invalid 네 상태로 소유권을 주고받는 MESI(및 MOESI/MESIF) 프로토콜을 알아야 멀티코어 동기화 비용의 물리적 실체가 보입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 한 코어가 공유 변수를 수정할 때 다른 코어 캐시 라인에 어떤 Invalid 메시지(RFO: Read-For-Ownership)가 날아가는지 상태 전이도로 추적할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 두 코어가 Shared(S) 상태로 들고 있던 주소 X를 코어 0이 수정하려 할 때, 코어 1의 캐시 상태와 코어 0의 캐시 상태는 어떤 버스 트랜잭션을 거쳐 바뀔까?</span><span class="practice"><strong>실측</strong> 코어 0·1이 각각 변수 X를 읽기→수정→읽기 하는 5단계 시나리오에서 두 코어의 L1 캐시 상태(M/E/S/I) 변화표를 작성하고, ‘E(Exclusive) 상태’가 왜 불필요한 버스 트래픽을 아껴주는지 확인하자.</span></span></li>
+<li><span class="question-text"><b>거짓 공유(False Sharing)와 캐시 바운싱</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 두 스레드가 논리적으로 완전히 다른 변수를 고쳐도 두 변수가 같은 64바이트 캐시 라인 안에 들어 있으면 코어끼리 라인 소유권을 빼앗으며(ping-pong) 성능이 수십 배 추락합니다. 락이 하나도 없는 코드에서 생기는 대표적인 멀티코어 함정입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 성능 프로파일에서 캐시 라인 경합(HITM, c2c)을 감지하고, alignas(64) 패딩이나 스레드 로컬 누적 변수로 거짓 공유를 제거해 멀티코어 확장성을 복구할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> lock도 공유 변수도 없는데 struct { atomic&lt;long&gt; a; atomic&lt;long&gt; b; }를 두 스레드가 각자 증가시키면 왜 단일 스레드보다 훨씬 느려질까?</span><span class="practice"><strong>실측</strong> 인접한 카운터 배열 counters[8]을 8개 스레드가 증가시키는 코드와, 각 원소를 64바이트(또는 128바이트)로 패딩한 코드의 처리량 및 perf c2c/cache-misses 차이를 직접 측정하자.</span></span></li>
+<li><span class="question-text"><b>UMA·NUMA와 하드웨어 메모리 순서</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 멀티 소켓 서버나 대형 CPU는 코어마다 가까운 메모리 컨트롤러(로컬 노드)가 따로 있는 NUMA 구조입니다. 원격 노드 접근 지연과 코어 간 쓰기 전파 순서를 모르면 대규모 서버의 이유 없는 지연 스파이크와 꼬리 지연을 놓칩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> numactl/lscpu로 토폴로지를 확인하고 프로세스·메모리를 같은 NUMA 노드에 묶어(pinning) 원격 메모리 트래픽을 차단하며, 하드웨어마다 다른 메모리 순서(x86 TSO vs ARM Weak)를 고려해 코드를 설계할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 코어 0이 x=1; y=1; 순서로 실행했는데 코어 1이 y==1을 보고도 x==0을 볼 수 있는 하드웨어 장치(Store Buffer, Invalidate Queue)는 무엇이며, x86과 ARM은 이 허용 범위가 어떻게 다를까?</span><span class="practice"><strong>실측</strong> lscpu/numactl --hardware로 노드 거리 행렬을 확인하고, 가능하면 로컬 vs 원격 노드 메모리 할당(numactl --membind) 지연 차이를 비교하거나 두 CPU 아키텍처의 메모리 모델 문서를 대조해 보자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>12</th>
-<td class="theme-cell">반복문과 함수는 어떻게 실행될까?</td>
+<td class="theme-cell">CPU는 디스크·주변장치와 어떻게 대화할까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">비교와 조건 분기</span><input class="part-owner" id="w12p1" aria-label="12회 비교와 조건 분기 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">반복과 종료 조건</span><input class="part-owner" id="w12p2" aria-label="12회 반복과 종료 조건 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">호출과 반환 주소</span><input class="part-owner" id="w12p3" aria-label="12회 호출과 반환 주소 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">호출 스택과 프레임</span><input class="part-owner" id="w12p4" aria-label="12회 호출 스택과 프레임 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">시스템 버스·PCIe 레인과 대역폭</span><input class="part-owner" id="w12p1" aria-label="12회 시스템 버스·PCIe 레인과 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">NAND 플래시·SSD·FTL·NVMe</span><input class="part-owner" id="w12p2" aria-label="12회 NAND 플래시·SSD·FTL·NVMe 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">폴링·하드웨어 인터럽트와 핸들러</span><input class="part-owner" id="w12p3" aria-label="12회 폴링·하드웨어 인터럽트와 핸들러 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">DMA와 메모리 매핑 입출력(MMIO)</span><input class="part-owner" id="w12p4" aria-label="12회 DMA와 메모리 매핑 입출력(MMIO) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>함수를 두 곳에서 호출해도 실행이 각각 원래 위치로 돌아오는 이유는 뭘까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>CPU와 DRAM만으로는 아무 입력도 결과도 바깥과 주고받을 수 없습니다. 메인보드의 고속 도로(PCIe)부터 SSD(NVMe), 인터럽트, DMA, MMIO까지 기기 내부의 모든 연결을 해부합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>비교와 조건 분기</b><span class="principle"><strong>원리</strong> 조건문은 어떤 비교와 분기 명령으로 바뀔까?</span><span class="practice"><strong>실무</strong> 재고가 주문량과 같을 때만 주문이 거절된다. 두 값이 같을 때 어느 분기로 가는지 어떻게 확인할까?</span></span></li>
-<li><span class="question-text"><b>반복과 종료 조건</b><span class="principle"><strong>원리</strong> 반복문이 끝나려면 어떤 값이 바뀌어야 할까?</span><span class="practice"><strong>실무</strong> 서버가 같은 명령 구간을 계속 돈다. 반복 변수와 종료 조건 중 어떤 값을 기록하면 원인을 찾을 수 있을까?</span></span></li>
-<li><span class="question-text"><b>호출과 반환 주소</b><span class="principle"><strong>원리</strong> 함수가 끝난 뒤 원래 위치로 어떻게 돌아갈까?</span><span class="practice"><strong>실무</strong> 두 API가 같은 검증 함수를 호출한다. 디버거에서 어느 API가 호출했는지 어떻게 알아낼까?</span></span></li>
-<li><span class="question-text"><b>호출 스택과 프레임</b><span class="principle"><strong>원리</strong> 호출이 중첩될 때마다 스택에 무엇이 쌓일까?</span><span class="practice"><strong>실무</strong> Java에서 순환 참조가 있는 메뉴를 재귀로 출력하다 StackOverflowError가 났다. 호출 기록에 어떤 패턴이 보일까?</span></span></li>
+<li><span class="question-text"><b>시스템 버스·PCIe 레인과 대역폭</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> GPU·NVMe SSD·고속 NIC가 모두 PCIe 버스를 통해 CPU 및 메인보드 칩셋과 연결됩니다. 레인 수(x1/x4/x16), 세대(Gen3/4/5), 칩셋 경유 병목을 모르면 비싼 장비를 달고도 대역폭의 절반밖에 못 쓰는 실수를 합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> lspci와 장치 스펙으로 PCIe 토폴로지(CPU 직결 vs 칩셋 공유)와 이론 최대 대역폭을 계산해 GPU·SSD·NIC 배치 병목을 사전에 판별할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> PCIe가 옛 병렬 버스 대신 차동 신호 직렬 점대점(point-to-point) 링크와 패킷 전송을 쓰는 이유는 고주파에서의 클럭 스큐·간섭과 어떤 관계가 있을까?</span><span class="practice"><strong>실측</strong> PCIe Gen4 x4와 Gen5 x4의 이론 단방향 대역폭(128b/130b 인코딩 손실 반영)을 계산하고, lspci -tv / lspci -vv(Linux)로 내 장비 SSD/GPU의 실제 협상 속도(LnkSta)를 확인하자.</span></span></li>
+<li><span class="question-text"><b>NAND 플래시·SSD·FTL·NVMe</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> SSD는 덮어쓰기가 불가능하고 읽기/쓰기 단위(페이지)와 지우기 단위(블록)가 다릅니다. 내부 컨트롤러의 FTL(매핑·가비지 컬렉션·웨어 레벨링)과 NVMe 다중 큐 구조를 알아야 쓰기 증폭(WA), 갑작스러운 지연 스파이크, 수명 저하의 원인이 보입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> SATA(단일 큐) 대비 NVMe(최대 64K 큐)의 병렬 I/O 이득을 설명하고, TRIM/discard·여유 공간 확보(over-provisioning)가 SSD 지속 쓰기 성능과 수명에 미치는 영향을 수치로 관리할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> SSD는 4KB 페이지를 제자리에 덮어쓰지 못하고 항상 새 페이지에 쓴 뒤 기존 페이지를 ‘무효’ 표시하는 이유는 무엇이며, 블록 단위 가비지 컬렉션이 왜 꼬리 지연을 튀게 만들까?</span><span class="practice"><strong>실측</strong> fio(또는 간단한 파일 벤치마크)로 순차/랜덤 4KB 읽기와 쓰기, 큐 깊이(iodepth) 1 vs 32일 때의 IOPS·지연 시간을 측정해 NVMe 병렬성 효과를 확인하자.</span></span></li>
+<li><span class="question-text"><b>폴링·하드웨어 인터럽트와 핸들러</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> CPU가 느린 장치를 매번 확인(폴링)하면 낭비고, 인터럽트가 초당 수십만 번 터지면 문맥 전환과 캐시 오염으로 마비됩니다. Top-Half/Bottom-Half 분할과 인터럽트 병합(coalescing), NAPI 폴링 전환의 원리를 알아야 저지연/고처리량 I/O가 이해됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> /proc/interrupts로 특정 코어에 몰린 IRQ 병목을 진단하고, 초고속 NIC/NVMe에서 왜 다시 적응형 폴링(busy-poll)을 쓰는지 지연·CPU 사용률 트레이드오프로 판단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 하드웨어 인터럽트가 도착한 순간 CPU가 실행 중이던 프로그램을 안전하게 중단하고 인터럽트 벡터 테이블(IDT)의 핸들러로 점프한 뒤 되돌아오는 하드웨어·소프트웨어 절차는 어떻게 이어질까?</span><span class="practice"><strong>실측</strong> 대량 파일 읽기나 네트워크 전송을 일으키며 watch -n1 cat /proc/interrupts 로 타이머·NVMe·NIC IRQ 증가량과 어느 CPU 코어가 인터럽트를 처리하는지 확인하자.</span></span></li>
+<li><span class="question-text"><b>DMA와 메모리 매핑 입출력(MMIO)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 디스크나 랜카드에서 들어온 수 GB를 CPU가 1바이트씩 복사하면 아무 계산도 못 합니다. CPU가 장치 레지스터에 MMIO로 ‘주소와 길이’만 적으면 DMA 컨트롤러가 직접 DRAM을 채우고 완료 인터럽트만 울리는 협업 구조가 현대 고속 I/O의 핵심입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ‘디바이스 드라이버가 하드웨어를 제어한다’는 말의 실체(MMIO 레지스터 쓰기 + 링 버퍼 디스크립터 + DMA 물리 주소 전달)를 설명하고, IOMMU가 왜 보안과 가상화에 필수인지 이해할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> MMIO 영역에 대한 CPU의 읽기·쓰기를 일반 DRAM처럼 캐시하거나 재배치(write-back)해 버리면 장치 제어가 왜 망가지며(uncacheable/device memory), DMA는 가상 주소와 물리 주소 중 어느 것을 쓸까?</span><span class="practice"><strong>실측</strong> /proc/iomem(Linux)에서 실제 장치별 MMIO 주소 범위를 조회하고, NIC/NVMe 드라이버의 송수신 링 버퍼(descriptor ring)에서 CPU와 DMA가 소유권 비트로 어떻게 동시 접근을 피하는지 도식화하자.</span></span></li>
 </ul></div></td></tr>
-<tr>
+<tr class="phase-start">
 <th class="week-cell" scope="row"><span>회차</span>13</th>
-<td class="theme-cell">같은 GHz인데 왜 속도가 다를까?</td>
+<td class="theme-cell"><span class="phase-label">04 · 빌드·부팅·메모리 관리</span>텍스트 소스 파일은 어떻게 실행 파일이 될까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">클럭과 실행 시간</span><input class="part-owner" id="w13p1" aria-label="13회 클럭과 실행 시간 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">명령 수와 CPI</span><input class="part-owner" id="w13p2" aria-label="13회 명령 수와 CPI 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">파이프라인</span><input class="part-owner" id="w13p3" aria-label="13회 파이프라인 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">분기 예측</span><input class="part-owner" id="w13p4" aria-label="13회 분기 예측 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">전처리·컴파일·어셈블과 최적화</span><input class="part-owner" id="w13p1" aria-label="13회 전처리·컴파일·어셈블과 최적화 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">ELF 목적 파일 구조(.text·.data·.bss·심볼)</span><input class="part-owner" id="w13p2" aria-label="13회 ELF 목적 파일 구조(.text·.data·.bss·심볼) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">정적 링킹과 재배치(Relocation)</span><input class="part-owner" id="w13p3" aria-label="13회 정적 링킹과 재배치(Relocation) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">동적 링킹·공유 라이브러리(.so)·로더(PLT/GOT)</span><input class="part-owner" id="w13p4" aria-label="13회 동적 링킹·공유 라이브러리(.so)·로더(PLT/GOT) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>서버 CPU의 클럭은 그대로인데 처리 시간이 줄었다. 어떤 수치로 설명할 수 있을까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>소스 코드가 기계어로 바뀌어 메모리에 올라가기까지는 컴파일, 재배치, 정적·동적 링킹, 로더의 복잡한 릴레이가 있습니다. ‘빌드는 됐는데 실행하면 심볼 에러가 난다’는 고질병의 뿌리를 뽑습니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>클럭과 실행 시간</b><span class="principle"><strong>원리</strong> 클럭 주파수와 한 사이클의 시간은 어떤 관계일까?</span><span class="practice"><strong>실무</strong> 한 코어에서 30억 사이클이 걸리는 작업을 3GHz로 실행하면 CPU 시간은 몇 초일까?</span></span></li>
-<li><span class="question-text"><b>명령 수와 CPI</b><span class="principle"><strong>원리</strong> 명령당 평균 사이클 수인 CPI는 실행 시간을 어떻게 바꿀까?</span><span class="practice"><strong>실무</strong> 배포 뒤 명령 수는 절반, CPI는 세 배가 됐다. 클럭이 같다면 처리 시간은 어떻게 달라질까?</span></span></li>
-<li><span class="question-text"><b>파이프라인</b><span class="principle"><strong>원리</strong> 명령을 여러 단계로 나눠 겹쳐 실행하면 무엇이 빨라질까?</span><span class="practice"><strong>실무</strong> CPU가 초당 처리하는 명령 수가 늘어도 단일 요청의 응답 시간이 같은 비율로 줄지 않는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>분기 예측</b><span class="principle"><strong>원리</strong> CPU가 다음 분기를 잘못 예측하면 어떤 작업을 버릴까?</span><span class="practice"><strong>실무</strong> 같은 필터 코드를 정렬된 데이터와 뒤섞인 데이터에 실행했다. 분기 예측이 성능에 미친 영향을 어떤 지표로 확인할까?</span></span></li>
+<li><span class="question-text"><b>전처리·컴파일·어셈블과 최적화</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 컴파일러는 단순 번역기가 아니라 소스 코드의 의미(추상 기계 규칙)를 유지하는 범위에서 죽은 코드 제거·인라이닝·레지스터 할당을 수행합니다. 이 파이프라인을 알아야 매크로 오류, 빌드 지연, 최적화 옵션(-O2/-O3) 뒤 달라진 동작을 해독할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 전처리 결과(-E), 어셈블리(-S), 최적화 패스 로그를 단계별로 뽑아 컴파일러가 어떤 코드를 지우거나 바꿨는지 직접 검증할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 전처리→컴파일→어셈블 각 단계의 입력과 출력은 무엇이며, 컴파일러가 ‘정의되지 않은 동작(UB)’을 없다고 가정하고 공격적으로 최적화할 때 어떤 코드가 사라질 수 있을까?</span><span class="practice"><strong>실측</strong> 작은 C 파일에 대해 gcc -E, -S, -c를 차례로 실행해 각 산출물을 열어 보고, volatile 유무에 따라 -O2에서 루프 변수가 레지스터에 고정되거나 제거되는 어셈블리 차이를 확인하자.</span></span></li>
+<li><span class="question-text"><b>ELF 목적 파일 구조(.text·.data·.bss·심볼)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 리눅스 실행 파일과 라이브러리는 모두 ELF 포맷이라는 체계적 바이트 컨테이너입니다. .text(기계어), .rodata(상수), .data(초기화된 전역), .bss(0으로 초기화되는 전역)와 심볼 테이블을 알면 디스크 크기와 메모리 크기의 차이 및 링크 에러가 바로 해석됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> readelf·nm·size 도구로 바이너리의 섹션·세그먼트·내보낸 심볼·의존성을 해부하고, ‘undefined reference’나 ‘multiple definition’ 오류를 몇 초 만에 진단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 큰 전역 배열 int buf[1000000]; 를 0으로 초기화하면 .data와 .bss 중 어디에 들어가며, 실행 파일의 디스크 용량이 거의 늘어나지 않는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 초기화 전역 변수와 미초기화 큰 배열을 선언해 컴파일한 뒤 size, readelf -S, nm -C로 각 심볼의 섹션(.text/.rodata/.data/.bss)과 파일 오프셋·크기를 직접 비교하자.</span></span></li>
+<li><span class="question-text"><b>정적 링킹과 재배치(Relocation)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 여러 소스 파일을 따로 컴파일할 때는 다른 파일의 함수 주소를 모릅니다. 링커가 심볼을 해소하고 섹션을 병합한 뒤 임시 주소(0x0)를 최종 주소로 메우는 재배치(relocation) 과정을 알아야 바이너리 크기·버전 관리·링크 순서 오류를 이해할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 재배치 테이블(readelf -r)을 읽고, 정적 링킹 시 파일 순서에 따라 아카이브(.a) 심볼을 못 찾는 이유와 정적 vs 동적 바이너리의 배포 트레이드오프를 정확히 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 컴파일 직후 .o 파일 안의 call foo 명령에는 아직 foo의 실제 주소가 없다. 링커는 어떤 기록(relocation entry)을 보고 최종 오프셋을 패치할까?</span><span class="practice"><strong>실측</strong> 두 파일(main.c, math.c)을 각각 -c로 컴파일해 objdump -dr math.o/main.o로 빈 오프셋과 재배치 항목을 본 뒤, 링킹 후 최종 실행 파일에서 채워진 상대 점프 주소를 대조하자.</span></span></li>
+<li><span class="question-text"><b>동적 링킹·공유 라이브러리(.so)·로더(PLT/GOT)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 수백 개 프로세스가 libc를 메모리에 각자 복사하지 않으려고 공유 라이브러리(.so)와 지연 바인딩(PLT/GOT)을 씁니다. 이 구조를 모르면 도커 Alpine(musl) 호환성 실패, ‘cannot open shared object’, LD_LIBRARY_PATH, 시작 지연 원인을 못 잡습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ldd·readelf -d·LD_DEBUG로 런타임 라이브러리 탐색 경로와 실제 바인딩 시점을 추적하고, PIC(위치 독립 코드)가 공유 라이브러리에 왜 필수인지 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 공유 라이브러리가 프로세스마다 다른 가상 주소에 매핑돼도 .text 코드 페이지를 물리적으로 공유할 수 있게 해 주는 PIC와 GOT의 역할은 무엇일까?</span><span class="practice"><strong>실측</strong> LD_DEBUG=bindings,libs ./a.out(Linux)로 동적 로더가 심볼을 연결하는 과정을 출력하고, ldd로 실행 파일의 의존성과 libc 경로를 확인하며 PLT→GOT 첫 호출 전후 주소 변화를 gdb로 살펴보자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>14</th>
-<td class="theme-cell">RAM이 있는데 왜 캐시가 필요할까?</td>
+<td class="theme-cell">전원 버튼을 누르면 누가 첫 코드를 실행할까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">SRAM과 DRAM</span><input class="part-owner" id="w14p1" aria-label="14회 SRAM과 DRAM 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">메모리 계층</span><input class="part-owner" id="w14p2" aria-label="14회 메모리 계층 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">캐시 라인과 지역성</span><input class="part-owner" id="w14p3" aria-label="14회 캐시 라인과 지역성 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">접근 패턴과 측정</span><input class="part-owner" id="w14p4" aria-label="14회 접근 패턴과 측정 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">리셋 벡터와 펌웨어(ROM/SPI 플래시)</span><input class="part-owner" id="w14p1" aria-label="14회 리셋 벡터와 펌웨어(ROM/SPI 플래시) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">UEFI·POST·하드웨어 초기화와 보안 부팅</span><input class="part-owner" id="w14p2" aria-label="14회 UEFI·POST·하드웨어 초기화와 보안 부팅 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">부트로더(GRUB)와 커널 이미지 적재</span><input class="part-owner" id="w14p3" aria-label="14회 부트로더(GRUB)와 커널 이미지 적재 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">커널 초기화·루트 파일시스템·PID 1(systemd)</span><input class="part-owner" id="w14p4" aria-label="14회 커널 초기화·루트 파일시스템·PID 1(systemd) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>배열의 모든 원소를 읽을 때 순서만 바꿔도 실행 시간이 달라질까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>전원이 들어오는 순간 DRAM은 텅 비어 있고 OS도 아직 없습니다. CPU의 첫 명령 페치(리셋 벡터)에서 UEFI, 부트로더, 커널 진입, PID 1까지 ‘기계가 스스로 깨어나는 전 과정’을 따라갑니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>SRAM과 DRAM</b><span class="principle"><strong>원리</strong> SRAM과 DRAM은 각각 어떤 방식으로 비트를 유지할까?</span><span class="practice"><strong>실무</strong> 서버가 켜져 있어도 DRAM은 왜 주기적으로 전하를 보충해야 할까?</span></span></li>
-<li><span class="question-text"><b>메모리 계층</b><span class="principle"><strong>원리</strong> CPU는 필요한 데이터가 L1 캐시에 없으면 어디서 찾을까?</span><span class="practice"><strong>실무</strong> 반복 조회할 데이터가 캐시 용량을 넘자 처리 속도가 떨어졌다. 어떤 메모리 접근이 늘었을까?</span></span></li>
-<li><span class="question-text"><b>캐시 라인과 지역성</b><span class="principle"><strong>원리</strong> 캐시 라인 하나에는 이웃한 값이 몇 개 들어갈까?</span><span class="practice"><strong>실무</strong> 64바이트 경계에서 시작하는 4바이트 정수 배열의 첫 원소를 읽으면 몇 번째 원소까지 같은 캐시 라인에 담길까?</span></span></li>
-<li><span class="question-text"><b>접근 패턴과 측정</b><span class="principle"><strong>원리</strong> 공간 지역성이 높으면 메모리 접근 횟수는 어떻게 달라질까?</span><span class="practice"><strong>실무</strong> 큰 이미지의 픽셀을 행과 열 중 어느 방향으로 훑을 때 빠른지 비교하려면 무엇을 고정해야 할까?</span></span></li>
-</ul></div></td></tr>
-<tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>15</th>
-<td class="theme-cell"><span class="phase-label">05 · 부팅과 프로그램 실행</span>전원을 켜면 누가 첫 코드를 실행할까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">리셋과 시작 주소</span><input class="part-owner" id="w15p1" aria-label="15회 리셋과 시작 주소 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">펌웨어와 UEFI</span><input class="part-owner" id="w15p2" aria-label="15회 펌웨어와 UEFI 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">부트로더와 커널</span><input class="part-owner" id="w15p3" aria-label="15회 부트로더와 커널 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">첫 프로세스와 서비스</span><input class="part-owner" id="w15p4" aria-label="15회 첫 프로세스와 서비스 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>서버에 전원이 들어왔는데 운영체제가 시작되지 않는다. 어느 단계까지 성공했을까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>리셋과 시작 주소</b><span class="principle"><strong>원리</strong> CPU는 리셋 직후 첫 명령을 어디서 읽을까?</span><span class="practice"><strong>실무</strong> 서버에서 운영체제 디스크를 빼도 펌웨어 설정 화면이 뜨는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>펌웨어와 UEFI</b><span class="principle"><strong>원리</strong> UEFI는 부팅 장치를 고르기 전에 무엇을 초기화할까?</span><span class="practice"><strong>실무</strong> 메모리 교체 뒤 서버가 부팅 메뉴까지 가지 못한다. 운영체제 로그보다 먼저 확인할 진단 정보는 뭘까?</span></span></li>
-<li><span class="question-text"><b>부트로더와 커널</b><span class="principle"><strong>원리</strong> 부트로더는 커널에 제어권을 어떻게 넘길까?</span><span class="practice"><strong>실무</strong> 부팅 메뉴는 뜨는데 커널 파일을 찾지 못한다. 어느 단계까지 정상으로 볼 수 있을까?</span></span></li>
-<li><span class="question-text"><b>첫 프로세스와 서비스</b><span class="principle"><strong>원리</strong> Linux의 첫 사용자 프로세스는 서비스를 어떤 순서로 시작할까?</span><span class="practice"><strong>실무</strong> 재부팅 직후에만 WAS가 DB 연결에 실패한다. 두 서비스의 시작 시각과 실제 준비 시각을 어떻게 비교할까?</span></span></li>
+<li><span class="question-text"><b>리셋 벡터와 펌웨어(ROM/SPI 플래시)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> DRAM은 전원이 꺼지면 내용이 사라지므로 CPU가 켜지자마자 실행할 첫 명령은 비휘발성 플래시 칩에 있어야 합니다. 리셋 벡터와 하드웨어 고정 주소를 알아야 ‘아무 OS도 없는데 어떻게 디스크와 화면이 켜지는지’의 첫 고리가 이어집니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 컴퓨터가 전원 인가 직후 BIOS/UEFI 진입 전까지 디스크 없이도 동작하는 이유를 메모리 매핑된 플래시(SPI) 관점에서 설명하고, 벽돌(브릭)된 펌웨어 복구 개념을 이해할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 전원이 들어온 직후 CPU는 DRAM도 디스크 드라이버도 모르는데, 첫 번째 Instruction Fetch 주소(Reset Vector)는 어디에서 어떻게 정해질까?</span><span class="practice"><strong>실측</strong> 메인보드 펌웨어(UEFI) 업데이트 중 전원이 꺼지면 왜 재부팅 자체가 불가능해지는지, x86-64 리셋 벡터(0xFFFFFFF0)가 매핑되는 SPI 플래시 영역을 메모리 맵으로 정리해 보자.</span></span></li>
+<li><span class="question-text"><b>UEFI·POST·하드웨어 초기화와 보안 부팅</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> DRAM조차 메모리 컨트롤러 트레이닝을 끝내야 쓸 수 있습니다. UEFI가 POST와 메모리·PCIe 초기화를 마치고 서명된 부트로더만 실행(Secure Boot)하는 과정을 알아야 부팅 불능, 메모리 인식 오류, 루트킷 방어 체계를 다룰 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 새 RAM 장착 후 첫 부팅이 느린 이유(메모리 트레이닝), BIOS(16비트 실모드/MBR) vs UEFI(GPT/ESP), Secure Boot의 신뢰 사슬(Root of Trust)을 정확히 구분할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> UEFI가 OS를 올리기 전 POST 단계에서 DRAM이 아직 초기화되지 않았을 때 초기 C 코드는 임시 스택/메모리를 어디에 두고(Cache-as-RAM) 실행될까?</span><span class="practice"><strong>실측</strong> dmesg(또는 efibootmgr -v)로 현재 시스템의 UEFI 부트 엔트리, Secure Boot 활성화 상태, 커널에 넘겨진 물리 메모리 맵(E820/UEFI Memory Map)을 직접 확인하자.</span></span></li>
+<li><span class="question-text"><b>부트로더(GRUB)와 커널 이미지 적재</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> UEFI가 실행하는 것은 OS 본체가 아니라 부트로더(또는 EFI Stub)입니다. 부트로더가 커널(vmlinuz)과 초기 램디스크(initramfs)를 메모리에 올리고 커널 매개변수를 건네는 단계를 알아야 커널 패닉이나 듀얼 부팅·드라이버 누락 장애를 고칠 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 부팅 실패 시 GRUB 화면과 커널 명령줄(cmdline)을 수정해 복구 모드로 진입하고, 왜 디스크 드라이버가 필요할 시점에 initramfs가 임시 루트 역할을 하는지 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 커널이 자기 자신의 디스크 드라이버와 파일시스템을 마운트하기 전에 필요한 모듈들은 어디에 들어 있으며, initramfs는 어떤 순서로 실제 루트(pivot_root/switch_root)로 바통을 넘길까?</span><span class="practice"><strong>실측</strong> Linux에서 cat /proc/cmdline 과 /boot 디렉터리 구성을 살펴보고, lsinitramfs(또는 lsinitrd)로 initramfs 안에 포함된 커널 모듈과 초기 스크립트를 확인해 보자.</span></span></li>
+<li><span class="question-text"><b>커널 초기화·루트 파일시스템·PID 1(systemd)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 커널이 하드웨어와 가상 메모리·스케줄러 초기화를 끝내면 유저 공간의 첫 프로세스(PID 1)를 띄웁니다. 여기서부터 모든 서비스·데몬·로그인 셸이 포크 트리(process tree)로 태어납니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 부팅 지연 원인을 커널·initramfs·유저 공간 서비스 단계별로 측정(systemd-analyze)하고, 프로세스 재시작 시 고아 프로세스(orphan)와 좀비(zombie)가 PID 1과 어떻게 연결되는지 이해할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 커널이 PID 1을 실행한 뒤 만약 PID 1이 종료되면 커널 패닉이 발생하는 이유와, 모든 일반 프로세스가 부모가 사라졌을 때 PID 1(또는 subreaper)에 입양되는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> Linux에서 systemd-analyze blame(또는 dmesg 타임스탬프)과 pstree -p 1을 실행해 커널 부팅부터 주요 데몬 기동까지의 의존 순서와 소요 시간을 직접 추적하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
-<th class="week-cell" scope="row"><span>회차</span>16</th>
-<td class="theme-cell">소스 파일은 어떻게 실행 코드가 될까?</td>
+<th class="week-cell" scope="row"><span>회차</span>15</th>
+<td class="theme-cell">malloc과 GC는 메모리를 어떻게 쪼개 줄까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">컴파일과 목적 파일</span><input class="part-owner" id="w16p1" aria-label="16회 컴파일과 목적 파일 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">링커와 로더</span><input class="part-owner" id="w16p2" aria-label="16회 링커와 로더 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">명령어 집합과 ABI</span><input class="part-owner" id="w16p3" aria-label="16회 명령어 집합과 ABI 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">JVM과 JIT</span><input class="part-owner" id="w16p4" aria-label="16회 JVM과 JIT 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">프로세스 메모리 영역(Text·Data·Heap·Stack·mmap)</span><input class="part-owner" id="w15p1" aria-label="15회 프로세스 메모리 영역(Text·Data·Heap·Stack·mmap) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">동적 메모리 할당기(malloc/free·Free List·병합)</span><input class="part-owner" id="w15p2" aria-label="15회 동적 메모리 할당기(malloc/free·Free List·병합) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">내부·외부 단편화와 슬랩·아레나 할당기</span><input class="part-owner" id="w15p3" aria-label="15회 내부·외부 단편화와 슬랩·아레나 할당기 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">수동 메모리 관리 vs 가비지 컬렉션(도달 가능성·JIT)</span><input class="part-owner" id="w15p4" aria-label="15회 수동 메모리 관리 vs 가비지 컬렉션(도달 가능성·JIT) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>순수 Java로 만든 JAR 파일은 그대로 썼는데 네이티브 라이브러리는 ARM 서버용으로 다시 빌드했다. 왜 그럴까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>OS는 프로세스에 거대한 페이지(4KB 이상)를 빌려줄 뿐입니다. 그 안을 16바이트·64바이트 조각으로 쪼개 주고 거둬들이는 malloc/free 할당기와 가비지 컬렉션(GC)의 내부 구조를 비교합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>컴파일과 목적 파일</b><span class="principle"><strong>원리</strong> 컴파일러가 만든 목적 파일에는 무엇이 남아 있을까?</span><span class="practice"><strong>실무</strong> C 모듈 하나만 고쳤는데 빌드 결과가 그대로다. 소스와 목적 파일의 시각으로 무엇을 확인할 수 있을까?</span></span></li>
-<li><span class="question-text"><b>링커와 로더</b><span class="principle"><strong>원리</strong> 링커와 로더는 각각 언제 외부 코드의 위치를 찾을까?</span><span class="practice"><strong>실무</strong> 빌드는 성공했지만 서버에서 공유 라이브러리를 찾지 못한다. 어느 환경의 경로부터 확인할까?</span></span></li>
-<li><span class="question-text"><b>명령어 집합과 ABI</b><span class="principle"><strong>원리</strong> 명령어 집합과 함수 호출 규약은 각각 무엇을 정할까?</span><span class="practice"><strong>실무</strong> x86-64용 프로그램을 ARM64 서버로 옮길 때 실행 파일과 네이티브 라이브러리를 왜 함께 점검할까?</span></span></li>
-<li><span class="question-text"><b>JVM과 JIT</b><span class="principle"><strong>원리</strong> JVM은 바이트코드를 언제 기계어로 바꿀까?</span><span class="practice"><strong>실무</strong> 같은 Java 메서드를 반복 호출할수록 빨라진다. JIT 컴파일 시점과 응답 시간을 어떻게 대조할까?</span></span></li>
+<li><span class="question-text"><b>프로세스 메모리 영역(Text·Data·Heap·Stack·mmap)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 코드·상수·전역·힙·공유 라이브러리·스택이 한 가상 주소 공간 안에 각기 다른 권한(r/w/x)으로 배치됩니다. 이 지도를 머릿속에 둬야 메모리 맵 덤프, 누수 추적, 스택/힙 충돌, 보안 익스플로잇 원리가 한눈에 읽힙니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> /proc/&lt;pid&gt;/maps 또는 pmap을 열어 각 영역이 파일 매핑인지 익명 메모리(anon)인지, 읽기/쓰기/실행 권한이 무엇인지 즉시 해독할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> malloc(100)과 malloc(10 * 1024 * 1024)가 내부적으로 서로 다른 시스템콜(brk vs mmap)을 쓰는 이유와, free() 시 OS에 메모리가 즉시 반환되기 쉬운 쪽은 어느 쪽일까?</span><span class="practice"><strong>실측</strong> 지역 변수, 전역 변수, const 문자열, 작은 malloc, 큰 malloc(1MB), 함수 포인터 주소를 각각 출력하고 같은 프로세스의 /proc/self/maps 와 일일이 매칭해 보자.</span></span></li>
+<li><span class="question-text"><b>동적 메모리 할당기(malloc/free·Free List·병합)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> free(ptr)에 크기를 넘기지 않는데도 할당기는 정확히 몇 바이트를 돌려줘야 하는지 압니다. 블록 헤더(크기·사용 중 비트), 가용 리스트(free list), 인접 빈 블록 병합(coalescing)을 구현해 봐야 수동 메모리 관리가 완전히 투명해집니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 할당기에서 First-fit·Best-fit·Segregated Free List의 속도/공간 트레이드오프를 설명하고, 이중 해제(double free)와 Use-After-Free가 왜 할당기 메타데이터를 파괴하는지 진단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> free()가 호출될 때 인접한 앞·뒤 블록이 비어 있다면 즉시 병합(coalescing)해야 하는 이유는 무엇이며, 경계 태그(boundary tag/footer)는 어떤 탐색 비용을 O(1)로 줄여 줄까?</span><span class="practice"><strong>실측</strong> C로 고정 1MB 버퍼 위에서 동작하는 미니 malloc/free(헤더 + implicit free list + 분할 + 즉시 병합)를 직접 구현하고, 연속 할당·역순 해제·교차 해제 테스트로 단편화를 확인하자.</span></span></li>
+<li><span class="question-text"><b>내부·외부 단편화와 슬랩·아레나 할당기</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 프로세스 RSS(실제 메모리)가 계속 오르는데 살아 있는 객체 합계는 작다면 단편화나 할당기 캐싱을 의심해야 합니다. glibc malloc, jemalloc, tcmalloc, 커널 슬랩(SLAB/SLUB)이 크기별 버킷과 스레드별 아레나를 두는 이유를 알아야 합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ‘메모리 누수’와 ‘할당기 단편화·미반환’을 구분하고, 같은 크기 객체를 수백만 번 만들고 지우는 구간에 아레나/풀/슬랩 할당기를 적용해 속도와 RSS를 동시에 안정화할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 멀티스레드 환경에서 전역 힙 락 경합을 피하기 위해 스레드별 아레나(arena)를 늘리면, 반대로 어떤 메모리 비용(외부 단편화·RSS 팽창)이 커질까?</span><span class="practice"><strong>실측</strong> 크기가 들쑥날쑥한 소형 객체를 교차 할당·해제하는 벤치마크에서 시스템 malloc(glibc)과 tcmalloc/jemalloc(또는 고정 크기 풀)의 처리량·RSS 최고치를 비교 측정하자.</span></span></li>
+<li><span class="question-text"><b>수동 메모리 관리 vs 가비지 컬렉션(도달 가능성·JIT)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> C/Rust처럼 직접 해제·소유권으로 관리하는 방식과 JVM/V8/Go처럼 도달 가능성(reachability) 기반 GC로 관리하는 방식은 모두 ‘기계 메모리’ 위의 다른 추상화입니다. 각 비용이 어디(할당·참조 쓰기 배리어·Stop-The-World·메모리 오버헤드)로 옮겨가는지 알아야 런타임 성능을 정확히 비교할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> GC 언어에서 ‘힙은 일정한데 네이티브 RSS가 늘어나는 현상’과 참조 수명·쓰기 배리어·압축(compaction) 비용을 설명하고, C/Rust/JS/Java 런타임 간 메모리·JIT 트레이드오프를 객관적으로 판단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> GC가 메모리 단편화를 없애기 위해 살아 있는 객체를 한곳으로 복사(compaction)하면, 그 객체를 가리키던 모든 포인터·참조에는 어떤 작업이 반드시 따라와야 할까?</span><span class="practice"><strong>실측</strong> 같은 트리/그래프 생성·탐색 워크로드를 C(수동 해제 vs 풀)와 Java 또는 Node.js(--trace-gc)로 실행해 총 실행 시간, 피크 RSS, GC 일시정지(pause) 횟수와 시간을 비교하자.</span></span></li>
 </ul></div></td></tr>
 <tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>17</th>
-<td class="theme-cell"><span class="phase-label">06 · 운영체제</span>프로그램은 어떻게 프로세스가 될까?</td>
+<th class="week-cell" scope="row"><span>회차</span>16</th>
+<td class="theme-cell"><span class="phase-label">05 · 운영체제 커널과 동시성</span>프로그램은 운영체제와 어디서 만날까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">커널과 사용자 모드</span><input class="part-owner" id="w17p1" aria-label="17회 커널과 사용자 모드 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">시스템 호출과 파일 디스크립터</span><input class="part-owner" id="w17p2" aria-label="17회 시스템 호출과 파일 디스크립터 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">프로세스 생성과 실행</span><input class="part-owner" id="w17p3" aria-label="17회 프로세스 생성과 실행 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">종료 신호와 자원 정리</span><input class="part-owner" id="w17p4" aria-label="17회 종료 신호와 자원 정리 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">CPU 권한 링(유저 모드 vs 커널 모드)</span><input class="part-owner" id="w16p1" aria-label="16회 CPU 권한 링(유저 모드 vs 커널 모드) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">트랩·예외·시스템 호출(syscall) 비용</span><input class="part-owner" id="w16p2" aria-label="16회 트랩·예외·시스템 호출(syscall) 비용 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">파일 디스크립터(FD)와 추상화 테이블</span><input class="part-owner" id="w16p3" aria-label="16회 파일 디스크립터(FD)와 추상화 테이블 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">시그널(SIGINT·SIGTERM·SIGSEGV)과 예외 처리</span><input class="part-owner" id="w16p4" aria-label="16회 시그널(SIGINT·SIGTERM·SIGSEGV)과 예외 처리 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>같은 서버 프로그램을 두 번 띄웠다. 파일은 하나인데 PID는 왜 두 개일까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>일반 프로그램은 디스크·메모리 페이지 테이블·인터럽트를 직접 만지지 못합니다. CPU의 하드웨어 권한 분리(Ring 3 vs Ring 0)와 시스템콜·파일 디스크립터·시그널이라는 유일한 문턱을 통과하는 과정을 해부합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>커널과 사용자 모드</b><span class="principle"><strong>원리</strong> 운영체제는 앱이 실행할 수 있는 명령을 어떻게 제한할까?</span><span class="practice"><strong>실무</strong> 브라우저나 JVM이 파일을 읽을 때 왜 운영체제에 요청해야 할까?</span></span></li>
-<li><span class="question-text"><b>시스템 호출과 파일 디스크립터</b><span class="principle"><strong>원리</strong> 커널이 반환한 파일 번호는 어느 범위에서 유효할까?</span><span class="practice"><strong>실무</strong> 서버가 파일을 닫지 않으면 왜 새 네트워크 연결까지 받지 못할 수 있을까?</span></span></li>
-<li><span class="question-text"><b>프로세스 생성과 실행</b><span class="principle"><strong>원리</strong> Linux의 fork와 exec는 각각 무엇을 복제하고 무엇을 교체할까?</span><span class="practice"><strong>실무</strong> 배포 스크립트가 Java를 실행할 때 셸과 JVM의 PID 관계는 exec 사용 여부에 따라 어떻게 달라질까?</span></span></li>
-<li><span class="question-text"><b>종료 신호와 자원 정리</b><span class="principle"><strong>원리</strong> 프로세스가 정상 종료하거나 강제로 종료될 때 누가 어떤 자원을 정리할까?</span><span class="practice"><strong>실무</strong> 배포 중 SIGTERM을 받은 WAS가 진행 중인 요청을 마치려면 종료 전에 어떤 순서로 작업을 정리해야 할까?</span></span></li>
+<li><span class="question-text"><b>CPU 권한 링(유저 모드 vs 커널 모드)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 한 프로그램의 버그나 악성 코드가 전체 기계를 멈추거나 다른 프로세스 메모리를 훔치지 못하는 이유는 OS 소프트웨어만이 아니라 CPU 하드웨어가 특권 명령(hlt, lgdt, mov cr3 등)을 차단하기 때문입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 일반 프로세스에서 장치 직접 제어·페이지 테이블 수정이 불가능한 이유를 하드웨어 권한 비트(CPL/EL0 vs EL1)로 설명하고, 유저 공간 vs 커널 공간 설계 경계를 정확히 그릴 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 유저 모드(Ring 3/EL0) 프로그램이 특권 명령을 직접 실행하거나 커널 가상 주소에 접근하려 하면 CPU 내부에서는 어떤 하드웨어 이벤트(예외/트랩)가 즉시 발생할까?</span><span class="practice"><strong>실측</strong> x86-64/ARM64 특권 명령(예: cli, hlt) 목록을 조사하고, 일반 유저 프로그램 안에서 해당 동작을 시도했을 때 발생하는 시그널(SIGSEGV/SIGILL)과 커널 개입 경로를 gdb로 추적하자.</span></span></li>
+<li><span class="question-text"><b>트랩·예외·시스템 호출(syscall) 비용</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> read, write, getpid, clock_gettime 같은 시스템콜은 일반 함수 호출과 다릅니다. 모드 전환, 레지스터 저장, 커널 스택 교체, TLB/캐시 오염(KPTI/Meltdown 완화 포함) 때문에 훨씬 비싸므로, 불필요한 syscall 남발은 큰 병목이 됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> strace로 프로그램이 실제로 호출한 모든 syscall과 소요 시간을 잡아내고, vDSO(커널 진입 없이 시간 조회 등)와 버퍼링으로 syscall 횟수를 획기적으로 줄일 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 시스템콜(syscall) 명령이 일반 call 명령보다 수십~수백 배 느린 이유는 어떤 CPU 상태 저장·권한 전환·보안 완화(페이지 테이블 전환 등) 단계 때문일까?</span><span class="practice"><strong>실측</strong> 빈 함수 호출, getpid()(또는 syscall(SYS_getpid)), clock_gettime()(vDSO)을 각각 100만 번 반복 실행해 1회당 나노초(ns)를 측정하고 strace -c로 실제 커널 진입 여부를 비교하자.</span></span></li>
+<li><span class="question-text"><b>파일 디스크립터(FD)와 추상화 테이블</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 리눅스/유닉스에서 파일·터미널·파이프·소켓·epoll 인스턴스는 전부 프로세스별 정수(FD) 하나로 추상화됩니다. 프로세스 FD 테이블 → 시스템 Open File Description(오프셋·플래그) → inode 3단계 구조를 모르면 dup2·fork 오프셋 공유·FD 누수 장애를 못 풉니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 리다이렉션(2&gt;&amp;1), 파이프, ‘Too many open files’(EMFILE) 장애의 정확한 구조를 설명하고, lsof·/proc/&lt;pid&gt;/fd로 누수된 파일·소켓을 즉각 특정할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 같은 파일을 두 번 open()한 경우와 fork()·dup()로 FD를 복제한 경우, 한쪽에서 read()로 오프셋을 옮길 때 다른 쪽의 읽기 위치는 각각 어떻게 달라질까?</span><span class="practice"><strong>실측</strong> C에서 dup()와 별도 open() 두 경우로 read() 오프셋 변화를 실험하고, ulimit -n을 낮춘 뒤 FD를 닫지 않는 루프가 정확히 몇 번째에서 EMFILE을 내는지 /proc/&lt;pid&gt;/fd 와 함께 확인하자.</span></span></li>
+<li><span class="question-text"><b>시그널(SIGINT·SIGTERM·SIGSEGV)과 예외 처리</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> Ctrl+C, 프로세스 종료(SIGTERM vs SIGKILL), 잘못된 메모리 접근(SIGSEGV), 파이프 단절(SIGPIPE)은 모두 커널이 프로세스 실행 흐름을 비동기로 끼어들어 전달하는 시그널입니다. 안전한 핸들러(async-signal-safe) 규칙을 모르면 종료 시 데드락·데이터 손상이 발생합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 우아한 종료(graceful shutdown)와 시그널 마스킹을 버그 없이 구현하고, 왜 시그널 핸들러 안에서 printf나 malloc을 호출하면 안 되는지(재진입·힙 락 데드락) 정확히 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 커널은 SIGTERM이나 SIGSEGV 같은 시그널을 정확히 어느 시점(유저 모드로 복귀하기 직전 등)에 프로세스에 전달하며, SIGKILL과 SIGSTOP을 핸들러로 가로챌 수 없는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> SIGTERM을 잡아 플래그만 세우는(sig_atomic_t) 안전한 종료 루프와 signalfd 방식을 비교 구현하고, SIGSEGV 발생 시 시그널 핸들러(siginfo_t-&gt;si_addr)로 오류 주소를 출력해 보자.</span></span></li>
+</ul></div></td></tr>
+<tr>
+<th class="week-cell" scope="row"><span>회차</span>17</th>
+<td class="theme-cell">주소가 같아도 왜 프로세스마다 데이터가 다를까?</td>
+<td class="parts-cell"><ol class="parts">
+<li><span class="part-topic">가상 주소 공간과 프로세스 격리</span><input class="part-owner" id="w17p1" aria-label="17회 가상 주소 공간과 프로세스 격리 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">페이징과 다단계 페이지 테이블</span><input class="part-owner" id="w17p2" aria-label="17회 페이징과 다단계 페이지 테이블 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">MMU와 TLB 캐시·TLB 샷다운</span><input class="part-owner" id="w17p3" aria-label="17회 MMU와 TLB 캐시·TLB 샷다운 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">요구 페이징·페이지 폴트와 스왑·스래싱</span><input class="part-owner" id="w17p4" aria-label="17회 요구 페이징·페이지 폴트와 스왑·스래싱 발표자" placeholder="발표자" maxlength="16"></li>
+</ol></td>
+<td class="question-cell">
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>두 프로그램이 모두 0x401000 주소를 쓰고 있어도 서로를 덮어쓰지 않습니다. CPU의 MMU와 OS의 다단계 페이지 테이블, TLB, 페이지 폴트가 만들어 내는 ‘가상 메모리 환상’을 낱낱이 파헤칩니다.</p></div>
+<div class="question-panel"><ul class="question-list">
+<li><span class="question-text"><b>가상 주소 공간과 프로세스 격리</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 모든 프로세스는 혼자서 48비트(256TB) 연속 메모리를 통째로 가진 것처럼 착각합니다. 이 추상화 덕분에 메모리 단편화가 숨겨지고 프로세스 간 침범이 차단되며, 같은 물리 메모리 위에 공유 라이브러리나 공유 메모리를 안전하게 매핑할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 가상 메모리 크기(VSZ)와 실제 물리 상주 메모리(RSS)의 차이를 혼동하지 않고, 64비트 주소 공간의 커널 영역·유저 영역 분할을 정확히 읽을 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 물리 RAM이 16GB뿐인 장비에서 100개 프로세스가 각각 수십 GB의 가상 주소 공간을 예약(mmap)해도 즉시 메모리 부족이 나지 않는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 1GB를 malloc()만 한 상태와 실제로 4KB 간격으로 1바이트씩 기록(touch)한 상태의 VSZ·RSS를 ps/proc/self/status(VmSize vs VmRSS)로 비교 측정하자.</span></span></li>
+<li><span class="question-text"><b>페이징과 다단계 페이지 테이블</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 48비트 주소 공간 전체를 단일 1단계 테이블로 만들면 프로세스 하나당 512GB의 페이지 테이블이 필요해집니다. 그래서 현대 CPU(x86-64/ARM64)는 4~5단계 트리형 페이지 테이블로 실제 쓰는 구간만 할당합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 가상 주소 0x7ffd12345678을 PML4/PDPT/PD/PT/Offset 비트로 직접 분해하고, 페이지 테이블 엔트리(PTE)의 Present·Read/Write·User·NX·Dirty·Accessed 비트가 OS 기능(보호·스왑·COW)을 어떻게 가능하게 하는지 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 4KiB 페이지(12비트 오프셋)와 512개 엔트리(9비트 인덱스)로 4단계 페이지 테이블을 구성할 때, 10MB만 쓰는 프로세스가 소비하는 페이지 테이블 메모리는 단일 배열 대비 얼마나 줄어들까?</span><span class="practice"><strong>실측</strong> 임의의 48비트 가상 주소 3개를 9-9-9-9-12비트로 분해하는 스크립트를 작성하고, 2MB 대용량 페이지(HugePage)를 쓰면 페이지 테이블 단계와 엔트리 수가 어떻게 줄어드는지 계산하자.</span></span></li>
+<li><span class="question-text"><b>MMU와 TLB 캐시·TLB 샷다운</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 메모리 한 번 읽을 때마다 4단계 페이지 테이블을 DRAM에서 뒤지면 1번 접근이 5번으로 불어납니다. MMU 옆의 TLB(주소 변환 캐시)가 이 지옥을 막지만, 작업 세트가 TLB 도달 범위(TLB reach)를 넘거나 멀티코어에서 매핑을 지울 때(TLB shootdown) 급격한 지연이 발생합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> perf로 dTLB-load-misses를 잡아내고, HugePage(2MB/1GB) 적용이 적합한 워크로드(DB 버퍼풀·JVM 힙·ML)와 부작용을 근거 기반으로 판단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 4KB 페이지 64개만 담는 L1 dTLB의 커버 범위(256KB)와 2MB HugePage 32개를 담는 dTLB의 커버 범위(64MB) 차이는, 큰 해시 테이블이나 배열 무작위 탐색 시 몇 배의 페이지 워크를 줄여 줄까?</span><span class="practice"><strong>실측</strong> 256MB 배열을 4KB(페이지 크기) 간격으로 무작위/순차 방문하는 코드에서 일반 4KB 페이지와 HugePage(madvise MADV_HUGEPAGE 또는 hugetlb)의 dTLB-load-misses와 실행 시간을 비교하자.</span></span></li>
+<li><span class="question-text"><b>요구 페이징·페이지 폴트와 스왑·스래싱</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> malloc() 직후에는 아직 물리 페이지가 없습니다. 첫 쓰기 순간 페이지 폴트(minor fault)가 터지며 OS가 0으로 채운 페이지를 연결하고, 디스크/스왑에서 읽어 와야 하면 major fault가 발생해 수 ms가 사라집니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> minor fault와 major fault를 구분해 서비스 시작 지연·지연 스파이크를 진단하고, OOM 전에 시스템 전체가 스왑만 오가며 멈추는 스래싱(thrashing) 징후를 포착할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 메모리를 처음 건드릴 때 나는 minor page fault와 디스크 파일/스왑에서 읽어 오는 major page fault는 커널 처리 비용과 CPU 대기 여부에서 얼마나 큰 차이가 날까?</span><span class="practice"><strong>실측</strong> /usr/bin/time -v(또는 perf stat -e minor-faults,major-faults)로 대용량 배열 첫 터치(prefault) 전후와, 메모리 매핑(mmap) 파일의 캐시 비우기 전후 폴트 수를 실측하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>18</th>
-<td class="theme-cell">주소가 같아도 왜 데이터가 다를까?</td>
+<td class="theme-cell">코어 4개로 프로그램 100개를 어떻게 동시에 돌릴까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">주소 공간과 프로세스 간 통신</span><input class="part-owner" id="w18p1" aria-label="18회 주소 공간과 프로세스 간 통신 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">페이지와 주소 변환</span><input class="part-owner" id="w18p2" aria-label="18회 페이지와 주소 변환 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">페이지 테이블과 TLB</span><input class="part-owner" id="w18p3" aria-label="18회 페이지 테이블과 TLB 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">페이지 폴트</span><input class="part-owner" id="w18p4" aria-label="18회 페이지 폴트 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">프로세스 상태 전이와 PCB</span><input class="part-owner" id="w18p1" aria-label="18회 프로세스 상태 전이와 PCB 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">fork·Copy-on-Write(COW)·exec</span><input class="part-owner" id="w18p2" aria-label="18회 fork·Copy-on-Write(COW)·exec 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">선점형 스케줄링(CFS/EEVDF)과 타임 슬라이스</span><input class="part-owner" id="w18p3" aria-label="18회 선점형 스케줄링(CFS/EEVDF)과 타임 슬라이스 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">문맥 교환(Context Switch)과 캐시 오염 비용</span><input class="part-owner" id="w18p4" aria-label="18회 문맥 교환(Context Switch)과 캐시 오염 비용 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>두 프로세스가 같은 가상 주소를 출력했다. 서로의 메모리를 덮어쓸까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>실행 중인 프로세스가 물리 코어보다 훨씬 많아도 모두 동시에 도는 것처럼 보입니다. PCB·COW·선점형 스케줄러·문맥 교환이 시간과 캐시를 쪼개 쓰는 정교한 비용 구조를 봅니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>주소 공간과 프로세스 간 통신</b><span class="principle"><strong>원리</strong> 프로세스마다 주소 공간이 따로 있는 이유는 뭘까?</span><span class="practice"><strong>실무</strong> 두 JVM이 static 변수를 공유하지 못하는 이유는 뭘까? 두 프로세스가 값을 주고받으려면 어떤 통신 수단이 필요할까?</span></span></li>
-<li><span class="question-text"><b>페이지와 주소 변환</b><span class="principle"><strong>원리</strong> 가상 주소는 페이지 번호와 페이지 안의 위치로 어떻게 나뉠까?</span><span class="practice"><strong>실무</strong> 디버거에 표시된 주소가 0x1234이고 페이지 크기가 4KiB라면 같은 페이지의 시작 주소는 얼마일까?</span></span></li>
-<li><span class="question-text"><b>페이지 테이블과 TLB</b><span class="principle"><strong>원리</strong> 페이지 테이블과 TLB는 각각 어떤 정보를 담을까?</span><span class="practice"><strong>실무</strong> 큰 배열을 페이지마다 한 번씩 건너뛰며 읽을 때 주소 변환 비용이 커지는지 어떤 지표로 확인할까?</span></span></li>
-<li><span class="question-text"><b>페이지 폴트</b><span class="principle"><strong>원리</strong> 페이지 폴트가 나도 프로그램이 계속 실행될 수 있는 이유는 뭘까?</span><span class="practice"><strong>실무</strong> 서버 시작 직후 페이지 폴트가 늘었다. 디스크 읽기가 필요했는지 어떤 통계로 구분할까?</span></span></li>
+<li><span class="question-text"><b>프로세스 상태 전이와 PCB</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 실행(Running), 준비(Runnable), 수면/대기(Sleeping/Blocked), 좀비(Zombie)는 커널이 CPU를 누구에게 줄지 결정하는 공식 상태입니다. 이 상태를 모르면 CPU 사용률 0%인데 부하(Load Average)가 50으로 치솟는 ‘D 상태(Uninterruptible Sleep)’ 장애를 해석하지 못합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ps/top에서 R, S, D, T, Z 상태 코드를 보고 현재 프로세스가 CPU 대기 중인지, I/O 대기 중인지, 회수되지 않은 좀비인지 단번에 판별할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 리눅스 Load Average에 실행 가능한(R) 프로세스뿐 아니라 D 상태(디스크 등 비인터럽트 I/O 대기) 프로세스까지 포함되는 이유는 무엇이며, 좀비 프로세스가 wait() 전까지 PCB 슬롯을 쥐고 있는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 자식 프로세스를 생성한 뒤 부모가 wait()하지 않고 sleep하는 코드를 돌려 ps에서 Z(zombie) 상태와 exit code 보존을 확인하고, wait() 호출 직후 사라지는 과정을 관찰하자.</span></span></li>
+<li><span class="question-text"><b>fork·Copy-on-Write(COW)·exec</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 유닉스는 거대한 프로세스를 통째로 복사하는 대신 페이지 테이블만 복사하고 쓰기 전용 비트를 꺼 둔 뒤, 실제로 한쪽이 값을 고치는 순간(페이지 폴트)에만 그 4KB 페이지를 복제(COW)합니다. Redis BGSAVE나 대규모 워커 fork 시 메모리 스파이크가 바로 여기서 나옵니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> fork()+exec() 모델이 왜 가벼우면서도 대량 쓰기 중에는 RSS를 2배까지 폭증시킬 수 있는지 설명하고, posix_spawn/vfork와 커널 overcommit 설정이 필요한 상황을 판단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 수십 GB 메모리를 쓰는 프로세스가 fork()를 호출한 직후 물리 메모리 사용량은 거의 늘지 않다가, 부모가 배열에 1바이트씩만 쓰기 시작하면 갑자기 급증하는 원리는 뭘까?</span><span class="practice"><strong>실측</strong> 256MB를 채운 뒤 fork()하고, (1) 읽기만 할 때 (2) 자식이 전체를 덮어쓸 때의 minor fault 수와 smaps(Private_Dirty vs Shared_Clean) 변화를 직접 측정하자.</span></span></li>
+<li><span class="question-text"><b>선점형 스케줄링(CFS/EEVDF)과 타임 슬라이스</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 대화형 프로그램이 멈칫거리지 않고 배치 작업이 CPU를 독점하지 못하는 이유는 타이머 인터럽트와 선점형 스케줄러 덕분입니다. 리눅스 CFS(가상 실행 시간 vruntime)에서 EEVDF로 진화한 공정성·지연 시간 균형 원리를 이해해야 우선순위·nice·RT 스케줄링을 다룰 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> CPU 바운드 작업과 I/O 바운드 작업이 섞일 때 타임 슬라이스(수 ms)가 응답성과 처리량에 주는 영향을 설명하고, taskset/nice로 핵심 작업의 지터를 줄일 수 있습니다.</span></span><span class="principle"><strong>원리</strong> I/O 대기가 긴 프로세스가 깨어날 때 CPU를 오래 쓴 프로세스보다 먼저 실행 기회를 얻는 이유와, 타임 슬라이스를 0.1ms로 너무 짧게 줄였을 때 생기는 손실은 무엇일까?</span><span class="practice"><strong>실측</strong> taskset -c 0으로 단일 코어에 CPU 바운드 프로세스 2개를 올린 뒤 nice 0 vs nice 19 설정에 따라 각 프로세스의 CPU 점유율 비율이 어떻게 갈리는지 측정하자.</span></span></li>
+<li><span class="question-text"><b>문맥 교환(Context Switch)과 캐시 오염 비용</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 스레드/프로세스를 전환하는 비용은 레지스터 저장·복원(직접 비용, 약 1~2µs)보다 직후에 L1/L2 캐시·분기 예측기·TLB가 차갑게 식어 버리는 간접 비용이 훨씬 큽니다. 이 비용을 알면 ‘스레드를 늘렸더니 처리량이 오히려 떨어지는’ 순간을 예측할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> vmstat/pidstat/perf의 voluntary(자발적 대기) vs nonvoluntary(선점) context switch를 구분해 락/I/O 경합인지 CPU 과포화인지 정확히 판별할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 같은 프로세스 안의 스레드 전환이 서로 다른 프로세스 전환보다 더 저렴한 이유는 어떤 하드웨어 상태(주소 공간 CR3/TLB)를 유지할 수 있기 때문일까?</span><span class="practice"><strong>실측</strong> 파이프로 1바이트를 두 프로세스가 주고받는 핑퐁 벤치마크(단일 코어 고정 vs 서로 다른 코어)로 문맥 교환 1회당 마이크로초(µs)와 perf context-switches·cache-misses를 실측하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>19</th>
-<td class="theme-cell">CPU는 다음에 실행할 작업을 어떻게 고를까?</td>
+<td class="theme-cell">동시에 더하면 왜 값이 사라질까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">프로세스와 스레드</span><input class="part-owner" id="w19p1" aria-label="19회 프로세스와 스레드 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">실행·준비·대기</span><input class="part-owner" id="w19p2" aria-label="19회 실행·준비·대기 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">선점과 스케줄링</span><input class="part-owner" id="w19p3" aria-label="19회 선점과 스케줄링 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">문맥 교환과 처리량</span><input class="part-owner" id="w19p4" aria-label="19회 문맥 교환과 처리량 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">스레드 구조(공유 힙 vs 독립 스택·레지스터)</span><input class="part-owner" id="w19p1" aria-label="19회 스레드 구조(공유 힙 vs 독립 스택·레지스터) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">경쟁 상태(Race Condition)와 임계 구역</span><input class="part-owner" id="w19p2" aria-label="19회 경쟁 상태(Race Condition)와 임계 구역 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">하드웨어 원자적 연산(CAS·LL/SC·LOCK)</span><input class="part-owner" id="w19p3" aria-label="19회 하드웨어 원자적 연산(CAS·LL/SC·LOCK) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">스핀락·뮤텍스(futex)·조건 변수</span><input class="part-owner" id="w19p4" aria-label="19회 스핀락·뮤텍스(futex)·조건 변수 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>브라우저와 WAS에 계산 작업이 몰렸다. 스레드를 더 만들면 기다리는 시간이 줄어들까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>스레드는 주소 공간을 공유하는 가벼운 실행 흐름이지만, 그 ‘공유’ 때문에 counter++ 한 줄조차 깨집니다. 하드웨어 원자적 명령(CAS/LOCK)에서 커널 동기화(futex·뮤텍스·조건 변수)까지 층층이 쌓아 올립니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>프로세스와 스레드</b><span class="principle"><strong>원리</strong> 스레드는 같은 프로세스 안에서 무엇을 공유하고 무엇을 따로 쓸까?</span><span class="practice"><strong>실무</strong> 싱글톤의 필드에 요청자 이름을 저장하면 다른 사용자의 이름이 섞일 수 있는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>실행·준비·대기</b><span class="principle"><strong>원리</strong> 실행할 차례를 기다리는 상태와 입출력 완료를 기다리는 상태는 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 무한 반복문과 Thread.sleep(1000)을 넣은 반복문은 CPU를 언제 양보할까?</span></span></li>
-<li><span class="question-text"><b>선점과 스케줄링</b><span class="principle"><strong>원리</strong> 운영체제가 한 코어에서 스레드를 번갈아 실행하는 동시성과 여러 코어에서 동시에 실행하는 병렬성은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> CPU를 오래 쓰는 배치와 짧은 API 요청이 한 코어를 나눠 쓴다. 운영체제가 배치 실행을 중간에 멈추지 않으면 요청은 얼마나 기다릴까?</span></span></li>
-<li><span class="question-text"><b>문맥 교환과 처리량</b><span class="principle"><strong>원리</strong> 스레드를 바꿀 때 운영체제는 어떤 실행 정보를 보관할까?</span><span class="practice"><strong>실무</strong> 코어 수는 그대로인데 스레드를 늘리자 처리량이 떨어졌다. 문맥 교환 횟수와 CPU 사용 시간을 어떻게 대조할까?</span></span></li>
+<li><span class="question-text"><b>스레드 구조(공유 힙 vs 독립 스택·레지스터)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 같은 프로세스 안의 스레드는 코드·전역·힙·FD 테이블을 공유하고 스택·레지스터·PC·TLS(스레드 로컬 저장소)만 각자 씁니다. 이 경계가 머릿속에 있어야 ‘어느 변수가 스레드 안전하지 않은지’와 스레드 1개당 최소 가상/물리 스택 비용을 정확히 계산할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 스레드 생성(clone 시스템콜) 비용을 프로세스 생성과 비교하고, 스레드 수천 개를 띄울 때 왜 메모리(스택 예약)와 스케줄링이 한계에 닿는지 수치로 산정할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 전역 변수나 힙 객체는 공유되는데 함수 안의 지역 변수가 기본적으로 다른 스레드와 겹치지 않는 이유와, static/TLS(thread_local) 변수가 놓이는 위치의 차이는 뭘까?</span><span class="practice"><strong>실측</strong> pthread 2개를 띄워 각 스레드에서 지역 변수·힙 할당·전역 변수·thread_local 변수의 주소를 출력하고, strace -f로 clone() 플래그(CLONE_VM, CLONE_FILES 등)를 직접 확인하자.</span></span></li>
+<li><span class="question-text"><b>경쟁 상태(Race Condition)와 임계 구역</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 고수준 코드 한 줄(count++)은 CPU 안에서 Load → Add → Store 세 명령으로 쪼개집니다. 두 스레드가 이 세 명령 사이에 끼어들면 갱신 손실(lost update)이 일어나며, 테스트에서는 멀쩡하다가 운영 부하에서만 데이터가 어긋납니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 임계 구역(critical section)을 최소 범위로 식별하고, ThreadSanitizer(TSan) 같은 동적 탐지 도구로 눈으로 놓치기 쉬운 데이터 레이스를 재현·검증할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> count++을 두 스레드가 100만 번씩 돌릴 때 최종값이 200만보다 작아지는 최악의 인터리빙은 무엇이며, 이론상 가능한 최소 최종값(2? 1?)은 얼마일까?</span><span class="practice"><strong>실측</strong> 락 없는 counter++ 2스레드 레이스를 C/C++로 돌려 매번 다른 결과를 확인하고, -fsanitize=thread(TSan)로 정확한 레이스 라인을 잡아낸 뒤 objdump로 load/add/store 3명령을 확인하자.</span></span></li>
+<li><span class="question-text"><b>하드웨어 원자적 연산(CAS·LL/SC·LOCK)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 소프트웨어만으로 완전한 상호 배제를 빠르게 만들기 어렵기 때문에 CPU가 직접 Read-Modify-Write를 한 덩어리로 묶어 줍니다. x86의 LOCK CMPXCHG/XADD와 ARM의 LL/SC(및 LSE atomic)를 알아야 모든 락과 락프리(lock-free) 자료구조의 밑바닥이 보입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> CAS 루프로 락 없는 카운터·스택을 이해하고, 경합이 낮을 때는 빠르지만 경합이 높을 때는 캐시 라인 바운싱으로 폭락하는 원자적 연산의 비용 구조를 수치로 판단할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> x86-64의 LOCK 접두사 명령과 ARM의 LDREX/STREX(또는 LSE)는 멀티코어에서 두 코어가 같은 주소를 동시에 수정하지 못하게 하드웨어적으로 어떻게 보장할까?</span><span class="practice"><strong>실측</strong> atomic fetch_add와 CAS 재시도 루프를 스레드 1, 2, 4, 8개에서 벤치마크하고, objdump로 lock xadd / lock cmpxchg(또는 ARM ldaxr/stlxr) 명령과 경합 시 처리량 저하를 측정하자.</span></span></li>
+<li><span class="question-text"><b>스핀락·뮤텍스(futex)·조건 변수</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 임계 구역을 기다릴 때 CPU를 태우며 도는 스핀락과, 커널 수면 큐로 들어가는 뮤텍스는 전혀 다른 상황에 맞습니다. 리눅스 futex가 경합 없을 땐 유저 공간 원자 연산으로 끝나고 경합할 때만 커널로 들어가는 하이브리드 설계를 이해해야 동기화 성능을 제대로 다룰 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 임계 구역 길이·코어 수에 따라 스핀락 vs 뮤텍스 vs 조건 변수(busy-wait 제거)를 올바르게 고르고, spurious wakeup(가짜 기상)을 막기 위해 항상 while 루프로 조건을 재검사하는 패턴을 체화할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 리눅스 뮤텍스가 내부적으로 futex를 쓸 때 경합 없는(uncontended) lock/unlock에서는 왜 시스템콜이 단 한 번도 발생하지 않을까?</span><span class="practice"><strong>실측</strong> 짧은 임계 구역과 긴 임계 구역에서 spinlock vs pthread_mutex 성능을 비교하고, strace -c로 경합이 없을 때 vs 심할 때 futex() 시스템콜 호출 횟수가 얼마나 폭발하는지 확인하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>20</th>
-<td class="theme-cell">동시에 더하면 왜 값이 사라질까?</td>
+<td class="theme-cell">동시성 버그는 왜 재현조차 어려울까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">경쟁 상태</span><input class="part-owner" id="w20p1" aria-label="20회 경쟁 상태 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">가시성과 순서</span><input class="part-owner" id="w20p2" aria-label="20회 가시성과 순서 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">원자성과 상호 배제</span><input class="part-owner" id="w20p3" aria-label="20회 원자성과 상호 배제 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">잠금과 교착 상태</span><input class="part-owner" id="w20p4" aria-label="20회 잠금과 교착 상태 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">컴파일러·CPU 명령어 재배치와 메모리 배리어</span><input class="part-owner" id="w20p1" aria-label="20회 컴파일러·CPU 명령어 재배치와 메모리 배리어 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">Acquire-Release 의미론과 가시성</span><input class="part-owner" id="w20p2" aria-label="20회 Acquire-Release 의미론과 가시성 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">교착 상태(Deadlock) 4조건과 예방·탐지</span><input class="part-owner" id="w20p3" aria-label="20회 교착 상태(Deadlock) 4조건과 예방·탐지 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">기아·우선순위 역전과 락 경합 줄이기</span><input class="part-owner" id="w20p4" aria-label="20회 기아·우선순위 역전과 락 경합 줄이기 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>두 요청이 조회수를 한 번씩 올렸는데 100에서 101이 됐다. 어떤 순서로 실행됐을까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>락을 피하거나 최적화하려다 만나게 되는 가장 악명 높은 영역입니다. 컴파일러·CPU 재배치, 메모리 배리어, 교착 상태 4조건, 우선순위 역전을 정복해 멀티코어 버그를 논리적으로 봉쇄합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>경쟁 상태</b><span class="principle"><strong>원리</strong> 읽기와 쓰기 사이에 다른 작업이 끼어들면 어떤 값이 사라질까?</span><span class="practice"><strong>실무</strong> 두 요청이 조회수 100을 각각 읽었다. 둘 다 성공했는데 최종 값이 101이 되는 실행 순서는 뭘까?</span></span></li>
-<li><span class="question-text"><b>가시성과 순서</b><span class="principle"><strong>원리</strong> 한 스레드가 쓴 값을 다른 스레드가 언제 볼 수 있을까?</span><span class="practice"><strong>실무</strong> Java에서 결과를 저장한 뒤 volatile 완료 플래그를 켰다. 두 쓰기의 순서를 바꾸면 어떤 문제가 생길까?</span></span></li>
-<li><span class="question-text"><b>원자성과 상호 배제</b><span class="principle"><strong>원리</strong> 한 번에 끝나는 연산과 잠금으로 보호한 구간은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 조회수 증가에 volatile int 대신 AtomicInteger를 쓰면 어떤 갱신 오류를 막을 수 있을까?</span></span></li>
-<li><span class="question-text"><b>잠금과 교착 상태</b><span class="principle"><strong>원리</strong> 두 작업이 서로의 잠금을 기다리는 조건은 뭘까?</span><span class="practice"><strong>실무</strong> 두 계좌 사이에서 반대 방향으로 동시에 이체할 때 계좌 번호순으로 잠그면 왜 교착 상태를 피할 수 있을까?</span></span></li>
+<li><span class="question-text"><b>컴파일러·CPU 명령어 재배치와 메모리 배리어</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 컴파일러와 비순차(OoO) CPU는 단일 스레드 결과가 같기만 하면 읽기·쓰기 순서를 자유롭게 바꿉니다. 이 때문에 플래그 변수(ready = 1)가 데이터(data = 42)보다 먼저 보이며 ‘이론상 절대 일어날 수 없는’ 간헐적 크래시가 발생합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 컴파일러 배리어와 하드웨어 메모리 펜스(mfence/dmb)의 차이를 구분하고, 왜 ‘volatile’(C/C++)이 멀티스레드 동기화 도구가 아닌지(Java volatile과의 차이 포함) 정확히 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> C/C++의 volatile은 컴파일러 최적화만 막고 CPU 재배치나 원자성은 보장하지 않는데, 왜 하드웨어 MMIO 레지스터 접근에는 꼭 필요하고 스레드 간 통신에는 부족할까?</span><span class="practice"><strong>실측</strong> 두 스레드가 (x=1; r1=y;)와 (y=1; r2=x;)를 수백만 번 반복하는 리트머스 테스트를 x86-64/ARM에서 실행해 (r1==0 &amp;&amp; r2==0) 결과가 실제로 나타나는지 관찰하고, memory fence 삽입 후 사라지는지 검증하자.</span></span></li>
+<li><span class="question-text"><b>Acquire-Release 의미론과 가시성</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 가장 강한 SeqCst(순차 일관성) 펜스는 안전하지만 비용이 큽니다. 현대 메모리 모델(C++11/Rust/Java)의 핵심 계약인 Release 쓰기와 Acquire 읽기 쌍(happens-before)을 알면 안전성을 지키면서 불필요한 배리어 비용을 덜어낼 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 생산자-소비자 핸드오프에서 relaxed, acquire/release, seq_cst 중 필요한 최소 순서 보장을 근거 있게 고르고, 가시성 버그를 추측이 아닌 happens-before 관계로 증명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 생산자가 데이터를 쓴 뒤 Release로 flag=1을 쓰고 소비자가 Acquire로 flag==1을 확인했을 때, 그 이전의 모든 데이터 쓰기가 반드시 보이도록 보장되는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> C/C++(또는 Rust)로 relaxed vs release/acquire vs seq_cst 버전의 링 버퍼 메시지 전달을 컴파일해 ARM64(Godbolt)와 x86-64에서 생성되는 배리어 명령(dmb/ldar/stlr vs mfence) 차이를 비교하자.</span></span></li>
+<li><span class="question-text"><b>교착 상태(Deadlock) 4조건과 예방·탐지</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 두 스레드가 서로가 쥔 락을 영원히 기다리면 CPU 사용률은 0%인데 프로그램 전체가 얼어붙습니다. 상호 배제·점유 대기·비선점·순환 대기 4조건을 알면 ‘발생한 뒤 고치는’ 대신 구조적으로 데드락을 불가능하게 설계할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 락 획득 순서 고정(lock ordering)과 try_lock 백오프로 순환 대기를 원천 차단하고, 이미 멈춘 프로세스에서 스레드 백트레이스(gdb)와 락 그래프를 그려 교착 지점을 즉시 찾아낼 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 교착 상태의 4가지 필요조건 중 실제 실무에서 가장 비용이 적게 들면서 확실하게 깨뜨릴 수 있는 조건은 무엇이며, 락 계층(lock hierarchy)은 그 조건을 어떻게 없앨까?</span><span class="practice"><strong>실측</strong> A→B, B→A 순서로 락을 잡는 데드락 프로그램을 의도적으로 멈추게 한 뒤 gdb thread apply all bt 로 대기 중인 두 스레드 스택을 직접 읽어 보고, 주소순 정렬로 해결하자.</span></span></li>
+<li><span class="question-text"><b>기아·우선순위 역전과 락 경합 줄이기</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 교착 상태가 아니어도 특정 스레드가 영원히 CPU/락을 못 얻거나(기아), 낮은 우선순위 스레드가 락을 쥔 채 밀려 높은 우선순위 작업까지 마비(우선순위 역전 — 화성 탐사선 패스파인더 장애)될 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 전역 단일 락을 샤딩(락 분할)·RWLock·RCU(읽기 전용 복제 갱신)·스레드 로컬 집계로 해체해 멀티코어 경합을 극적으로 낮추고, 우선순위 상속(priority inheritance)이 왜 필요한지 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 전역 카운터 하나에 뮤텍스를 거는 대신 코어별 샤드 카운터에 더하고 읽을 때 합치면, 읽기 비용과 쓰기 확장성은 각각 어떻게 달라질까?</span><span class="practice"><strong>실측</strong> 8스레드 공유 카운터를 (1) 단일 뮤텍스 (2) 단일 atomic (3) 64B 패딩된 스레드별 카운터 3가지 방식으로 벤치마크해 초당 연산 수와 CPU 확장성을 비교하자.</span></span></li>
 </ul></div></td></tr>
-<tr>
+<tr class="phase-start">
 <th class="week-cell" scope="row"><span>회차</span>21</th>
-<td class="theme-cell">메모리는 언제 반환될까?</td>
+<td class="theme-cell"><span class="phase-label">06 · 영속성·커널 I/O·종합 해부</span>파일 이름과 디스크 블록은 어떻게 연결될까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">객체와 참조</span><input class="part-owner" id="w21p1" aria-label="21회 객체와 참조 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">GC와 도달 가능성</span><input class="part-owner" id="w21p2" aria-label="21회 GC와 도달 가능성 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">힙과 네이티브 메모리</span><input class="part-owner" id="w21p3" aria-label="21회 힙과 네이티브 메모리 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">실행기와 종료 처리</span><input class="part-owner" id="w21p4" aria-label="21회 실행기와 종료 처리 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">블록 계층·파티션과 VFS(가상 파일 시스템)</span><input class="part-owner" id="w21p1" aria-label="21회 블록 계층·파티션과 VFS(가상 파일 시스템) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">inode·디렉터리 엔트리·하드/심볼릭 링크</span><input class="part-owner" id="w21p2" aria-label="21회 inode·디렉터리 엔트리·하드/심볼릭 링크 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">데이터 블록 할당(익스텐트·비트맵)과 단편화</span><input class="part-owner" id="w21p3" aria-label="21회 데이터 블록 할당(익스텐트·비트맵)과 단편화 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">크래시 일관성과 저널링(WAL)·COW 파일시스템</span><input class="part-owner" id="w21p4" aria-label="21회 크래시 일관성과 저널링(WAL)·COW 파일시스템 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>배포를 반복할수록 JVM의 스레드 수가 늘어난다. 힙 크기만 늘리면 해결될까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>디스크에는 폴더도 파일 이름도 없고 오직 번호 붙은 블록 배열뿐입니다. VFS·inode·익스텐트·저널링 파일시스템이 전원 차단 속에서도 파일 계층을 지켜내는 설계를 해부합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>객체와 참조</b><span class="principle"><strong>원리</strong> 객체와 그 객체를 가리키는 참조는 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 화면을 닫아도 이벤트 리스너가 참조하는 객체가 브라우저 메모리에 남는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>GC와 도달 가능성</b><span class="principle"><strong>원리</strong> 가비지 컬렉터는 어떤 객체를 회수할 수 있을까?</span><span class="practice"><strong>실무</strong> JVM 힙 덤프에서 만료된 세션 객체를 발견했다. 어떤 참조를 따라가면 누가 붙잡고 있는지 알 수 있을까?</span></span></li>
-<li><span class="question-text"><b>힙과 네이티브 메모리</b><span class="principle"><strong>원리</strong> JVM 힙 밖에서는 어떤 작업에 메모리를 쓸까?</span><span class="practice"><strong>실무</strong> 힙 사용량은 일정한데 프로세스 메모리가 늘었다. 스레드 수와 스택 크기로 무엇을 추정할 수 있을까?</span></span></li>
-<li><span class="question-text"><b>실행기와 종료 처리</b><span class="principle"><strong>원리</strong> 작업을 제출한 객체가 사라지면 스레드 풀도 종료될까?</span><span class="practice"><strong>실무</strong> 재배포할 때마다 백그라운드 스레드가 늘어난다. 시작과 종료 코드가 짝을 이루는지 어떤 기록으로 확인할까?</span></span></li>
+<li><span class="question-text"><b>블록 계층·파티션과 VFS(가상 파일 시스템)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> ext4, XFS, Btrfs, tmpfs, /proc가 전혀 다른 저장 방식인데도 프로그램은 똑같이 open/read/write를 부릅니다. 커널의 VFS 추상화(superblock, dentry, inode, file)와 블록 요청 큐를 알아야 파일시스템·가상 파일·디스크 경계를 정확히 짚을 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ‘디스크에 실제로 쓰이는 파일’과 커널 메모리 기반 가상 파일(/proc, /sys, tmpfs)을 구분하고, lsblk·mount·df로 장치→파티션→파일시스템→마운트 포인트 계층을 추적할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 서로 완전히 다른 ext4와 procfs에 대해 똑같은 read() 시스템콜이 동작할 수 있도록 커널의 VFS는 어떤 객체와 함수 포인터 테이블(file_operations)을 사이에 둘까?</span><span class="practice"><strong>실측</strong> lsblk -f, mount, cat /proc/filesystems 를 조회하고, tmpfs에 쓴 파일과 실제 ext4/NVMe 디스크에 쓴 파일의 쓰기 지연·전원 유지 차이를 비교 정리하자.</span></span></li>
+<li><span class="question-text"><b>inode·디렉터리 엔트리·하드/심볼릭 링크</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 파일 이름과 파일 본체(메타데이터+데이터 블록 포인터)는 분리되어 있습니다. inode 번호와 참조 카운트(link count)를 모르면 ‘큰 로그를 rm했는데 df -h 공간이 안 돌아오는’ 현상과 디스크는 남았는데 ‘No space left’(inode 고갈) 장애를 못 풉니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 하드 링크(같은 inode 공유)와 심볼릭 링크(경로 문자열 저장)의 차이를 즉시 판별하고, 열린 FD 때문에 지워진 파일이 공간을 잡는 문제를 lsof +L1로 잡아낼 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 디렉터리가 특별하게 취급하는 파일 안에 실제로 무엇(이름→inode 매핑)이 저장돼 있으며, unlink()(rm)가 파일 데이터를 지우지 않고 링크 카운트만 줄인 뒤 실제 해제를 미루는 조건은 뭘까?</span><span class="practice"><strong>실측</strong> ls -li, stat으로 파일의 inode·링크 카운트를 확인하고, 파일을 open한 채 unlink()한 프로세스를 유지해 df/du 차이 및 lsof +L1(또는 /proc/&lt;pid&gt;/fd) 출력을 직접 확인하자.</span></span></li>
+<li><span class="question-text"><b>데이터 블록 할당(익스텐트·비트맵)과 단편화</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 작은 파일 수백만 개가 들어갈 때와 100GB 영상 하나가 들어갈 때 블록 포인터 구조는 완전히 다르게 동작해야 합니다. 직접/간접 포인터(ext2/3)에서 익스텐트 트리(ext4/XFS)로 진화한 이유를 알아야 대용량 메타데이터 오버헤드와 단편화를 이해할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> df -i(inode 사용률)와 디스크 블록 크기를 함께 점검하고, 작은 파일의 내부 단편화(4KB 블록 낭비)와 수 GB 파일의 비연속 익스텐트 단편화를 계산·예방할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 1바이트짜리 파일 10만 개를 4KB 블록 크기 파일시스템에 저장하면 논리 크기(100KB)와 실제 디스크 점유량(약 400MB)이 벌어지는 이유는 무엇이며, 익스텐트(시작 블록+길이)는 왜 거대 파일 포인터 수를 획기적으로 줄일까?</span><span class="practice"><strong>실측</strong> 1바이트 파일의 ls -l 크기와 du -h / stat의 Blocks 값을 비교하고, fallocate로 연속 공간을 미리 확보한 파일과 랜덤으로 채운 파일의 익스텐트 수(filefrag)를 비교해 보자.</span></span></li>
+<li><span class="question-text"><b>크래시 일관성과 저널링(WAL)·COW 파일시스템</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 파일 하나를 추가할 때도 데이터 블록, inode, 비트맵, 디렉터리 엔트리 여러 곳을 동시에 고쳐야 합니다. 작업 도중 전원이 꺼지면 구조 전체가 망가지므로, 저널링(ext4/XFS)이나 Copy-on-Write(Btrfs/ZFS/APFS)가 필수입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 데이터 쓰기·메타데이터 갱신·저널 커밋 순서가 왜 정전 복구(replay)를 가능하게 하는지 설명하고, ext4 writeback/ordered/journal 모드와 COW 스냅샷의 내구성·성능 차이를 비교할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 새 파일을 만들 때 데이터 블록을 먼저 쓰지 않고 inode 포인터부터 디스크에 남겼다가 정전되면 어떤 심각한 문제가 생기며, 저널링의 체크포인트·재재생(redo)은 이를 어떻게 막을까?</span><span class="practice"><strong>실측</strong> ext4 마운트 옵션(data=ordered 등) 또는 파일시스템 스펙을 확인하고, ‘원자적 파일 교체’(임시 파일 쓰기 → fsync → rename)가 정전 시 반쪽짜리 파일을 막는 순서를 단계별로 도식화하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>22</th>
-<td class="theme-cell">파일을 저장하면 어디까지 기록될까?</td>
+<td class="theme-cell">파일을 저장하면 정말 디스크에 바로 기록될까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">블록과 SSD</span><input class="part-owner" id="w22p1" aria-label="22회 블록과 SSD 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">파일 시스템</span><input class="part-owner" id="w22p2" aria-label="22회 파일 시스템 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">버퍼와 페이지 캐시</span><input class="part-owner" id="w22p3" aria-label="22회 버퍼와 페이지 캐시 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">동기화와 내구성</span><input class="part-owner" id="w22p4" aria-label="22회 동기화와 내구성 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">유저 공간 버퍼(stdio) vs 커널 페이지 캐시</span><input class="part-owner" id="w22p1" aria-label="22회 유저 공간 버퍼(stdio) vs 커널 페이지 캐시 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">Dirty Page·Write-Back과 메모리 매핑 파일(mmap)</span><input class="part-owner" id="w22p2" aria-label="22회 Dirty Page·Write-Back과 메모리 매핑 파일(mmap) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">flush vs fsync·fdatasync와 디스크 쓰기 캐시</span><input class="part-owner" id="w22p3" aria-label="22회 flush vs fsync·fdatasync와 디스크 쓰기 캐시 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">버퍼드 I/O vs Direct I/O와 쓰기 증폭</span><input class="part-owner" id="w22p4" aria-label="22회 버퍼드 I/O vs Direct I/O와 쓰기 증폭 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>로그 쓰기에 성공했는데 갑작스러운 전원 차단 뒤 마지막 줄이 사라질 수 있을까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>write()가 성공을 돌려줘도 그 바이트는 아직 DRAM 위의 커널 페이지 캐시에 머물러 있을 뿐입니다. 전원 차단에도 살아남는 ‘진짜 저장’까지 거쳐야 하는 버퍼 계층들을 정복합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>블록과 SSD</b><span class="principle"><strong>원리</strong> SSD가 데이터를 읽고 쓰는 단위와 지우는 단위는 왜 다를까?</span><span class="practice"><strong>실무</strong> 작은 로그를 자주 덮어쓸 때 SSD 내부에서 실제로 쓰는 양이 앱의 기록량보다 많아지는 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>파일 시스템</b><span class="principle"><strong>원리</strong> 파일 이름과 inode는 어떤 관계일까?</span><span class="practice"><strong>실무</strong> Linux에서 큰 로그 파일을 지웠는데도 공간이 돌아오지 않는다. 어떤 프로세스가 파일을 열어 두었는지 왜 확인해야 할까?</span></span></li>
-<li><span class="question-text"><b>버퍼와 페이지 캐시</b><span class="principle"><strong>원리</strong> 애플리케이션 버퍼와 커널 페이지 캐시는 각각 어디에 있을까?</span><span class="practice"><strong>실무</strong> 다른 프로세스에서 방금 쓴 로그를 읽었다. 이 사실만으로 SSD에 기록됐다고 볼 수 있을까?</span></span></li>
-<li><span class="question-text"><b>동기화와 내구성</b><span class="principle"><strong>원리</strong> 버퍼 비우기와 저장 장치 동기화는 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 기존 파일에 결제 기록을 추가한다. flush 뒤 전원이 꺼져도 기록을 남기려면 fsync는 어느 시점에 호출할까?</span></span></li>
+<li><span class="question-text"><b>유저 공간 버퍼(stdio) vs 커널 페이지 캐시</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> write() 한 번 할 때마다 실제로는 유저 버퍼→커널 페이지 캐시로 메모리 복사만 일어나고, 실제 디스크 전송은 훨씬 나중에 백그라운드에서 일어납니다. 이 두 겹의 캐시를 구분해야 ‘빠른 파일 읽기’의 진짜 출처와 이중 복사(double buffering) 비용을 이해할 수 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> ‘방금 다른 프로세스에서 읽힌다’는 사실이 디스크 기록 완료의 증거가 아님을 증명하고, free 명령의 buff/cache 수치가 왜 낭비가 아니라 성능 자산인지 정확히 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> fwrite()는 유저 공간 버퍼에만 쓰고, write()는 커널 페이지 캐시에만 쓴다. 두 버퍼가 각각 존재하며 줄여 주는 비용(syscall 횟수 vs 디스크 I/O 횟수)은 어떻게 다를까?</span><span class="practice"><strong>실측</strong> 1바이트씩 10만 번 write()(언버퍼드)와 fwrite()(버퍼드)의 실행 시간과 strace -c syscall 횟수를 비교하고, 파일 첫 읽기(cold cache) vs 두 번째 읽기(warm page cache) 속도 차이를 재 보자.</span></span></li>
+<li><span class="question-text"><b>Dirty Page·Write-Back과 메모리 매핑 파일(mmap)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 수정됐지만 아직 디스크에 안 내려간 페이지를 Dirty Page라고 합니다. 커널의 Write-Back 스레드(dirty_ratio 등)가 급작스럽게 플러시할 때 지연 스파이크가 터지며, mmap으로 파일을 주소 공간에 바로 붙이면 read/write 복사 없이 접근할 수 있지만 폴트·시그널 위험을 떠안게 됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> /proc/meminfo의 Dirty·Writeback 수치를 모니터링하고, read()/write() 대신 mmap()이 유리한 경우(대규모 읽기 위주 공유)와 불리한 경우(잦은 페이지 폴트·I/O 에러 SIGBUS)를 구분할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> mmap()으로 매핑된 파일의 한 바이트를 수정했는데 아직 msync()를 부르지 않고 프로세스가 죽었을 때와 정전이 났을 때 결과는 각각 어떻게 달라질까?</span><span class="practice"><strong>실측</strong> 대용량 파일 쓰기 중 /proc/meminfo의 Dirty·Writeback 바이트 변화를 실시간 관찰하고, 같은 파일 합산을 read() 루프와 mmap()으로 각각 구현해 minor fault 수와 속도를 비교하자.</span></span></li>
+<li><span class="question-text"><b>flush vs fsync·fdatasync와 디스크 쓰기 캐시</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> fflush()는 유저 버퍼를 커널로 넘길 뿐이고, 진짜 물리 매체에 박으려면 fsync()(데이터+메타데이터) 또는 fdatasync()(데이터+필수 메타데이터)와 디스크의 volatile 쓰기 캐시 플러시 명령까지 가야 합니다. DB·저널·결제 로그 내구성의 최후 보루입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 파일 생성 후 디렉터리까지 fsync()해야 rename/생성이 정전에서 살아남는 이유를 설명하고, fsync vs fdatasync 성능 차이를 실측해 안전성과 처리량을 함께 설계할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 새 파일을 만든 뒤 파일 FD에만 fsync()를 호출하고 부모 디렉터리 FD에는 fsync()를 안 했다면, 정전 재부팅 뒤 그 파일 이름이 사라질 수 있는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> 4KB 레코드 1,000건을 (1) write만 (2) 매건 fsync (3) 매건 fdatasync (4) 100건마다 fsync 네 조건으로 기록해 총 시간과 초당 IOPS 차이를 측정하자.</span></span></li>
+<li><span class="question-text"><b>버퍼드 I/O vs Direct I/O와 쓰기 증폭</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> DB 엔진처럼 자체 버퍼 풀을 운영하는 소프트웨어는 커널 페이지 캐시가 오히려 이중 캐싱과 메모리 낭비가 됩니다. O_DIRECT로 페이지 캐시를 건너뛰는 이유와, 앱→파일시스템→SSD(FTL)를 거치며 쓰기량이 불어나는 쓰기 증폭(Write Amplification)을 알아야 합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> O_DIRECT 사용 시 필요한 정렬 제약(버퍼 주소·크기·오프셋 512B/4KB 배수)을 지키고, 앱 쓰기 바이트 대비 실제 NVMe 기록량(smartctl)을 대조해 쓰기 증폭 배수를 산출할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> DB가 이미 자기 메모리에 버퍼 풀을 들고 있을 때 일반 버퍼드 I/O 대신 O_DIRECT를 쓰면 어떤 중복(이중 캐시·CPU 복사·예측 불가 Write-Back 스파이크)을 제거할 수 있을까?</span><span class="practice"><strong>실측</strong> O_DIRECT 플래그로 정렬된 버퍼와 비정렬 버퍼를 read/write해 EINVAL 에러 조건을 직접 확인하고, 버퍼드 I/O와 처리량·페이지 캐시 증가량 차이를 비교하자.</span></span></li>
 </ul></div></td></tr>
-<tr class="phase-start">
+<tr>
 <th class="week-cell" scope="row"><span>회차</span>23</th>
-<td class="theme-cell"><span class="phase-label">07 · 네트워크와 HTTP</span>브라우저가 보낸 데이터는 어떻게 서버까지 갈까?</td>
+<td class="theme-cell">운영체제는 수많은 입출력과 자원을 어떻게 제어할까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">랜카드와 프레임</span><input class="part-owner" id="w23p1" aria-label="23회 랜카드와 프레임 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">IP 주소와 서브넷</span><input class="part-owner" id="w23p2" aria-label="23회 IP 주소와 서브넷 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">ARP와 스위치</span><input class="part-owner" id="w23p3" aria-label="23회 ARP와 스위치 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">라우팅과 다음 홉</span><input class="part-owner" id="w23p4" aria-label="23회 라우팅과 다음 홉 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">블로킹·논블로킹 I/O와 멀티플렉싱(epoll/kqueue)</span><input class="part-owner" id="w23p1" aria-label="23회 블로킹·논블로킹 I/O와 멀티플렉싱(epoll/kqueue) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">비동기 I/O(io_uring)와 제로카피(sendfile)</span><input class="part-owner" id="w23p2" aria-label="23회 비동기 I/O(io_uring)와 제로카피(sendfile) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">리눅스 네임스페이스(PID·Mount·Net) 격리</span><input class="part-owner" id="w23p3" aria-label="23회 리눅스 네임스페이스(PID·Mount·Net) 격리 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">cgroups 자원 제한(CPU·메모리·OOM Killer)</span><input class="part-owner" id="w23p4" aria-label="23회 cgroups 자원 제한(CPU·메모리·OOM Killer) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>같은 사무실의 테스트 서버는 열리는데 외부 API는 연결되지 않는다. 두 경로는 어디서 갈라질까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>현대 서버와 컨테이너의 바닥에는 거창한 마법이 아니라 리눅스 커널의 I/O 모델(epoll·io_uring·sendfile)과 격리·제한 기능(Namespace·cgroups)이 있습니다. 기기 자원을 끝까지 쥐어짜고 안전하게 나누는 원리를 봅니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>랜카드와 프레임</b><span class="principle"><strong>원리</strong> 랜카드는 이더넷 프레임을 어떻게 메모리에 옮길까?</span><span class="practice"><strong>실무</strong> 서버의 수신 오류는 늘어나는데 WAS 로그에 요청이 없다. 운영체제와 랜카드의 어느 지표부터 비교할까?</span></span></li>
-<li><span class="question-text"><b>IP 주소와 서브넷</b><span class="principle"><strong>원리</strong> 서브넷 마스크로 같은 네트워크인지 어떻게 판단할까?</span><span class="practice"><strong>실무</strong> 192.168.1.10/24인 PC에서 192.168.1.20과 192.168.2.20에 접속한다. 기본 게이트웨이가 필요한 쪽은 어디일까?</span></span></li>
-<li><span class="question-text"><b>ARP와 스위치</b><span class="principle"><strong>원리</strong> ARP가 찾는 주소와 스위치가 학습하는 정보는 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 다른 네트워크의 API에 접속할 때 첫 프레임의 목적지 MAC 주소는 서버와 게이트웨이 중 누구의 것일까?</span></span></li>
-<li><span class="question-text"><b>라우팅과 다음 홉</b><span class="principle"><strong>원리</strong> 목적지에 맞는 경로가 여러 개면 라우터는 무엇을 기준으로 고를까?</span><span class="practice"><strong>실무</strong> VPN 연결 뒤 사내 API만 열리지 않는다. 기본 경로와 사내망 경로 중 무엇을 쓰는지 어떻게 확인할까?</span></span></li>
+<li><span class="question-text"><b>블로킹·논블로킹 I/O와 멀티플렉싱(epoll/kqueue)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 연결 1만 개마다 스레드 1만 개를 만들면 스택 메모리와 문맥 교환으로 서버가 먼저 무너집니다. 커널이 준비된 FD만 O(1)로 돌려주는 epoll(Linux)/kqueue(macOS/BSD) 구조를 알아야 Nginx·Node.js·Netty·Redis의 단일/소수 스레드 고성능의 비밀이 풀립니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> select/poll(O(n) 전체 스캔) 대비 epoll(레드블랙 트리 + 준비 리스트)의 구조적 우위를 설명하고, 레벨 트리거(LT)와 에지 트리거(ET) 사용 시 논블로킹(O_NONBLOCK)·EAGAIN 루프 누락 버그를 막을 수 있습니다.</span></span><span class="principle"><strong>원리</strong> epoll의 에지 트리거(ET) 모드에서 read()를 한 번만 호출해 수신 버퍼의 일부만 읽고 멈추면, 다음 알림이 오지 않아 영원히 멈출 수 있는 이유는 뭘까?</span><span class="practice"><strong>실측</strong> epoll(또는 kqueue)과 파이프 여러 개로 간단한 논블로킹 멀티플렉싱 에코/메시지 수집기를 작성하고, LT vs ET 모드에서 부분 읽기 시 동작 차이를 직접 재현하자.</span></span></li>
+<li><span class="question-text"><b>비동기 I/O(io_uring)와 제로카피(sendfile)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> epoll도 파일 디스크립터가 ‘준비됐다’고 알려줄 뿐 실제 read/write syscall과 유저-커널 복사는 계속 일어납니다. sendfile/splice의 제로카피와 io_uring의 공유 링 버퍼(SQ/CQ)는 syscall 오버헤드와 메모리 복사 자체를 없애는 최신 커널 아키텍처입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 파일을 소켓으로 보낼 때 일반 read+write(복사 4회·전환 4회)와 sendfile(복사 2회/DMA 제로카피·전환 2회)의 차이를 도식화하고, 디스크 비동기 I/O가 epoll만으로 안 되는 이유를 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 일반 파일 FD에 대해 epoll이 거의 항상 ‘준비됨’으로 응답해 논블로킹이 통하지 않는 이유와, io_uring이 유저/커널 공유 Submission/Completion Queue로 시스템콜을 줄이는 원리는 뭘까?</span><span class="practice"><strong>실측</strong> 대용량 파일 전송에서 read/write 루프와 sendfile()의 CPU 사용률(user/sys 시간) 및 strace syscall 수를 비교하고, 최신 리눅스라면 io_uring 샘플로 제출/완료 큐 구조를 확인하자.</span></span></li>
+<li><span class="question-text"><b>리눅스 네임스페이스(PID·Mount·Net) 격리</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> Docker 컨테이너는 가벼운 가상머신이 아닙니다. 일반 리눅스 프로세스인데 커널 네임스페이스로 ‘내가 보는 PID·파일시스템 트리·네트워크 인터페이스·호스트명’의 시야만 쪼개 놓은 것입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 컨테이너 안에서 PID 1인 프로세스가 호스트에서는 일반 PID로 보이는 구조를 설명하고, unshare/nsenter/chroot 없이 커널 네임스페이스만으로 컨테이너의 최소 형태를 직접 재현할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 컨테이너와 가상머신(VM)은 ‘커널을 공유하는가, 별도 커널을 올리는가’에서 결정적으로 갈린다. 이 차이가 부팅 속도·메모리 오버헤드·보안 격리 강도에 어떤 영향을 줄까?</span><span class="practice"><strong>실측</strong> Linux에서 unshare --pid --fork --mount-proc --uts bash 명령으로 직접 격리된 셸을 열어 ps aux(PID 1 확인)와 hostname 변경 후 호스트 측과 대조해 보자.</span></span></li>
+<li><span class="question-text"><b>cgroups 자원 제한(CPU·메모리·OOM Killer)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 네임스페이스가 ‘보이는 것’을 나눈다면 cgroups(v2)는 ‘쓸 수 있는 양(CPU 시간·메모리·I/O 대역폭)’을 강제합니다. 컨테이너가 갑자기 Exit Code 137(SIGKILL)로 죽거나 CPU가 쓰로틀링되는 원인은 전부 cgroups 안에 있습니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> cgroup v2의 cpu.max, memory.max, memory.events(oom_kill)를 직접 읽어 자원 제한 원인을 진단하고, OOM Killer가 어떤 기준으로 희생자 프로세스를 고르는지 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 컨테이너 내부에서 free -m이 호스트의 전체 메모리를 보여주기도 하는데, memory.max 한도를 넘는 순간 커널은 전체 장비가 아니라 해당 cgroup 안에서 어떤 시그널(SIGKILL/137)로 프로세스를 죽일까?</span><span class="practice"><strong>실측</strong> Linux에서 /sys/fs/cgroup 아래 현재 셸의 memory.current·cpu.stat·memory.events 를 직접 읽어 보고(또는 systemd-run -p MemoryMax=64M), 한도 초과 시 OOM 종료 기록(dmesg)을 확인하자.</span></span></li>
 </ul></div></td></tr>
 <tr>
 <th class="week-cell" scope="row"><span>회차</span>24</th>
-<td class="theme-cell">수많은 연결을 어떻게 구분할까?</td>
+<td class="theme-cell">프로그램 실행부터 파일 저장까지 기계 안에서 무슨 일이 벌어질까?</td>
 <td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">포트와 소켓</span><input class="part-owner" id="w24p1" aria-label="24회 포트와 소켓 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">TCP 연결 수립</span><input class="part-owner" id="w24p2" aria-label="24회 TCP 연결 수립 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">바이트 스트림과 재전송</span><input class="part-owner" id="w24p3" aria-label="24회 바이트 스트림과 재전송 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">UDP와 메시지 경계</span><input class="part-owner" id="w24p4" aria-label="24회 UDP와 메시지 경계 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">전원·부팅에서 프로세스 실행까지(UEFI→커널→ELF)</span><input class="part-owner" id="w24p1" aria-label="24회 전원·부팅에서 프로세스 실행까지(UEFI→커널→ELF) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">명령 한 줄의 여정(어셈블리→파이프라인→캐시→TLB)</span><input class="part-owner" id="w24p2" aria-label="24회 명령 한 줄의 여정(어셈블리→파이프라인→캐시→TLB) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">멀티코어와 저장의 여정(스레드→MESI→syscall→NVMe)</span><input class="part-owner" id="w24p3" aria-label="24회 멀티코어와 저장의 여정(스레드→MESI→syscall→NVMe) 발표자" placeholder="발표자" maxlength="16"></li>
+<li><span class="part-topic">하드웨어 실측 종합(objdump·strace·perf 병목 증명)</span><input class="part-owner" id="w24p4" aria-label="24회 하드웨어 실측 종합(objdump·strace·perf 병목 증명) 발표자" placeholder="발표자" maxlength="16"></li>
 </ol></td>
 <td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>웹 서버 하나가 443번 포트로 수천 명의 요청을 동시에 받을 수 있는 이유는 뭘까?</p></div>
+<div class="week-story"><span class="week-story__label">이번 주 기기 해부 사례</span><p>24주 동안 해부한 모든 계층 — 스위치·논리회로·CPU·캐시·버스·부팅·ELF·커널·가상메모리·동기화·파일시스템 — 을 하나의 연속된 타임라인으로 꿰어 컴퓨터라는 기기를 내 머릿속에 완전히 정복합니다.</p></div>
 <div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>포트와 소켓</b><span class="principle"><strong>원리</strong> 하나의 포트에서 여러 TCP 연결을 어떻게 구분할까?</span><span class="practice"><strong>실무</strong> 접속자 두 명이 같은 공유기를 쓰고 같은 HTTPS 서버에 접속했다. 서버에서 두 연결을 구별할 단서는 뭘까?</span></span></li>
-<li><span class="question-text"><b>TCP 연결 수립</b><span class="principle"><strong>원리</strong> TCP 연결을 맺을 때 양쪽은 무엇을 확인할까?</span><span class="practice"><strong>실무</strong> 접속 장애 중 서버에 SYN_RECV가 쌓였다. 연결 과정에서 어느 응답까지 오갔고 무엇이 아직 도착하지 않았을까?</span></span></li>
-<li><span class="question-text"><b>바이트 스트림과 재전송</b><span class="principle"><strong>원리</strong> TCP는 바이트 순서를 어떻게 복원하고 누락을 알아낼까?</span><span class="practice"><strong>실무</strong> 송신 앱은 전문을 두 번 보냈는데 수신 앱은 한 번에 읽었다. 전문의 경계를 어떤 규칙으로 찾을까?</span></span></li>
-<li><span class="question-text"><b>UDP와 메시지 경계</b><span class="principle"><strong>원리</strong> UDP는 메시지 경계를 어떻게 보존하고 무엇을 보장하지 않을까?</span><span class="practice"><strong>실무</strong> UDP로 보낸 센서 측정값의 순서가 바뀌거나 일부가 빠졌는지 수신 코드에서 어떻게 알아낼까?</span></span></li>
-</ul></div></td></tr>
-<tr>
-<th class="week-cell" scope="row"><span>회차</span>25</th>
-<td class="theme-cell">도메인에서 HTTPS 연결까지 무엇이 필요할까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">DNS와 캐시</span><input class="part-owner" id="w25p1" aria-label="25회 DNS와 캐시 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">연결 대상과 포트</span><input class="part-owner" id="w25p2" aria-label="25회 연결 대상과 포트 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">인증서와 신뢰</span><input class="part-owner" id="w25p3" aria-label="25회 인증서와 신뢰 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">TLS와 암호화</span><input class="part-owner" id="w25p4" aria-label="25회 TLS와 암호화 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>같은 도메인인데 DNS 조회 실패와 인증서 오류가 발생하는 단계는 어떻게 다를까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>DNS와 캐시</b><span class="principle"><strong>원리</strong> DNS 응답은 어디에 얼마나 오래 남을까?</span><span class="practice"><strong>실무</strong> 도메인이 가리키는 IP를 바꿨는데 일부 사용자만 이전 서버로 접속한다. 어느 캐시의 TTL부터 확인할까?</span></span></li>
-<li><span class="question-text"><b>연결 대상과 포트</b><span class="principle"><strong>원리</strong> 호스트 이름과 포트는 각각 무엇을 가리킬까?</span><span class="practice"><strong>실무</strong> 도메인 조회는 성공하지만 HTTPS 연결이 거절된다. 서버에서 어느 주소와 포트의 수신 대기 상태를 확인할까?</span></span></li>
-<li><span class="question-text"><b>인증서와 신뢰</b><span class="principle"><strong>원리</strong> 브라우저는 인증서의 이름과 신뢰 경로를 어떻게 확인할까?</span><span class="practice"><strong>실무</strong> 인증서를 교체한 뒤 브라우저에서는 열리는데 Java 클라이언트만 실패한다. 양쪽의 신뢰 저장소와 서버가 보낸 인증서 목록에서 무엇을 비교할까?</span></span></li>
-<li><span class="question-text"><b>TLS와 암호화</b><span class="principle"><strong>원리</strong> TLS 협상은 HTTP 요청 전 어느 시점에 이뤄질까?</span><span class="practice"><strong>실무</strong> 새 TCP 연결에서 TLS 협상이 실패했다. WAS 접근 로그에 요청 경로가 남지 않은 이유는 뭘까?</span></span></li>
-</ul></div></td></tr>
-<tr>
-<th class="week-cell" scope="row"><span>회차</span>26</th>
-<td class="theme-cell">HTTP 요청 한 건은 무엇으로 이뤄질까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">URL과 메서드</span><input class="part-owner" id="w26p1" aria-label="26회 URL과 메서드 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">헤더와 본문</span><input class="part-owner" id="w26p2" aria-label="26회 헤더와 본문 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">상태 코드와 응답</span><input class="part-owner" id="w26p3" aria-label="26회 상태 코드와 응답 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">캐시와 재검증</span><input class="part-owner" id="w26p4" aria-label="26회 캐시와 재검증 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>저장 버튼을 눌렀을 때 브라우저가 서버에 실제로 보낸 내용을 어떻게 확인할까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>URL과 메서드</b><span class="principle"><strong>원리</strong> URL의 경로와 쿼리, HTTP 메서드는 각각 무엇을 나타낼까?</span><span class="practice"><strong>실무</strong> 주소창에서 열리는 경로로 등록 요청을 보내니 405가 돌아왔다. 개발자 도구에서 어떤 값을 비교할까?</span></span></li>
-<li><span class="question-text"><b>헤더와 본문</b><span class="principle"><strong>원리</strong> Content-Type과 실제 본문 바이트는 어떤 관계일까?</span><span class="practice"><strong>실무</strong> 한글을 담은 JSON 요청이 서버에서 깨진다. 브라우저가 보낸 바이트와 서버가 읽은 문자열을 어디서 비교할까?</span></span></li>
-<li><span class="question-text"><b>상태 코드와 응답</b><span class="principle"><strong>원리</strong> 상태 코드와 응답 본문은 각각 무엇을 알려 줄까?</span><span class="practice"><strong>실무</strong> 등록 API가 200을 반환했는데 화면에는 실패가 뜬다. 응답 본문과 클라이언트의 성공 조건을 어떻게 대조할까?</span></span></li>
-<li><span class="question-text"><b>캐시와 재검증</b><span class="principle"><strong>원리</strong> 브라우저는 캐시한 응답이 여전히 유효한지 어떻게 물을까?</span><span class="practice"><strong>실무</strong> 배포 뒤에도 예전 스크립트가 보인다. 304 응답과 요청의 If-None-Match, 서버의 ETag를 어떻게 비교할까?</span></span></li>
-</ul></div></td></tr>
-<tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>27</th>
-<td class="theme-cell"><span class="phase-label">08 · 브라우저와 JavaScript</span>HTML은 언제 화면의 픽셀이 될까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">HTML 파싱과 DOM</span><input class="part-owner" id="w27p1" aria-label="27회 HTML 파싱과 DOM 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">CSSOM과 스타일 계산</span><input class="part-owner" id="w27p2" aria-label="27회 CSSOM과 스타일 계산 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">렌더 트리와 레이아웃</span><input class="part-owner" id="w27p3" aria-label="27회 렌더 트리와 레이아웃 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">페인트와 합성</span><input class="part-owner" id="w27p4" aria-label="27회 페인트와 합성 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>상품 목록은 내려왔는데 화면은 한참 뒤에 보인다. 응답을 받은 뒤 브라우저는 어디에 시간을 썼을까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>HTML 파싱과 DOM</b><span class="principle"><strong>원리</strong> 브라우저는 HTML을 읽으며 어떤 순서로 노드를 만들까?</span><span class="practice"><strong>실무</strong> 서버가 보낸 HTML에는 없는 상품 행이 개발자 도구의 요소 탭에 보인다. 누가 언제 추가했는지 어떻게 찾을까?</span></span></li>
-<li><span class="question-text"><b>CSSOM과 스타일 계산</b><span class="principle"><strong>원리</strong> 여러 CSS 규칙이 같은 요소에 적용되면 최종값은 어떻게 정해질까?</span><span class="practice"><strong>실무</strong> 버튼에 선언한 색상이 보이지 않는다. 개발자 도구에서 어떤 규칙이 우선했는지 어떻게 확인할까?</span></span></li>
-<li><span class="question-text"><b>렌더 트리와 레이아웃</b><span class="principle"><strong>원리</strong> 브라우저는 각 요소가 차지할 자리와 크기를 언제 계산할까?</span><span class="practice"><strong>실무</strong> 목록의 한 행을 display: none과 visibility: hidden으로 각각 숨겼다. 다음 행의 위치는 어떻게 달라질까?</span></span></li>
-<li><span class="question-text"><b>페인트와 합성</b><span class="principle"><strong>원리</strong> 화면에 그릴 내용을 정하는 일과 그려 둔 층을 합치는 일은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 같은 메뉴를 left와 transform으로 움직였다. 어느 쪽에서 레이아웃이나 페인트가 반복됐는지 성능 기록으로 어떻게 확인할까?</span></span></li>
-</ul></div></td></tr>
-<tr>
-<th class="week-cell" scope="row"><span>회차</span>28</th>
-<td class="theme-cell">값은 바꿨는데 왜 화면은 그대로일까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">호출 스택과 메인 스레드</span><input class="part-owner" id="w28p1" aria-label="28회 호출 스택과 메인 스레드 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">이벤트 루프와 태스크</span><input class="part-owner" id="w28p2" aria-label="28회 이벤트 루프와 태스크 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">Promise와 마이크로태스크</span><input class="part-owner" id="w28p3" aria-label="28회 Promise와 마이크로태스크 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">웹 워커와 메시지 전달</span><input class="part-owner" id="w28p4" aria-label="28회 웹 워커와 메시지 전달 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>저장 중이라는 문구를 넣고 긴 계산을 시작했더니 계산이 끝날 때까지 문구가 보이지 않았다. 언제 화면을 그릴 기회가 생길까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>호출 스택과 메인 스레드</b><span class="principle"><strong>원리</strong> 한 스레드에서 동기 함수가 끝날 때까지 어떤 작업이 기다릴까?</span><span class="practice"><strong>실무</strong> 클릭 처리 함수가 3초 동안 계산할 때 textContent는 바뀌었는데 사용자가 그 값을 보지 못한 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>이벤트 루프와 태스크</b><span class="principle"><strong>원리</strong> 브라우저는 실행 중인 태스크가 끝나면 다음 작업을 어떻게 고를까?</span><span class="practice"><strong>실무</strong> setTimeout에 0을 넘겼는데도 긴 계산이 끝난 뒤에야 콜백이 실행된 이유는 뭘까?</span></span></li>
-<li><span class="question-text"><b>Promise와 마이크로태스크</b><span class="principle"><strong>원리</strong> await 뒤의 코드는 언제 다시 실행될까?</span><span class="practice"><strong>실무</strong> 이미 끝난 Promise를 반복해서 await해도 화면이 버벅인다. 타이머로 작업을 나눌 때와 렌더링 기회가 어떻게 다를까?</span></span></li>
-<li><span class="question-text"><b>웹 워커와 메시지 전달</b><span class="principle"><strong>원리</strong> 워커와 메인 스레드는 데이터와 실행 환경을 어떻게 나눌까?</span><span class="practice"><strong>실무</strong> 대용량 CSV를 읽을 때 어떤 계산을 워커로 옮기고 어떤 DOM 작업을 메인 스레드에 남겨야 할까?</span></span></li>
-</ul></div></td></tr>
-<tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>29</th>
-<td class="theme-cell"><span class="phase-label">09 · 서버와 세션</span>요청은 어떻게 Java 코드에 도착할까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">리버스 프록시</span><input class="part-owner" id="w29p1" aria-label="29회 리버스 프록시 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">서블릿 컨테이너</span><input class="part-owner" id="w29p2" aria-label="29회 서블릿 컨테이너 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">필터와 컨트롤러</span><input class="part-owner" id="w29p3" aria-label="29회 필터와 컨트롤러 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">응답과 접근 로그</span><input class="part-owner" id="w29p4" aria-label="29회 응답과 접근 로그 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>정적 파일은 열리는데 API만 502가 난다. 요청이 어디까지 도달했는지 어떻게 좁힐까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>리버스 프록시</b><span class="principle"><strong>원리</strong> 리버스 프록시는 들어온 경로에 따라 요청을 어디로 보낼까?</span><span class="practice"><strong>실무</strong> 같은 도메인에서 이미지는 뜨는데 API만 502를 반환한다. Apache의 어떤 경로 설정과 연결 기록을 확인할까?</span></span></li>
-<li><span class="question-text"><b>서블릿 컨테이너</b><span class="principle"><strong>원리</strong> 서블릿 컨테이너는 받은 요청을 어느 스레드에 맡길까?</span><span class="practice"><strong>실무</strong> Tomcat에 연결은 되지만 컨트롤러 진입이 늦다. 작업 스레드가 모두 바쁜지 어떤 지표로 확인할까?</span></span></li>
-<li><span class="question-text"><b>필터와 컨트롤러</b><span class="principle"><strong>원리</strong> 필터와 DispatcherServlet, 컨트롤러는 어떤 순서로 실행될까?</span><span class="practice"><strong>실무</strong> 로그인 요청이 필터 로그에만 남았다. 어느 코드가 다음 단계로 넘기지 않았는지 어떻게 찾을까?</span></span></li>
-<li><span class="question-text"><b>응답과 접근 로그</b><span class="principle"><strong>원리</strong> 프록시와 WAS의 접근 로그는 각각 어느 구간을 기록할까?</span><span class="practice"><strong>실무</strong> 같은 시각에 502와 200이 함께 찍혔다. 두 로그가 같은 요청을 가리키는지 확인하려면 어떤 값을 남겨야 할까?</span></span></li>
-</ul></div></td></tr>
-<tr>
-<th class="week-cell" scope="row"><span>회차</span>30</th>
-<td class="theme-cell">서버가 두 대면 로그인은 어디에 남을까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">쿠키와 세션</span><input class="part-owner" id="w30p1" aria-label="30회 쿠키와 세션 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">로드밸런싱</span><input class="part-owner" id="w30p2" aria-label="30회 로드밸런싱 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">세션 공유와 복제</span><input class="part-owner" id="w30p3" aria-label="30회 세션 공유와 복제 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">장애 재현과 검증</span><input class="part-owner" id="w30p4" aria-label="30회 장애 재현과 검증 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>로그인 직후 새로고침할 때마다 로그인 상태가 번갈아 바뀐다. 무엇을 비교해야 할까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>쿠키와 세션</b><span class="principle"><strong>원리</strong> 브라우저의 쿠키와 서버의 세션에는 각각 무엇이 들어갈까?</span><span class="practice"><strong>실무</strong> 로그인 응답에 Set-Cookie가 있지만 다음 요청에는 쿠키가 없다. 도메인과 경로 설정은 요청 URL과 일치할까?</span></span></li>
-<li><span class="question-text"><b>로드밸런싱</b><span class="principle"><strong>원리</strong> 로드밸런서는 연속된 요청을 어떻게 나눌까?</span><span class="practice"><strong>실무</strong> 로그인 직후 새로고침할 때마다 사용자 이름이 사라졌다 나타난다. 응답을 처리한 노드와 로그인 상태에 어떤 규칙이 보일까?</span></span></li>
-<li><span class="question-text"><b>세션 공유와 복제</b><span class="principle"><strong>원리</strong> 세션을 한 노드에 두는 방식과 여러 노드가 공유하는 방식은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 사용자를 한 서버에 고정하면 평소에는 문제가 없다. 그 서버를 점검할 때 로그인은 어떻게 유지할까?</span></span></li>
-<li><span class="question-text"><b>장애 재현과 검증</b><span class="principle"><strong>원리</strong> 원인이 둘 이상일 때 어떤 조건을 하나씩 바꿔야 할까?</span><span class="practice"><strong>실무</strong> 세션 ID 원문을 남기지 않고도 쿠키 누락과 서버 간 복제 지연을 구분하려면 어떤 항목을 기록할까?</span></span></li>
-</ul></div></td></tr>
-<tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>31</th>
-<td class="theme-cell"><span class="phase-label">10 · 데이터베이스</span>DB는 원하는 행을 어떻게 찾을까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">테이블과 페이지</span><input class="part-owner" id="w31p1" aria-label="31회 테이블과 페이지 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">B+ 트리 인덱스</span><input class="part-owner" id="w31p2" aria-label="31회 B+ 트리 인덱스 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">복합 인덱스</span><input class="part-owner" id="w31p3" aria-label="31회 복합 인덱스 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">실행 계획과 비용</span><input class="part-owner" id="w31p4" aria-label="31회 실행 계획과 비용 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>회원 한 명을 찾는 SQL이 데이터가 늘면서 느려졌다. 어디를 몇 번 읽었을까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>테이블과 페이지</b><span class="principle"><strong>원리</strong> DB는 왜 한 행을 찾을 때도 페이지 단위로 읽을까?</span><span class="practice"><strong>실무</strong> 한 페이지에 회원 100명씩 담긴다. 10만 명을 전부 훑으면 몇 페이지를 확인해야 할까?</span></span></li>
-<li><span class="question-text"><b>B+ 트리 인덱스</b><span class="principle"><strong>원리</strong> B+ 트리에서 한 키를 찾는 경로와 범위를 읽는 경로는 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 회원 번호 한 건 조회와 연속된 번호 100건 조회에서 리프 페이지를 읽는 방식은 어떻게 달라질까?</span></span></li>
-<li><span class="question-text"><b>복합 인덱스</b><span class="principle"><strong>원리</strong> 복합 인덱스에서 앞 열의 순서가 중요한 이유는 뭘까?</span><span class="practice"><strong>실무</strong> 센터와 날짜 순으로 만든 인덱스가 있다. 센터를 지정한 통계와 전체 센터의 하루 통계에서 탐색 범위가 어떻게 달라질까?</span></span></li>
-<li><span class="question-text"><b>실행 계획과 비용</b><span class="principle"><strong>원리</strong> 옵티마이저는 어떤 비용을 비교해 접근 경로를 고를까?</span><span class="practice"><strong>실무</strong> 같은 SQL이 하루치 조회에는 인덱스를 쓰고 1년 치에는 테이블 전체를 읽는다. 실행 계획의 예상 행 수와 실제 행 수는 얼마나 다를까?</span></span></li>
-</ul></div></td></tr>
-<tr>
-<th class="week-cell" scope="row"><span>회차</span>32</th>
-<td class="theme-cell">동시 요청에도 데이터를 어떻게 지킬까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">트랜잭션과 원자성</span><input class="part-owner" id="w32p1" aria-label="32회 트랜잭션과 원자성 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">격리 수준과 MVCC</span><input class="part-owner" id="w32p2" aria-label="32회 격리 수준과 MVCC 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">조건부 갱신과 제약</span><input class="part-owner" id="w32p3" aria-label="32회 조건부 갱신과 제약 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">로그와 복구</span><input class="part-owner" id="w32p4" aria-label="32회 로그와 복구 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>남은 좌석 한 자리에 두 명이 동시에 신청했다. 어느 단계에서 중복 예약을 막을까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>트랜잭션과 원자성</b><span class="principle"><strong>원리</strong> 여러 변경을 하나의 트랜잭션으로 묶는 기준은 뭘까?</span><span class="practice"><strong>실무</strong> 예약을 등록한 뒤 좌석 차감에 실패했다. 예약만 남았다면 커밋 경계와 예외 처리를 어디서 확인할까?</span></span></li>
-<li><span class="question-text"><b>격리 수준과 MVCC</b><span class="principle"><strong>원리</strong> MVCC를 쓰는 DB에서 격리 수준에 따라 조회 결과가 달라지는 이유는 뭘까?</span><span class="practice"><strong>실무</strong> 한 연결에서 좌석을 차감하고 커밋했다. 먼저 조회한 다른 연결에서 같은 SQL을 다시 실행하면 언제 새 값이 보일까?</span></span></li>
-<li><span class="question-text"><b>조건부 갱신과 제약</b><span class="principle"><strong>원리</strong> 조건부 갱신과 고유 제약은 각각 어떤 충돌을 막을까?</span><span class="practice"><strong>실무</strong> 남은 좌석이 한 자리일 때 두 요청이 동시에 차감을 시도한다. 갱신 건수가 0인 요청은 예약을 어떻게 처리해야 할까?</span></span></li>
-<li><span class="question-text"><b>로그와 복구</b><span class="principle"><strong>원리</strong> 선행 기록 로그는 왜 데이터 페이지보다 먼저 저장해야 할까?</span><span class="practice"><strong>실무</strong> 커밋 로그는 디스크에 남았지만 예약 데이터 페이지를 쓰기 전에 DB가 멈췄다. 재시작할 때 어떤 변경을 다시 적용할까?</span></span></li>
-</ul></div></td></tr>
-<tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>33</th>
-<td class="theme-cell"><span class="phase-label">11 · 성능과 장애 분석</span>서버는 왜 한꺼번에 느려질까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">처리량과 지연 시간</span><input class="part-owner" id="w33p1" aria-label="33회 처리량과 지연 시간 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">커넥션 풀</span><input class="part-owner" id="w33p2" aria-label="33회 커넥션 풀 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">대기열과 타임아웃</span><input class="part-owner" id="w33p3" aria-label="33회 대기열과 타임아웃 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">병목 측정</span><input class="part-owner" id="w33p4" aria-label="33회 병목 측정 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>DB 연결은 20개다. 요청 하나가 연결 하나를 2초씩 쓴다. 초당 30건이 계속 들어오면 어디서 기다릴까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>처리량과 지연 시간</b><span class="principle"><strong>원리</strong> 처리량과 요청 한 건의 지연 시간은 어떤 관계일까?</span><span class="practice"><strong>실무</strong> 연결 20개를 요청마다 2초씩 점유하면 다른 병목이 없을 때 초당 몇 건까지 처리할 수 있을까?</span></span></li>
-<li><span class="question-text"><b>커넥션 풀</b><span class="principle"><strong>원리</strong> 커넥션 풀은 연결을 언제 빌려주고 언제 돌려받을까?</span><span class="practice"><strong>실무</strong> SQL은 50ms 만에 끝났는데 JDBC 연결은 2초 뒤에 돌아왔다. 외부 API 호출이 어느 구간에 끼어 있는지 어떻게 확인할까?</span></span></li>
-<li><span class="question-text"><b>대기열과 타임아웃</b><span class="principle"><strong>원리</strong> 대기열이 늘어나는 조건과 타임아웃이 발생하는 조건은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 초당 30건이 들어오고 10건씩 끝난다. 이탈이 없다면 5초 뒤 처리 중이거나 기다리는 요청은 몇 건 늘어날까?</span></span></li>
-<li><span class="question-text"><b>병목 측정</b><span class="principle"><strong>원리</strong> 응답 시간을 구간별로 나누면 무엇이 보일까?</span><span class="practice"><strong>실무</strong> WAS 스레드와 DB 연결이 모두 바쁘다. 풀 대기 시간과 SQL 실행 시간 중 어느 쪽이 먼저 늘었을까?</span></span></li>
-</ul></div></td></tr>
-<tr>
-<th class="week-cell" scope="row"><span>회차</span>34</th>
-<td class="theme-cell">이미지 한 장이 메모리를 얼마나 차지할까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">압축과 픽셀</span><input class="part-owner" id="w34p1" aria-label="34회 압축과 픽셀 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">이미지 해상도와 화면 배율</span><input class="part-owner" id="w34p2" aria-label="34회 이미지 해상도와 화면 배율 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">CPU와 GPU의 병렬 처리</span><input class="part-owner" id="w34p3" aria-label="34회 CPU와 GPU의 병렬 처리 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">버퍼와 메모리 대역폭</span><input class="part-owner" id="w34p4" aria-label="34회 버퍼와 메모리 대역폭 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>5MB짜리 사진 여러 장을 올리자 모바일 브라우저가 느려졌다. 전송량과 화면을 그리는 데 필요한 메모리는 왜 다를까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>압축과 픽셀</b><span class="principle"><strong>원리</strong> 압축 파일의 크기와 픽셀 수는 어떤 관계일까?</span><span class="practice"><strong>실무</strong> 4000×3000 사진을 픽셀당 4바이트인 RGBA로 풀면 버퍼 하나에 몇 MB가 필요할까?</span></span></li>
-<li><span class="question-text"><b>이미지 해상도와 화면 배율</b><span class="principle"><strong>원리</strong> CSS 픽셀과 기기 픽셀은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 폭 300 CSS 픽셀인 썸네일을 배율 2인 화면에 표시한다. 서버에서 어느 폭의 이미지를 보내면 원본 전송을 줄일 수 있을까?</span></span></li>
-<li><span class="question-text"><b>CPU와 GPU의 병렬 처리</b><span class="principle"><strong>원리</strong> 같은 연산을 많은 픽셀에 적용할 때 어떤 계산을 동시에 수행할 수 있을까?</span><span class="practice"><strong>실무</strong> 사진 필터를 GPU로 옮겼는데 작은 사진은 더 느리다. 데이터 전송과 계산 시간을 어떻게 나눠 잴까?</span></span></li>
-<li><span class="question-text"><b>버퍼와 메모리 대역폭</b><span class="principle"><strong>원리</strong> 메모리에 담을 수 있는 양과 초당 옮길 수 있는 양은 어떻게 다를까?</span><span class="practice"><strong>실무</strong> 카메라 화면을 매초 30번 복사할 때와 AI 추론에서 가중치를 반복해 읽을 때 각각 어떤 값으로 필요한 대역폭을 추정할까?</span></span></li>
-</ul></div></td></tr>
-<tr>
-<th class="week-cell" scope="row"><span>회차</span>35</th>
-<td class="theme-cell">장애 원인을 어떻게 검증할까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">기준선과 시간축</span><input class="part-owner" id="w35p1" aria-label="35회 기준선과 시간축 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">로그와 분산 추적</span><input class="part-owner" id="w35p2" aria-label="35회 로그와 분산 추적 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">스레드 덤프와 GC 로그</span><input class="part-owner" id="w35p3" aria-label="35회 스레드 덤프와 GC 로그 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">대조 실험과 복구</span><input class="part-owner" id="w35p4" aria-label="35회 대조 실험과 복구 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>배포 후 CPU와 응답 시간이 함께 올랐다. 무한루프, GC, DB 대기 중 어떤 가설이 맞을까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>기준선과 시간축</b><span class="principle"><strong>원리</strong> 두 지표가 함께 오르면 하나가 다른 하나의 원인일까?</span><span class="practice"><strong>실무</strong> 배포 직후 CPU와 응답 시간이 올랐다. 같은 시간대의 요청량과 배포 전 기록을 비교하면 어떤 가능성을 가려낼 수 있을까?</span></span></li>
-<li><span class="question-text"><b>로그와 분산 추적</b><span class="principle"><strong>원리</strong> 여러 서버의 기록을 한 요청으로 어떻게 묶을까?</span><span class="practice"><strong>실무</strong> WAS에서 2초, 그 안의 DB 호출에서 1.5초가 걸렸다. 두 시간을 더하면 왜 실제보다 길어질까?</span></span></li>
-<li><span class="question-text"><b>스레드 덤프와 GC 로그</b><span class="principle"><strong>원리</strong> 스레드 덤프와 GC 로그는 각각 어떤 순간을 보여 줄까?</span><span class="practice"><strong>실무</strong> CPU가 치솟은 시각에 같은 코드가 여러 덤프에 나온다. 무한 반복과 GC 부하를 구분할 추가 증거는 뭘까?</span></span></li>
-<li><span class="question-text"><b>대조 실험과 복구</b><span class="principle"><strong>원리</strong> 원인 가설이 틀렸는지 확인하려면 무엇을 고정할까?</span><span class="practice"><strong>실무</strong> 같은 부하에서 이전 버전과 새 버전을 번갈아 실행한다. 어떤 결과가 나오면 코드 변경 외의 원인을 더 찾아야 할까?</span></span></li>
-</ul></div></td></tr>
-<tr class="phase-start">
-<th class="week-cell" scope="row"><span>회차</span>36</th>
-<td class="theme-cell"><span class="phase-label">12 · 종합 실습</span>한 번의 클릭은 어떻게 다시 픽셀이 될까?</td>
-<td class="parts-cell"><ol class="parts">
-<li><span class="part-topic">클릭에서 HTTP 요청까지</span><input class="part-owner" id="w36p1" aria-label="36회 클릭에서 HTTP 요청까지 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">네트워크에서 서버 코드까지</span><input class="part-owner" id="w36p2" aria-label="36회 네트워크에서 서버 코드까지 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">커밋과 재시도</span><input class="part-owner" id="w36p3" aria-label="36회 커밋과 재시도 발표자" placeholder="발표자" maxlength="16"></li>
-<li><span class="part-topic">응답에서 픽셀까지</span><input class="part-owner" id="w36p4" aria-label="36회 응답에서 픽셀까지 발표자" placeholder="발표자" maxlength="16"></li>
-</ol></td>
-<td class="question-cell">
-<div class="week-story"><span class="week-story__label">이번 주 실무 사례</span><p>신청 버튼을 누른 뒤 응답이 끊겼다. 재시도하니 DB에는 한 건인데 화면에는 두 줄이 보인다. 어디서 중복됐을까?</p></div>
-<div class="question-panel"><ul class="question-list">
-<li><span class="question-text"><b>클릭에서 HTTP 요청까지</b><span class="principle"><strong>원리</strong> 클릭 이벤트가 어떤 순서로 실행돼 요청 본문을 만들까?</span><span class="practice"><strong>실무</strong> 개발자 도구에서 실제 요청 횟수와 요청별 신청 키를 대조하면 중복 클릭과 자동 재시도를 어떻게 구분할까?</span></span></li>
-<li><span class="question-text"><b>네트워크에서 서버 코드까지</b><span class="principle"><strong>원리</strong> 도착한 바이트는 커널의 소켓 버퍼에서 WAS 스레드와 JVM을 거쳐 어떻게 처리될까?</span><span class="practice"><strong>실무</strong> 프록시와 WAS의 요청 ID, 노드명, 처리 시각을 맞추면 재시도가 어느 서버에 도착했는지 어떻게 알 수 있을까?</span></span></li>
-<li><span class="question-text"><b>커밋과 재시도</b><span class="principle"><strong>원리</strong> DB가 저장을 끝낸 시점과 브라우저가 결과를 받은 시점은 왜 다를까?</span><span class="practice"><strong>실무</strong> 같은 신청 키로 요청이 두 번 왔다. DB의 고유 제약과 API 응답을 어떻게 설계하면 한 건만 남을까?</span></span></li>
-<li><span class="question-text"><b>응답에서 픽셀까지</b><span class="principle"><strong>원리</strong> 응답을 처리한 뒤 상태 변경과 DOM 갱신, 레이아웃, 페인트는 어떤 순서로 이어질까?</span><span class="practice"><strong>실무</strong> 응답에는 한 건인데 목록에 두 줄이 보인다. 화면에 미리 넣은 행과 서버가 돌려준 행을 어떤 키로 대조할까?</span></span></li>
+<li><span class="question-text"><b>전원·부팅에서 프로세스 실행까지(UEFI→커널→ELF)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 각 파트를 따로 알면 여전히 ‘어디서 어디로 제어권이 넘어가는지’ 빈칸이 남습니다. 전원 인가부터 셸에서 ./app을 치고 main() 첫 줄이 실행되는 순간까지 모든 경계를 끊김 없이 이어 봐야 비로소 컴퓨터 1대가 한 장의 지도로 완성됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 전원 버튼 → 리셋 벡터 → UEFI → 부트로더 → 커널 → PID 1 → fork/execve → ELF 로더 → _start → main() 전체 흐름을 막힘없이 화이트보드에 그려 설명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 셸이 ./app을 실행할 때 fork→execve 직후부터 main() 첫 줄이 실행되기 전까지 커널과 동적 로더는 가상 주소 공간·스택(argc/argv/envp)·GOT에 무엇을 준비해 둘까?</span><span class="practice"><strong>실측</strong> 작은 실행 파일을 strace -f -e execve,mmap,openat,arch_prctl 로 실행해 _start에서 main()에 닿기 전 실제 커널 호출 시퀀스를 타임라인 문서로 완성해 보자.</span></span></li>
+<li><span class="question-text"><b>명령 한 줄의 여정(어셈블리→파이프라인→캐시→TLB)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 소스 코드 한 줄(sum += a[i];)이 CPU 내부에서 겪는 모든 하드웨어 관문(PC·디코드·리네이밍·OoO·분기 예측·L1 캐시·TLB·페이지 워크·DRAM 행 버퍼)을 끝까지 추적해야 ‘느린 코드’를 감이 아니라 물리적 비용으로 읽게 됩니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 특정 루프 한 줄이 왜 1사이클이 아니라 100사이클 걸릴 수 있는지 가능한 모든 하드웨어 관문을 순서대로 점검(Top-Down Microarchitecture Analysis)할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> sum += a[i]; 한 번 실행에서 최선의 경우(L1 히트·TLB 히트·분기 적중)와 최악의 경우(페이지 폴트·TLB 미스·DRAM 행 미스·분기 오예측)의 사이클 격차는 대략 몇 배일까?</span><span class="practice"><strong>실측</strong> 배열 합산 루프의 어셈블리(objdump)를 펼쳐 놓고 perf stat으로 cycles, instructions, cache-misses, dTLB-load-misses, branch-misses, minor-faults 6개 지표를 한 표에 묶어 해설하자.</span></span></li>
+<li><span class="question-text"><b>멀티코어와 저장의 여정(스레드→MESI→syscall→NVMe)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 여러 스레드가 동시에 메모리를 갱신하고 결과를 파일로 남길 때 일어나는 모든 수평(코어↔코어)·수직(유저↔커널↔NVMe) 이동을 통합해 봅니다. 하드웨어와 OS가 어떤 계약을 맺고 일관성과 내구성을 지켜내는지 한눈에 보입니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 멀티스레드 쓰기 작업이 파일 저장 완료까지 통과하는 경로(원자/락/배리어 → MESI → syscall → VFS/페이지 캐시 → 저널 → fsync → DMA/PCIe → NVMe FTL → 완료 인터럽트)를 끝까지 추적할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 두 스레드가 공유 버퍼에 데이터를 채운 뒤 한 스레드가 fsync()로 디스크에 내릴 때, 메모리 배리어(가시성)와 fsync()(영속성) 중 하나라도 빠지면 각각 어떤 데이터 손실이 발생할까?</span><span class="practice"><strong>실측</strong> 멀티스레드 로그 쓰기 예제에 (1) 락/배리어 누락 (2) fsync 누락을 각각 만들어 버그 양상을 비교하고, strace·perf·iostat 지표가 어느 계층을 가리키는지 짝지어 발표하자.</span></span></li>
+<li><span class="question-text"><b>하드웨어 실측 종합(objdump·strace·perf 병목 증명)</b><span class="topic-hint"><span class="topic-hint__row"><strong>왜 배울까</strong> 이론으로 아는 것과 계측기로 증명하는 것은 전혀 다른 실력입니다. 마지막 주는 추측을 버리고 어셈블리·시스템콜·하드웨어 성능 카운터를 직접 들이대 ‘내 병목이 CPU/분기/캐시/TLB/락/syscall/디스크 중 어디인지’ 데이터로 판결합니다.</span><span class="topic-hint__row topic-hint__row--benefit"><strong>할 수 있는 것</strong> 낯선 느린 프로그램을 받았을 때 10분 안에 Top-Down 체크리스트로 병목 계층을 좁히고, 가설→변경→재측정으로 개선 폭을 수치(%)로 증명할 수 있습니다.</span></span><span class="principle"><strong>원리</strong> 같은 ‘프로그램이 느리다’는 증상에서 IPC가 낮을 때·syscalls가 많을 때·context-switches가 폭증할 때·dTLB/cache-miss가 높을 때 각각 가장 먼저 의심할 원인은 무엇일까?</span><span class="practice"><strong>실측</strong> 팀원이 준비한 의도적 병목 코드(분기 오예측·거짓 공유·캐시 미스·과도한 syscall·잦은 fsync 중 하나)를 받아 objdump, strace, perf, gdb만으로 원인을 맞히고 2배 이상 가속해 보자.</span></span></li>
 </ul></div></td></tr>
 </tbody>
           </table>
@@ -2571,15 +2373,15 @@ input.part-owner::placeholder{color:#acb6a0}
           <span class="study-rule__number" aria-hidden="true">TIP</span>
           <div>
             <strong>발표는 이렇게</strong>
-            <p>먼저 원리 질문에 자기 말로 답해 보세요. 이어서 실무 질문에 답하고, 회로도나 계산식, 코드 실행 결과, 로그 중 하나로 설명을 뒷받침하세요. 발표가 끝나면 네 명이 함께 이번 주 사례를 풀어 보세요. 서버 실습은 로컬이나 테스트 환경에서 예제 데이터로 진행하세요.</p>
+            <p>먼저 각 주제를 왜 공부하는지와 익히면 무엇이 달라지는지 짚은 뒤, 원리 질문에 자기 말로 답하세요. 이어서 진리표·계산식·어셈블리(<code>objdump</code>)·시스템콜(<code>strace</code>)·성능 카운터(<code>perf</code>)나 작은 벤치마크 결과로 실측 질문의 근거를 보여 주세요. 발표가 끝나면 네 명이 함께 이번 주 기기 해부 사례를 풀어 보세요.</p>
           </div>
         </aside>
       </section>
     </main>
 
     <footer>
-      <span>ArcherLab IT Story · 풀스택 개발자 기초 스터디</span>
-      <span class="footer-note">36주 커리큘럼</span>
+      <span>ArcherLab IT Story · 순수 컴퓨터 정복 스터디</span>
+      <span class="footer-note">24주 커리큘럼</span>
     </footer>
 
     <script>
@@ -2589,22 +2391,34 @@ input.part-owner::placeholder{color:#acb6a0}
         const filters = [...document.querySelectorAll(".phase-filter")];
         const status = document.getElementById("filter-status");
         const noResults = document.getElementById("no-results");
-        const phaseRanges = [{key:"first",from:1,to:18},{key:"last",from:19,to:36}];
-let activePhase = "all";
+        const phaseRanges = [
+          { key: "logic", from: 1, to: 4 },
+          { key: "cpu", from: 5, to: 8 },
+          { key: "memio", from: 9, to: 12 },
+          { key: "exec", from: 13, to: 15 },
+          { key: "os", from: 16, to: 20 },
+          { key: "storage", from: 21, to: 24 }
+        ];
+        let activePhase = "all";
         let sectionTitle = "";
 
-        rows.forEach((row, index) => { var __oc0, __oc1;
+        rows.forEach((row, index) => {
           const week = index + 1;
           const phase = phaseRanges.find(({ from, to }) => week >= from && week <= to);
           const section = row.querySelector(".phase-label");
           if (section) sectionTitle = section.textContent.split(" · ").pop();
-          const searchableText = [sectionTitle, row.querySelector(".question-cell").textContent,
+          const themeEl = row.querySelector(".theme-cell");
+          const partsEl = row.querySelector(".parts-cell");
+          const qEl = row.querySelector(".question-cell");
+          const searchableText = [
+            sectionTitle,
+            qEl ? qEl.textContent : "",
             String(week),
             String(week).padStart(2, "0"),
-            (((__oc0 = row.querySelector(".theme-cell")) === null || __oc0 === void 0 ? void 0 : __oc0.textContent)),
-            (((__oc1 = row.querySelector(".parts-cell")) === null || __oc1 === void 0 ? void 0 : __oc1.textContent))
+            themeEl ? themeEl.textContent : "",
+            partsEl ? partsEl.textContent : ""
           ].join(" ");
-          row.dataset.phase = ((phase === null || phase === void 0 ? void 0 : phase.key)) || "";
+          row.dataset.phase = phase ? phase.key : "";
           row.dataset.search = searchableText.replace(/\s+/g, " ").trim().toLocaleLowerCase("ko");
         });
 
@@ -2620,7 +2434,7 @@ let activePhase = "all";
             if (isVisible) visibleCount += 1;
           });
 
-          status.textContent = visibleCount === rows.length ? "전체 36회차" : `${visibleCount}회차 표시`;
+          status.textContent = visibleCount === rows.length ? `전체 ${rows.length}회차` : `${visibleCount}회차 표시`;
           noResults.hidden = visibleCount !== 0;
         };
 
@@ -2643,7 +2457,7 @@ let activePhase = "all";
           const label = button.querySelector(".question-toggle__label");
           button.setAttribute("aria-expanded", String(expanded));
           panel.hidden = !expanded;
-          if (label) label.textContent = expanded ? "발표 질문 접기" : `발표자별 질문 보기 (${count}명)`;
+          if (label) label.textContent = expanded ? "상세 학습 가이드 접기" : `상세 주제 · 학습 이유 · 질문 보기 (${count}개)`;
         };
 
         document.querySelectorAll(".question-cell").forEach((cell, index) => {
@@ -2667,7 +2481,7 @@ let activePhase = "all";
           button.setAttribute("aria-expanded", "false");
 
           label.className = "question-toggle__label";
-          label.textContent = `발표자별 질문 보기 (${count}명)`;
+          label.textContent = `상세 주제 · 학습 이유 · 질문 보기 (${count}개)`;
           button.append(label);
           cell.insertBefore(button, panel);
 
@@ -2682,9 +2496,14 @@ let activePhase = "all";
           });
         });
 
-        document.querySelectorAll("input.part-owner").forEach(input=>{
-const key="itstory-it27-four-"+input.id;
-try{input.value=localStorage.getItem(key)||""}catch{}
-input.oninput=()=>{try{localStorage.setItem(key,input.value)}catch{status.textContent="이름을 저장하지 못했습니다"}}
-});
-})();</script></body></html>
+        document.querySelectorAll("input.part-owner").forEach((input) => {
+          const key = "itstory-comp24-" + input.id;
+          try { input.value = localStorage.getItem(key) || ""; } catch {}
+          input.addEventListener("input", () => {
+            try { localStorage.setItem(key, input.value); } catch { status.textContent = "이름을 저장하지 못했습니다"; }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
