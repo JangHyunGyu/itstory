@@ -2042,9 +2042,29 @@ input.part-owner:focus-visible {
   }
 }
 
+@media (min-width: 1200px) {
+  .roadmap-tools {
+    position: sticky;
+  }
+
+  tbody tr,
+  .question-toggle,
+  .more-practice summary,
+  input.part-owner {
+    scroll-margin-top: 212px;
+  }
+}
+
 @media (max-width: 1199px) {
   .roadmap-tools {
     position: static;
+  }
+
+  tbody tr,
+  .question-toggle,
+  .more-practice summary,
+  input.part-owner {
+    scroll-margin-top: 88px;
   }
 
   .table-note {
