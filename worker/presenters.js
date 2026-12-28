@@ -56,6 +56,23 @@ export class PresenterBoard extends DurableObject {
   }
 }
 
+const _presenterRateMap = new Map();
+
+function checkPresenterRate(ip) {
+  const now = Date.now();
+  if (_presenterRateMap.size > 1024) {
+    for (const [k, v] of _presenterRateMap) { if (v.expiresAt <= now) _presenterRateMap.delete(k); }
+  }
+  const entry = _presenterRateMap.get(ip);
+  if (!entry || entry.expiresAt <= now) {
+    _presenterRateMap.set(ip, { count: 1, expiresAt: now + 60 * 1000 });
+    return true;
+  }
+  if (entry.count >= 20) return false;
+  entry.count += 1;
+  return true;
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === 'OPTIONS') {
@@ -80,12 +97,28 @@ export default {
       }
 
       if (request.method === 'POST') {
-        const body = await request.json();
-        const topic = typeof body.topic === 'string' ? body.topic.trim() : '';
-        const owner = typeof body.owner === 'string' ? body.owner.trim() : '';
-        const topics = Array.isArray(body.topics) ? body.topics.map((item) => String(item).trim()).filter(Boolean) : [];
+        const origin = request.headers.get('Origin') || '';
+        if (origin && !ALLOWED_ORIGINS.includes(origin)) {
+          return json({ error: 'forbidden-origin' }, 403, request);
+        }
+        const ip = String(request.headers.get('cf-connecting-ip') || 'unknown');
+        if (!checkPresenterRate(ip)) {
+          return json({ error: 'rate-limited' }, 429, request);
+        }
+        const raw = await request.text();
+        if (raw.length > 4096) {
+          return json({ error: 'payload-too-large' }, 413, request);
+        }
+        let body;
+        try { body = JSON.parse(raw); } catch { return json({ error: 'bad-json' }, 400, request); }
+        const cleanTopic = (v) => String(v || '').replace(/[\x00-\x1f\x7f]/g, '').trim();
+        const topic = typeof body?.topic === 'string' ? cleanTopic(body.topic) : '';
+        const owner = typeof body?.owner === 'string' ? cleanTopic(body.owner) : '';
+        const topics = Array.isArray(body?.topics)
+          ? body.topics.map((item) => cleanTopic(item)).filter((t) => t && t.length <= 120)
+          : [];
         const presenters = presentersForWeek(week);
-        if (!topic || topics.length !== presenters.length) {
+        if (!topic || topic.length > 120 || topics.length !== presenters.length || new Set(topics).size !== topics.length) {
           return json({ error: 'bad-payload' }, 400, request);
         }
         const data = await stub.writeSelection({

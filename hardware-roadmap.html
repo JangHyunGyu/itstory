@@ -1892,6 +1892,418 @@ input.part-owner::placeholder{color:#acb6a0}
 @media (min-width: 761px){tbody tr:has(.question-toggle[aria-expanded="true"])>th,tbody tr:has(.question-toggle[aria-expanded="true"])>td{vertical-align:top}}
 @media (max-width: 760px){.week-cell,.theme-cell,.parts-cell{width:auto}.week-story p{font-size:12px}.topic-hint{font-size:11.5px;padding:8px 10px}}
 @media print{.question-panel[hidden],.question-list[hidden]{display:block!important}.question-toggle,.roadmap-tools{display:none!important}tr{break-inside:avoid}.week-story{border-color:#b8c8a0;background:#f5f9ef}.week-story__label{color:#415f16}.week-story p{color:#222222}.topic-hint{border-color:#b8c6d8;background:#f4f7fb;color:#222222}.topic-hint__row strong{background:#dde7f5;color:#1b365d}.topic-hint__row--benefit strong{background:#e3f0d3;color:#2f4c10}}
+
+/* Responsive layout polish: filter wrap, desktop column balance, tablet card mode, focus rings */
+.roadmap-tools {
+  top: 73px;
+}
+
+.phase-filters {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 7px;
+}
+
+.filter-status {
+  display: block;
+}
+
+.part-topic {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+input.part-owner {
+  flex: 0 0 74px;
+  width: 74px;
+}
+
+.parts li {
+  padding: 9px 10px;
+}
+
+input.part-owner:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-color: rgba(181, 239, 87, 0.55);
+  background: rgba(181, 239, 87, 0.12);
+}
+
+.more-practice summary {
+  padding: 5px 2px;
+  border-radius: 6px;
+}
+
+.more-practice summary:focus-visible {
+  outline: 2px solid var(--question);
+  outline-offset: 3px;
+}
+
+.table-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (min-width: 1640px) {
+  .roadmap-tools {
+    grid-template-columns: minmax(220px, 272px) minmax(0, 1fr) auto;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1639px) {
+  .roadmap-tools {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px 14px;
+  }
+
+  .roadmap-tools .search-field {
+    max-width: 420px;
+  }
+
+  .roadmap-tools .filter-status {
+    display: block;
+    grid-row: 1;
+    grid-column: 2;
+    justify-self: end;
+    align-self: center;
+  }
+
+  .roadmap-tools .phase-filters {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 900px) {
+  .roadmap-tools .search-field {
+    max-width: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  table {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .question-cell {
+    min-width: 0;
+  }
+
+  thead th,
+  .week-cell {
+    position: static;
+  }
+
+  col.col-week {
+    width: 78px;
+  }
+
+  col.col-theme {
+    width: 200px;
+  }
+
+  col.col-parts {
+    width: 580px;
+  }
+
+  col.col-question {
+    width: auto;
+  }
+
+  tbody tr:has(.question-toggle[aria-expanded="true"]) > th,
+  tbody tr:has(.question-toggle[aria-expanded="true"]) > td {
+    vertical-align: top;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1439px) {
+  th,
+  td {
+    padding: 18px 16px;
+  }
+
+  col.col-week {
+    width: 72px;
+  }
+
+  col.col-theme {
+    width: 180px;
+  }
+
+  col.col-parts {
+    width: 504px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1199px) {
+  tbody tr:has(.question-toggle[aria-expanded="true"]) > th,
+  tbody tr:has(.question-toggle[aria-expanded="true"]) > td {
+    vertical-align: middle;
+  }
+}
+
+@media (max-width: 1199px) {
+  .roadmap-tools {
+    position: static;
+  }
+
+  .table-note {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .table-scroll {
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  table,
+  tbody {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  colgroup {
+    display: none;
+  }
+
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  tbody {
+    display: grid;
+    gap: 14px;
+  }
+
+  tbody tr {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: rgba(18, 21, 19, 0.92);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.15);
+  }
+
+  tbody tr.phase-start:not(:first-child) {
+    margin-top: 18px;
+    border-top-color: rgba(181, 239, 87, 0.32);
+  }
+
+  tbody tr.phase-start:not(:first-child) > * {
+    border-top: 0;
+  }
+
+  tbody th,
+  tbody td {
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    padding: 16px 18px;
+    overflow-wrap: anywhere;
+  }
+
+  .week-cell {
+    position: static;
+    display: flex;
+    grid-row: 1;
+    grid-column: 1;
+    width: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid var(--line);
+    background: rgba(181, 239, 87, 0.045);
+    font-size: 20px;
+  }
+
+  .theme-cell {
+    display: flex;
+    grid-row: 1;
+    grid-column: 2;
+    width: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 76px;
+    font-size: 16.5px;
+  }
+
+  .theme-cell .phase-label {
+    margin-bottom: 5px;
+  }
+
+  .parts-cell {
+    grid-column: 1 / -1;
+    width: auto;
+    padding: 16px 18px;
+  }
+
+  .parts-cell::before {
+    display: block;
+    margin-bottom: 10px;
+    color: #737a72;
+    content: "발표 주제";
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+
+  .parts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .question-cell {
+    grid-column: 1 / -1;
+    width: auto;
+    min-width: 0;
+    padding: 16px 18px;
+    border-bottom: 0;
+    background: rgba(122, 166, 240, 0.055);
+  }
+
+  .question-cell::before {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .roadmap-tools {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 9px;
+    padding: 10px;
+  }
+
+  .roadmap-tools .phase-filters {
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: 6px;
+  }
+
+  .roadmap-tools .phase-filter {
+    min-height: 34px;
+    padding: 6px 10px;
+    font-size: 11.5px;
+  }
+
+  .roadmap-tools .filter-status {
+    display: block;
+    padding: 0 2px;
+    text-align: right;
+  }
+
+  tbody tr {
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+
+  tbody th,
+  tbody td,
+  .parts-cell,
+  .question-cell {
+    padding: 14px;
+  }
+
+  .parts {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 360px) {
+  tbody tr {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .table-scroll {
+    overflow: visible;
+    border: 1px solid var(--line);
+    box-shadow: none;
+  }
+
+  table {
+    display: table !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  colgroup {
+    display: table-column-group !important;
+  }
+
+  col.col-week,
+  col.col-theme,
+  col.col-parts,
+  col.col-question {
+    width: auto !important;
+  }
+
+  thead {
+    position: static !important;
+    display: table-header-group !important;
+    width: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    clip: auto !important;
+    white-space: normal !important;
+  }
+
+  tbody {
+    display: table-row-group !important;
+  }
+
+  tbody tr {
+    display: table-row !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  tbody th,
+  tbody td {
+    display: table-cell !important;
+    width: auto !important;
+    padding: 7px !important;
+    overflow-wrap: normal !important;
+  }
+
+  .week-cell {
+    position: static !important;
+    display: table-cell !important;
+    border-right: 0 !important;
+    background: #f2f2f2 !important;
+  }
+
+  .theme-cell {
+    display: table-cell !important;
+    min-height: 0 !important;
+  }
+
+  .parts-cell::before {
+    display: none !important;
+  }
+
+  .parts {
+    display: block !important;
+  }
+}
 </style>
     <script src="/assets/js/archerlab-session.js" defer data-archerlab-account data-account-theme="itstory-dark"></script>
   </head>
@@ -1945,10 +2357,10 @@ input.part-owner::placeholder{color:#acb6a0}
           <table>
             <caption>26주 순수 컴퓨터 정복 스터디 커리큘럼</caption>
             <colgroup>
-              <col style="width: 76px" />
-              <col style="width: 190px" />
-              <col style="width: 430px" />
-              <col />
+              <col class="col-week" />
+              <col class="col-theme" />
+              <col class="col-parts" />
+              <col class="col-question" />
             </colgroup>
             <thead>
               <tr>

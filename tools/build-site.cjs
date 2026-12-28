@@ -7,6 +7,7 @@ const dist = path.join(root, 'dist');
 const rootFiles = [
   ...fs.readdirSync(root).filter((name) => name.endsWith('.html')),
   'CNAME',
+  '_headers',
   'favicon.svg',
   'llms.txt',
   'llms-full.txt',

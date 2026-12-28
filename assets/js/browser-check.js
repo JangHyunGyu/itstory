@@ -37,8 +37,10 @@
         lineUrl.searchParams.set('openExternalBrowser', '1');
         externalUrl = lineUrl.href;
     } else if (isAndroid) {
-        // Preserve the original scheme, query and fragment, including room links.
-        externalUrl = 'intent://' + targetUrl.slice(current.protocol.length + 2) +
+        // Strip fragment on intent:// to prevent fragment-injected Intent extras; fallback keeps original URL.
+        var intentTarget = new URL(targetUrl);
+        intentTarget.hash = '';
+        externalUrl = 'intent://' + intentTarget.href.slice(current.protocol.length + 2) +
             '#Intent;scheme=' + current.protocol.slice(0, -1) +
             ';package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(fallback.href) + ';end';
     }

@@ -108,10 +108,15 @@ function assignWeekOwners(html, week, randomInt, seedOwners = {}) {
     return { changed: false, html, week, reason: 'no-topics', assignments: [] };
   }
 
-  const items = originalItems.map((item) => ({
-    ...item,
-    owner: item.owner || seedOwners[item.topic] || ''
-  }));
+  const validPeople = new Set(presentersForWeek(week));
+  const items = originalItems.map((item) => {
+    const candidate = seedOwners[item.topic];
+    const safeSeed = typeof candidate === 'string' && validPeople.has(candidate) ? candidate : '';
+    return {
+      ...item,
+      owner: item.owner || safeSeed
+    };
+  });
   const assigned = fillUnassignedOwners(items, week, randomInt);
   const newlyAssigned = assigned.filter((item, index) => item.owner && item.owner !== originalItems[index].owner);
   if (!newlyAssigned.length) {
