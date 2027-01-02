@@ -1,0 +1,22 @@
+:root { --press-rgb: 145, 78, 29; }
+:is(a[href], button, summary, input, textarea, select, [tabindex], [role=button]):focus-visible {
+  outline: 2px solid rgb(var(--press-rgb));
+  outline-offset: 2px;
+}
+@media (forced-colors: active) {
+  :focus-visible { outline-color: Highlight; }
+}
+
+.page__topic-nav { scroll-padding-inline: 12px; }
+@media (any-pointer: coarse) {
+  .page__nav > a, .page__brand, .language-switch select, .page__topic-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+@media (max-width: 420px) {
+  .home-hero .home-hero__title { font-size: clamp(1.5rem, 7vw, 1.85rem); line-height: 1.35; word-break: keep-all; }
+  .home-hero .home-hero__lede { font-size: 1rem; line-height: 1.65; }
+}
